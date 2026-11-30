@@ -91,6 +91,7 @@
 | 1.3.0 | 23/11/2026 | Bendezú Navarro, Rúbens Fitzgerald | Incorporación de evidencias del Sprint 4: implementación y pruebas de US20 y US21 (Backend .NET y Android Kotlin), rediseño Material 3 en Flutter, despliegue en Cloud Run con Supabase PostgreSQL y validación automatizada. |
 | 1.4.0 | 29/11/2026 | Equipo NovaTech | Corrección de carátula y términos del Anexo F según pauta V4.0; actualización del índice de contenidos; adopción de las definiciones vigentes de US37 y US41 en 2.4.1–2.4.3 y corrección aritmética del Product Backlog (200 SP). |
 | 1.5.0 | 29/11/2026 | Equipo NovaTech | Consolidación integral TB2: actualización de arquitectura 2.5.3 y contextos 2.6.7–2.6.8; alineación de 3.1 con el rediseño de Landing Page (`993c88b`) y ética ACM/IEEE–CIP; cierre del Sprint 4 (Planning por `Calin`, LACX, Feature de Aprendizaje Autónomo, suite `98ee3f2` en Android y `38b7996` en Flutter); registro TB2 por integrante en Collaboration Insights y Student Outcome 7; 5 artículos Q1/Q2 (2024–2025) en APA 7; conclusiones finales TB2; y adjunción de capturas web, API/Swagger y aplicaciones móviles. |
+| 1.5.1 | 29/11/2026 | Equipo NovaTech | Integración de evidencias complementarias desde `feature/tb2-final-closure`: capturas de reseñas Flutter (Sprint 3), 15 capturas autenticadas en emulador `Pixel_8_2` para Android y Flutter (Sprint 4), evidencia de despliegue en Cloud Run revisión `backend-terratech-git-00027-4fn` (`c3b73ed`), ejecución confirmada `131/131` de pruebas unitarias Android, cuadros de video, snapshot OpenAPI y `docs/tb2-final-validation.json`. |
 
 ## Project Report Collaboration Insights
 
@@ -7707,13 +7708,17 @@ Capturas de ejecución y verificación funcional:
 
 | Recorrido | Historia relacionada | Dispositivo / versión | Backend utilizado | Resultado | Captura o marca temporal |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Consulta de reputación de producto con desglose de estrellas | US34 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Presentación de tarjeta de reputación con promedio, total de opiniones y barras de distribución | Pendiente: `assets/images/cap4/sprint3/product-rating-summary.png` |
-| Filtrado interactivo de comentarios por calificación de estrellas | US33 / US36 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Actualización dinámica de la lista según el chip de estrellas seleccionado | Pendiente: `assets/images/cap4/sprint3/reviews-filter-stars.png` |
-| Publicación de reseña con calificación y validación de longitud | US35 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Diálogo modal con selector táctil de estrellas y validación de 10 a 500 caracteres | Pendiente: `assets/images/cap4/sprint3/create-review-modal.png` |
+| Consulta de reputación de producto con desglose de estrellas | US34 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Presentación de tarjeta de reputación con promedio, total de opiniones y barras de distribución | `assets/images/cap4/sprint3/product-rating-summary.png` |
+| Filtrado interactivo de comentarios por calificación de estrellas | US33 / US36 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Actualización dinámica de la lista según el chip de estrellas seleccionado | `assets/images/cap4/sprint3/reviews-filter-stars.png` |
+| Publicación de reseña con calificación y validación de longitud | US35 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Diálogo modal con selector táctil de estrellas y validación de 10 a 500 caracteres | `assets/images/cap4/sprint3/create-review-modal.png` |
 | Consulta de notificaciones de sensores y reseñas con badge dinámico | US27 / US30 | Emulador Android / Jetpack Compose | Captura archivada / datos de demostración | Centro de notificaciones con badge '3', chips de filtro, tarjeta de humedad crítica y reseñas con estrellas (5 estrellas con 'View review' y 2 estrellas con alerta y 'Reply') | `assets/images/cap4/sprint3/notifications-center.png` |
 | Configuración de preferencias de notificaciones y canales | US28 | Emulador Android / Jetpack Compose | DataStore local reactivo | Pantalla de configuración con switches de activación por tipo de alerta y canal de entrega (In-app, Email, SMS) | `assets/images/cap4/sprint3/notification-preferences.png` |
 
-Las siguientes capturas del emulador se incrustan para su lectura directa en el informe. Proceden de la evidencia Android archivada por el equipo en Sprint 3 y muestran datos de demostración de notificaciones. La captura del centro incluye el aviso de sesión «Sign in again»; su alcance es la presentación de las tarjetas y filtros. La prueba en teléfono físico queda pendiente en este cierre.
+Las siguientes capturas del emulador se incrustan para su lectura directa en el informe. Las vistas de reseñas en Flutter (`US33`–`US36`) provienen de la compilación integrada sobre `terratech-flutter`; las de notificaciones Android proceden de la evidencia archivada por el equipo en Sprint 3. La prueba en teléfono físico queda pendiente en este cierre.
+
+| Resumen y reputación (`US34`) | Filtro por estrellas (`US33`/`US36`) | Modal crear reseña (`US35`) |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint3/product-rating-summary.png" alt="Flutter — Resumen de calificación y opiniones de producto" width="240"> | <img src="assets/images/cap4/sprint3/reviews-filter-stars.png" alt="Flutter — Filtro de comentarios por estrellas" width="240"> | <img src="assets/images/cap4/sprint3/create-review-modal.png" alt="Flutter — Modal de publicación de reseña (10 a 500 caracteres)" width="240"> |
 
 | Centro de notificaciones | Preferencias de notificaciones |
 | --- | --- |
@@ -7852,8 +7857,8 @@ Resultados verificados de las suites automatizadas sobre los cortes integrados a
 | Repositorio | Suite / Herramienta | Entorno verificado | Resultado observado |
 | :--- | :--- | :--- | :--- |
 | `BackEnd-TerraTech` (`c3b73ed`) | `dotnet build` & `dotnet test TerraTech.IntegrationTests` | .NET 10, MySQL 8 + PostgreSQL 18 | `dotnet build`: 0 errores, 0 advertencias. `dotnet test`: **128/128 pruebas aprobadas** (incluye `SensorReadingUs20Tests`, `WebhookRecommendationsTests`, `ProductReviewsAndReputationTests` con límites 9/10/500/501, y `JourneyTests` con `ownerUserId`). |
-| `App-Android-Terratech` (`98ee3f2`) | `./gradlew testDebugUnitTest lintDebug assembleDebug` & `connectedDebugAndroidTest` | Gradle Android + Emulador `Pixel_7` (API 37) | **Inspección estática en `origin/main` (`98ee3f2`):** **38 archivos** de pruebas unitarias (**131 métodos `@Test`**) y **13 archivos** instrumentados (**37 métodos `@Test`**, incluye `ComposeScreensTest.historyIndicatorChipsKeepAUsableTouchWidth` para el fix `FlowRow` ≥ `48dp` de [`60fa232`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/60fa232)). **Ejecuciones Gradle verificadas en cortes previos:** **126/126** unitarias y **28/28** instrumentadas en `2ec857b` (`lintDebug` 0 errores); **129/129** unitarias y **31/31** instrumentadas en `fix/android-audit` (`cacb685`). APK Debug compilado y validado en `98ee3f2`. |
-| `terratech-flutter` (`38b7996`) | `flutter analyze --no-pub`, `flutter test --no-pub` y `flutter build apk --debug` | Flutter 3.47.9 / Dart 3.13.7 | `flutter analyze`: 0 incidencias; `flutter test`: **48/48 pruebas aprobadas** en **11 archivos** (`33 test()` + `15 testWidgets()`, incluye `ProductModel.ownerUserId`, `productOwnerUserId`, IAM y comunidad); APK Debug compilado con `--dart-define=API_BASE_URL=https://terratech-api.lucemz.com/`. |
+| `App-Android-Terratech` (`98ee3f2`) | `./gradlew testDebugUnitTest assembleDebug --no-daemon`, `lintDebug` & `connectedDebugAndroidTest` | Gradle Android + Emuladores `Pixel_7` / `Pixel_8_2` | **`131/131` pruebas unitarias ejecutadas y aprobadas** (`0` fallos, `0` omitidas en `98ee3f2`, registradas en [docs/tb2-final-validation.json](docs/tb2-final-validation.json)), más **13 archivos** instrumentados (`37` métodos `@Test`, incluye `ComposeScreensTest.historyIndicatorChipsKeepAUsableTouchWidth` para el fix `FlowRow` ≥ `48dp` de [`60fa232`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/60fa232)). Ejecuciones instrumentadas verificadas en cortes previos: `28/28` en `2ec857b` (`lintDebug` 0 errores) y `31/31` en `fix/android-audit` (`cacb685`). APK Debug compilado y validado. |
+| `terratech-flutter` (`38b7996`) | `flutter analyze --no-pub`, `flutter test --no-pub` y `flutter build apk --release --dart-define=API_BASE_URL=https://terratech-api.lucemz.com/` | Flutter 3.47.9 / SDK 3.50.1 / Dart 3.13+ | `flutter analyze`: 0 errores, 0 advertencias; `flutter test`: **48/48 pruebas aprobadas** en **11 archivos** (`33 test()` + `15 testWidgets()`, incluye `ProductModel.ownerUserId`, `productOwnerUserId`, IAM y comunidad); APKs Debug y Release compilados. |
 | `LandingPage-TerraTech` (`993c88b`) | Validación funcional en navegador local HTTP | Navegador desktop (`1440×900`) | Inglés (`en`) por defecto, selector ES/EN, modal `#terms-modal` (ACM/IEEE y CIP), PDFs ES/EN y WhatsApp operativos con 0 errores. |
 
 **Trazabilidad de commits de pruebas (Sprint 4):**
@@ -7872,30 +7877,58 @@ Resultados verificados de las suites automatizadas sobre los cortes integrados a
 
 ##### 4.2.4.6. Execution Evidence for Sprint Review
 
-Las validaciones técnicas automatizadas de US20 y US21 quedaron registradas en [docs/sprint4-us20-us21-validation.json](docs/sprint4-us20-us21-validation.json). Asimismo, se ejecutaron ambos clientes móviles compilados desde los cortes integrados (`App-Android-Terratech` `98ee3f2` y `terratech-flutter` `38b7996` conectado a `https://terratech-api.lucemz.com/`) sobre el emulador **Pixel_7 (API 37)** para documentar la interfaz real de acceso, registro y compuerta legal de Términos y Condiciones:
+Las validaciones técnicas automatizadas del Sprint 4 quedaron registradas en [docs/sprint4-us20-us21-validation.json](docs/sprint4-us20-us21-validation.json) y [docs/tb2-final-validation.json](docs/tb2-final-validation.json). Asimismo, se ejecutaron ambos clientes móviles (`App-Android-Terratech` `98ee3f2` y `terratech-flutter` `38b7996`) contra `https://terratech-api.lucemz.com/` sobre los emuladores **Pixel_7 (API 37)** y **Pixel_8_2**, documentando tanto las pantallas de acceso/registro como los recorridos autenticados principales:
 
 <p align="center" style="page-break-inside: avoid;">
   <img src="assets/images/cap4/sprint4/android-login.png" alt="Android Nativo — Inicio de sesión (98ee3f2)" width="260">
   <img src="assets/images/cap4/sprint4/android-register.png" alt="Android Nativo — Registro de cuenta (98ee3f2)" width="260">
 </p>
 
-<p align="center"><em>Figura 4.2.4a. Ejecución en emulador Pixel_7 de la aplicación nativa Android (`98ee3f2`): inicio de sesión y creación de cuenta.</em></p>
+<p align="center"><em>Figura 4.2.4a. Ejecución en emulador Pixel_7 de la aplicación nativa Android (98ee3f2): inicio de sesión y creación de cuenta.</em></p>
+
+| Inicio Android (`Home`) | Parcelas (`Fields`) | Detalle de parcela |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint4/android-home.png" alt="Android Nativo — Pantalla Home autenticada" width="240"> | <img src="assets/images/cap4/sprint4/android-fields.png" alt="Android Nativo — Listado de parcelas" width="240"> | <img src="assets/images/cap4/sprint4/android-field-detail.png" alt="Android Nativo — Detalle de parcela" width="240"> |
+
+| Sensor y lectura US20 | Registro sensor / seguimiento | Recomendaciones US21 |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint4/android-sensor-us20.png" alt="Android Nativo — Vista de sensor y umbral (US20)" width="240"> | <img src="assets/images/cap4/sprint4/android-after-sensor-reg.png" alt="Android Nativo — Estado posterior a registro de sensor" width="240"> | <img src="assets/images/cap4/sprint4/android-recommendations.png" alt="Android Nativo — Recomendaciones de riego y webhook (US21)" width="240"> |
+
+| Inventario y analítica | Notificaciones | Perfil del agricultor |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint4/android-inventory-analytics.png" alt="Android Nativo — Inventario de cosechas y analítica" width="240"> | <img src="assets/images/cap4/sprint4/android-notifications.png" alt="Android Nativo — Centro de notificaciones" width="240"> | <img src="assets/images/cap4/sprint4/android-profile.png" alt="Android Nativo — Perfil de usuario" width="240"> |
+
+<p align="center"><em>Figura 4.2.4b. Recorridos autenticados de App-Android-Terratech (98ee3f2) en emulador Pixel_8_2 contra producción.</em></p>
 
 <p align="center" style="page-break-inside: avoid;">
-  <img src="assets/images/cap4/sprint4/flutter-welcome.png" alt="Flutter — Pantalla de bienvenida Material 3 (38b7996)" width="230">
-  <img src="assets/images/cap4/sprint4/flutter-signin.png" alt="Flutter — Inicio de sesión (38b7996)" width="230">
-  <img src="assets/images/cap4/sprint4/flutter-signup-terms.png" alt="Flutter — Registro con compuerta obligatoria de Términos (38b7996)" width="230">
-  <img src="assets/images/cap4/sprint4/flutter-terms-modal.png" alt="Flutter — Pantalla de Términos y Condiciones (38b7996)" width="230">
+  <img src="assets/images/cap4/sprint4/flutter-welcome.png" alt="Flutter — Pantalla de bienvenida Material 3 (38b7996)" width="220">
+  <img src="assets/images/cap4/sprint4/flutter-signin.png" alt="Flutter — Inicio de sesión (38b7996)" width="220">
+  <img src="assets/images/cap4/sprint4/flutter-signup-terms.png" alt="Flutter — Registro con compuerta obligatoria de Términos (38b7996)" width="220">
+  <img src="assets/images/cap4/sprint4/flutter-terms-modal.png" alt="Flutter — Pantalla de Términos y Condiciones (38b7996)" width="220">
 </p>
 
-<p align="center"><em>Figura 4.2.4b. Ejecución en emulador Pixel_7 de terratech-flutter (`38b7996`): bienvenida Material 3, inicio de sesión, registro con aceptación obligatoria de Términos y documento legal integrado.</em></p>
+| Home Flutter | Catálogo comercial | Detalle de producto |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint4/flutter-home.png" alt="Flutter — Pantalla Home autenticada" width="240"> | <img src="assets/images/cap4/sprint4/flutter-catalog.png" alt="Flutter — Catálogo con filtros por categoría y región" width="240"> | <img src="assets/images/cap4/sprint4/flutter-product-detail.png" alt="Flutter — Ficha de detalle comercial" width="240"> |
+
+| Trazabilidad QR | Preferencias US31 | Notificaciones US32 |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint4/flutter-traceability.png" alt="Flutter — Consulta de trazabilidad comercial" width="240"> | <img src="assets/images/cap4/sprint4/flutter-preferences-us31.png" alt="Flutter — Preferencias por categoría (US31)" width="240"> | <img src="assets/images/cap4/sprint4/flutter-notifications-us32.png" alt="Flutter — Bandeja de notificaciones de disponibilidad y precio (US32)" width="240"> |
+
+<p align="center"><em>Figura 4.2.4c. Flujo completo de terratech-flutter (38b7996): bienvenida, autenticación con compuerta legal y pantallas autenticadas en emulador.</em></p>
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/video-product-navigation-frame.png" alt="Cuadro representativo de navegación del producto TB2 en emulador" width="760">
+</p>
+
+<p align="center"><em>Figura 4.2.4d. Vista consolidada de navegación móvil de TerraTech en emulador para validación TB2.</em></p>
 
 | Flujo / Historia | Estado de evidencia | Pendiente por adjuntar |
 | :--- | :--- | :--- |
-| US20 y US21 (Android nativo — lectura reciente/desactualizada y recomendación webhook) | Verificado vía `SensorReadingUs20Tests`, `Us20SensorReadingsTest`, `WebhookRecommendationsTests`, `Us21WebhookRecommendationsTest`, smoke test Cloud Run y arranque de app en emulador. | Capturas autenticadas en teléfono físico tras distribución Firebase (`android-lectura.png`, `android-recomendacion.png`). |
-| US37 y US41 (Android nativo — reseñas en inventario e historial multi-indicador N-P-K) | Verificado en suites unitarias/instrumentadas de Android (`98ee3f2`, incluyendo fix `48dp` `FlowRow` en `60fa232`). | Capturas autenticadas de `ProductReviewsScreen` e `IndicatorHistoryChart` en dispositivo físico. |
-| US29, US31, US32 e IAM (Flutter — bienvenida, auth + terms gate, catálogo, interés, preferencias y favoritos) | Verificado con `flutter test` (`48/48` en `38b7996`) y ejecución visual en emulador `Pixel_7` (`flutter-welcome.png` a `flutter-terms-modal.png`). | Capturas autenticadas de flujo completo proveedor/cliente en dispositivo físico y cierre de filtro regional (US31). |
-| Video de ejecución del Sprint 4 | **Pendiente.** | Enlace al video en dispositivo físico con ambos clientes y los registros de demostración solicitados. |
+| US20 y US21 (Android nativo — lectura reciente/desactualizada y recomendación webhook) | Verificado vía `SensorReadingUs20Tests`, `Us20SensorReadingsTest`, `WebhookRecommendationsTests`, `Us21WebhookRecommendationsTest`, smoke test Cloud Run y capturas autenticadas en emulador (`android-sensor-us20.png`, `android-recommendations.png`). | Validación en **teléfono físico** tras publicación en Firebase App Distribution. |
+| US37 y US41 (Android nativo — reseñas en inventario e historial multi-indicador N-P-K) | Verificado en suites unitarias/instrumentadas de Android (`131/131` en `98ee3f2`, incluye fix `48dp` `FlowRow` en `60fa232`) y vistas de inventario/detalle en emulador. | Validación en **teléfono físico** y captura específica de `ProductReviewsScreen` en físico. |
+| US29, US31, US32 e IAM (Flutter — bienvenida, auth + terms gate, catálogo, trazabilidad, preferencias y notificaciones) | Verificado con `flutter test` (`48/48` en `38b7996`) y 10 capturas en emulador (`flutter-welcome.png` a `flutter-notifications-us32.png`). | Validación en **teléfono físico** y cierre de filtro regional en US31. |
+| Video de ejecución del Sprint 4 | **Pendiente.** *(Cuadro preliminar de navegación adjunto; faltan grabaciones definitivas en dispositivo físico).* | Enlace en OneDrive del video en teléfono físico con ambos clientes y los registros de demostración solicitados. |
 
 ##### 4.2.4.7. Services Documentation Evidence for Sprint Review
 
@@ -7936,11 +7969,17 @@ Contratos de servicios publicados en OpenAPI (`/swagger/v1/swagger.json`) y sinc
 | Producto | URL / entorno | Commit o revisión | Estado verificado | Pendiente de cierre |
 | :--- | :--- | :--- | :--- | :--- |
 | Landing Page | `https://appmovil-novatech.github.io/LandingPage-TerraTech/` | `main` [`993c88b`](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech/commit/993c88b) | Inglés por defecto, selector ES/EN, modal + PDFs (ES/EN) con Ética ACM/IEEE y CIP, video `fQqUtdN2Ubk`; capturas adjuntas en `3.1.3` (`assets/images/cap4/sprint4/`). | Incrustar el video *About-The-Team* (`2vvbKw8-DK4`) en la Landing Page. |
-| Backend y OpenAPI | Google Cloud Run (`https://terratech-api.lucemz.com/`) | Revisión verificada `00024-67j` (`a0cd5e1`); código actual `main` [`c3b73ed`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/c3b73ed) | `/health/live`, `/health/ready` y Swagger `200` (capturas `4.2.4c`–`4.2.4e`); webhook `201`/`401`/`400` verificado en producción (`a0cd5e1`). | Confirmar redespliegue y captura de revisión Cloud Run con `c3b73ed` (PR #6/#7/#8). |
-| Base de datos | Supabase PostgreSQL (esquema `terratech`) | 5 migraciones PostgreSQL aplicadas (incluye US20/21, US29, US31, US32) | Esquema validado en pruebas integradas (`128/128` en MySQL 8 + PostgreSQL 18). | Captura de tablas/migraciones vigentes en consola Supabase. |
-| Android Nativo | `App-Android-Terratech` (`com.novatech.terratech`) | `main` [`98ee3f2`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/98ee3f2) | APK Debug compilado e instalado en `Pixel_7` (`android-login.png`, `android-register.png`), `fix/android-audit` + `fix/android-i18n` integrados (`131` `@Test` unitarios y `37` instrumentados estáticos). | Publicar en **Firebase App Distribution** y validar en teléfono físico. |
-| Flutter | `terratech-flutter` (`com.novatech.terratech.flutter`) | `main` [`38b7996`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/38b7996) | APK Debug compilado con `--dart-define=API_BASE_URL=https://terratech-api.lucemz.com/` y ejecutado en `Pixel_7` (`flutter-welcome.png` a `flutter-terms-modal.png`), `flutter analyze` 0 incidencias, `48/48` pruebas. | Configurar firma release y publicar en **Firebase App Distribution**. |
+| Backend y OpenAPI | Google Cloud Run (`https://terratech-api.lucemz.com/`, proyecto `terratech-510620`, región `us-east1`) | Revisión activa **`backend-terratech-git-00027-4fn`** (`100 %` tráfico sobre `main` [`c3b73ed`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/c3b73ed)) | `61` rutas y `65` esquemas OpenAPI; 9 comprobaciones HTTP en vivo (`/health/live`, `/health/ready`, `swagger.json`, `/products`, `/fields`, `/devices`, `404 NO_READINGS`, `401 INVALID_API_KEY`) registradas en [docs/tb2-final-validation.json](docs/tb2-final-validation.json) y [docs/backend-openapi.snapshot.json](docs/backend-openapi.snapshot.json). | Mantener revisión productiva sin regresiones durante exposiciones finales. |
+| Base de datos | Supabase PostgreSQL (esquema `terratech`) | 5 migraciones PostgreSQL aplicadas (incluye US20/21, US29, US31, US32) | Esquema validado en producción con Cloud Run `00027-4fn` y en pruebas integradas (`MySQL` + `PostgreSQL`). | Captura de tablas/migraciones vigentes en consola Supabase. |
+| Android Nativo | `App-Android-Terratech` (`com.novatech.terratech`) | `main` [`98ee3f2`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/98ee3f2) | APK Debug compilado (`131/131` pruebas unitarias aprobadas) y verificado en emuladores `Pixel_7` / `Pixel_8_2` (`11` capturas totales). | Publicar en **Firebase App Distribution** y validar en teléfono físico. |
+| Flutter | `terratech-flutter` (`com.novatech.terratech.flutter`) | `main` [`38b7996`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/38b7996) | APKs Debug y Release compilados (`--dart-define=API_BASE_URL=https://terratech-api.lucemz.com/`), `flutter analyze` 0 incidencias, `48/48` pruebas y `10` capturas en emulador. | Configurar firma release definitiva y publicar en **Firebase App Distribution**. |
 | Firebase App Distribution | Distribución móvil para validación con usuarios | **Pendiente** | No configurado aún en Gradle ni CI. | Captura de builds distribuidas (versión/fecha) y prueba de instalación en dispositivo físico. |
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint4/cloud-run-deployment-tb2.png" alt="Evidencia de despliegue en Google Cloud Run — Revisión backend-terratech-git-00027-4fn (c3b73ed)" style="width: 100%; max-width: 850px; height: auto;">
+</p>
+
+<p align="center"><em>Figura 4.2.4f. Evidencia de despliegue productivo TB2 en Google Cloud Run: revisión backend-terratech-git-00027-4fn (100 % del tráfico sobre c3b73ed) y conexión con Supabase PostgreSQL.</em></p>
 
 ##### 4.2.4.9. Team Collaboration Insights during Sprint
 
@@ -8283,7 +8322,11 @@ Video promocional (duración de 1 a 2 minutos) orientado a visitantes de la Land
 - **Enlace oficial en YouTube (incrustado en Landing Page):** [https://www.youtube.com/watch?v=fQqUtdN2Ubk](https://www.youtube.com/watch?v=fQqUtdN2Ubk)
 - **Enlace al video en OneDrive:** *Pendiente.*
 - **Duración (`mm:ss`):** *Pendiente.*
-- **Captura del video:** *Pendiente.*
+- **Captura del video:**
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/video-about-the-product-frame.png" alt="Cuadro representativo del video About-the-Product TB2" width="760">
+</p>
 
 ## Video About-The-Team
 
