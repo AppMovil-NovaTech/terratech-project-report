@@ -19,7 +19,7 @@
     <strong>13975</strong>
   </p>
 
-<h3>Informe del Trabajo Final</h3>
+<h3>Informe de Trabajo Final</h3>
 
   <p>
     Docente<br>
@@ -43,17 +43,17 @@
   <p><strong>Integrantes</strong></p>
 
   <p>
-    Barba Estrada, Bryan Eduardo - U202323479<br>
-    Bendezú Navarro, Rúbens Fitzgerald - U20231D390<br>
-    Delgado Perez, James Caleb - U202115277<br>
-    Pariona Chacca, Angel Jose - U202314734<br>
-    Retuerto Rodriguez, Jorge Manuel - U202318612
+    U202323479 - Barba Estrada, Bryan Eduardo<br>
+    U20231D390 - Bendezú Navarro, Rúbens Fitzgerald<br>
+    U202115277 - Delgado Perez, James Caleb<br>
+    U202314734 - Pariona Chacca, Angel Jose<br>
+    U202318612 - Retuerto Rodriguez, Jorge Manuel
   </p>
 
   <br>
 
   <p><strong>Período 202620</strong></p>
-  <p><strong>Octubre 2026</strong></p>
+  <p><strong>Noviembre 2026</strong></p>
 
 </div>
 
@@ -88,6 +88,11 @@
 | 1.1.1 | 08/11/2026 | Barba Estrada, Bryan Eduardo | Incorporación del registro de participación AV2 en colaboración, actualización del Student Outcome 7 para AV2 (criterios 1 y 2 con evidencias técnicas) y vinculación de archivos de verificación y contratos OpenAPI en docs/. |
 | 1.2.0 | 08/11/2026 | Barba Estrada, Bryan Eduardo | Estructuración de la plantilla del Sprint 3 (4.2.3.1 a 4.2.3.9), incorporación de evidencias de desarrollo y pruebas de la Épica 11 (US33 a US36) y actualización del Product Backlog para el hito TB2. |
 | 1.2.1 | 09/11/2026 | Pariona Chacca, Angel Jose | Incorporación de evidencias de desarrollo, pruebas unitarias y ejecución móvil de la Épica 10 (US27, US28, US30: Gestión de Notificaciones) en Sprint 3 para el hito TB2. |
+| 1.3.0 | 23/11/2026 | Bendezú Navarro, Rúbens Fitzgerald | Incorporación de evidencias del Sprint 4: implementación y pruebas de US20 y US21 (Backend .NET y Android Kotlin), rediseño Material 3 en Flutter, despliegue en Cloud Run con Supabase PostgreSQL y validación automatizada. |
+| 1.4.0 | 29/11/2026 | Equipo NovaTech | Corrección de carátula y términos del Anexo F según pauta V4.0; actualización del índice de contenidos; adopción de las definiciones vigentes de US37 y US41 en 2.4.1–2.4.3 y corrección aritmética del Product Backlog (200 SP). |
+| 1.5.0 | 29/11/2026 | Equipo NovaTech | Consolidación integral TB2: actualización de arquitectura 2.5.3 y contextos 2.6.7–2.6.8; alineación de 3.1 con el rediseño de Landing Page (`993c88b`) y ética ACM/IEEE–CIP; cierre del Sprint 4 (Planning por `Calin`, LACX, Feature de Aprendizaje Autónomo, suite `98ee3f2` en Android y `38b7996` en Flutter); registro TB2 por integrante en Collaboration Insights y Student Outcome 7; 5 artículos Q1/Q2 (2024–2025) en APA 7; conclusiones finales TB2; y adjunción de capturas web, API/Swagger y aplicaciones móviles. |
+| 1.5.1 | 29/11/2026 | Equipo NovaTech | Integración de evidencias complementarias desde `feature/tb2-final-closure`: capturas de reseñas Flutter (Sprint 3), 15 capturas autenticadas en emulador `Pixel_8_2` para Android y Flutter (Sprint 4), evidencia de despliegue en Cloud Run revisión `backend-terratech-git-00027-4fn` (`c3b73ed`), ejecución confirmada `131/131` de pruebas unitarias Android, cuadros de video, snapshot OpenAPI y `docs/tb2-final-validation.json`. |
+
 ## Project Report Collaboration Insights
 
 Esta sección presenta la organización y las evidencias del trabajo
@@ -98,7 +103,7 @@ permitiendo identificar los aportes individuales mediante ramas y
 commits.
 
 **Repositorio público del informe:**  
-[Repositorio de informe](https://github.com/AppMovil-Dato/terratech-project-report)
+[Repositorio de informe](https://github.com/AppMovil-NovaTech/terratech-project-report)
 
 El registro de colaboración será actualizado progresivamente en cada
 entrega -AV1, TB1, AV2 y TB2- y mantendrá coherencia con el Registro de
@@ -139,32 +144,37 @@ Para el desarrollo de la TB1, el equipo NovaTech continuó trabajando mediante G
 
 ### AV2
 
-Para la entrega AV2 (Sprint 2), el equipo continuó aplicando la metodología de desarrollo basada en GitFlow sobre los repositorios del proyecto. Se desarrollaron e integraron de forma desacoplada las capacidades de servicios externos, analítica agronómica y persistencia local, registrando los cambios mediante ramas `feature/*` e integrándolos en `develop` a través de Pull Requests con verificación continua.
+Para la entrega AV2, el equipo continuó aplicando el flujo de trabajo de desarrollo basado en GitFlow sobre los repositorios del proyecto. Durante los Sprints 2 y 3 se desarrollaron e integraron, de forma desacoplada, las capacidades de servicios externos, analítica agronómica, persistencia local, gestión de reputación comercial, reseñas de productos y notificaciones de alertas de sensores IoT.
 
-#### Registro preliminar de participación
+En el Sprint 2 se trabajó en la integración de servicios externos y analítica agronómica, incorporando funcionalidades de consulta meteorológica, recomendaciones de riego y análisis multitemporal satelital. Asimismo, se implementaron mecanismos de persistencia local mediante Room en Android.
 
-| Integrante | Usuario de GitHub | Responsabilidad asignada |
+En el Sprint 3 se desarrollaron las funcionalidades correspondientes a la gestión de reputación comercial y reseñas de productos (Épica 11) en backend y cliente móvil Flutter, así como el centro de notificaciones de alertas de sensores IoT y reseñas (Épica 10: US27, US28 y US30) en Android nativo con Jetpack Compose y arquitectura DDD.
+
+Los cambios de ambos incrementos se registraron mediante ramas `feature/*` e integraciones en `develop` a través de Pull Requests con sus respectivas verificaciones. De esta manera, se consolidaron los avances técnicos y funcionales correspondientes a una única entrega AV2.
+
+#### Registro consolidado de participación
+
+| Integrante | Usuario de GitHub | Responsabilidad asignada y actividades realizadas |
 |:---|:---|:---|
-| Barba Estrada, Bryan Eduardo | bry4nbe | **Responsabilidad:** liderazgo e implementación de la integración de servicios externos (US22 y US23) en backend y aplicación móvil Android, pruebas automatizadas y documentación del incremento en el informe.<br><br>**Realizado:** desarrollo del cliente Open-Meteo con IMemoryCache y cálculo de recomendación combinada de riego (US22); implementación del catálogo multitemporal satelital con cálculo de índices de vegetación NDVI y filtrado temporal (US23); creación de DAOs, entidades y migración Room v4 en Android; desarrollo de casos de uso y componentes Compose (`WeatherForecastCard`, `IrrigationSuspensionBanner`, `SatelliteOverlayViewer`, `VegetationComparisonScreen`); implementación de 7 pruebas de integración xUnit en backend y 6 pruebas automatizadas en Android (MockWebServer y unitarias); y documentación integral de las nueve subsecciones del Sprint 2 (4.2.2.1 a 4.2.2.9) en el informe. |
-| Bendezú Navarro, Rúbens Fitzgerald | Lucemz | **Responsabilidad:** coordinación de arquitectura técnica, revisión de despliegue en Google Cloud Run y soporte de integración de servicios backend para AV2. |
-| Delgado Perez, James Caleb | JAmsy06 | **Responsabilidad:** verificación de consistencia del informe, diseño UI responsive y alineación con la Landing Page para la entrega AV2. |
-| Pariona Chacca, Angel Jose | Angelitoso-opp | **Responsabilidad:** soporte de diseño UX/UI en componentes visuales móviles y revisión de flujos para la iteración AV2. |
-| Retuerto Rodriguez, Jorge Manuel | Calin1407 | **Responsabilidad:** soporte en persistencia relacional y esquemas de datos para las ampliaciones del Sprint 2. |
-
+| Barba Estrada, Bryan Eduardo | bry4nbe | **Responsabilidad:** liderazgo e implementación de la integración de servicios externos (US22 y US23) durante el Sprint 2, y de la Épica 11 (Comunidad y Reputación) en backend y cliente móvil Flutter durante el Sprint 3. **Realizado:** desarrollo del cliente Open-Meteo con IMemoryCache y cálculo de recomendación combinada de riego (US22); implementación del catálogo multitemporal satelital con cálculo de índices de vegetación NDVI y filtrado temporal (US23); creación de DAOs, entidades y migración Room v4 en Android; desarrollo de casos de uso y componentes Compose (`WeatherForecastCard`, `IrrigationSuspensionBanner`, `SatelliteOverlayViewer`, `VegetationComparisonScreen`); implementación de 7 pruebas de integración xUnit en backend y 6 pruebas automatizadas en Android (MockWebServer y unitarias). Para el Sprint 3, desarrolló endpoints REST y DTOs de comentarios y reputación (`CommentsController`); ACL desacoplada en IAM para resolución de autores; suite de 10 pruebas de integración xUnit (`ProductReviewsAndReputationTests.cs`); componentes móviles Flutter para visualización de estrellas y modal de reseñas. Asimismo, elaboró la documentación de las nueve subsecciones del Sprint 2 (4.2.2.1 a 4.2.2.9) y las secciones 4.2.3.1 a 4.2.3.9 del Sprint 3 en el informe. |
+| Bendezú Navarro, Rúbens Fitzgerald | Lucemz | **Responsabilidad:** coordinación de arquitectura técnica, revisión de despliegue en Google Cloud Run y soporte de integración de servicios backend durante el Sprint 2; soporte de arquitectura, despliegue y validación de la integración Android–backend durante el Sprint 3. **Realizado:** soporte en la revisión de arquitectura y despliegue de servicios backend para AV2. Durante el Sprint 3, realizó la migración del entorno de Cloud Run a PostgreSQL en Supabase, verificó la salud del backend y Swagger en el dominio público, corrigió el inicio de sesión de Android y validó su funcionamiento mediante una cuenta de prueba en emulador. También incorporó capturas al informe y publicó el cierre `v2.1.0`. [Evidencia de validación](docs/release-v2.1.0-validation.json). |
+| Delgado Perez, James Caleb | JAmsy06 | **Responsabilidad:** verificación de consistencia del informe, diseño UI responsive y alineación con la Landing Page durante el Sprint 2; revisión editorial y de coherencia del informe del proyecto, verificación de lineamientos y enlaces para la entrega AV2 durante el Sprint 3. |
+| Pariona Chacca, Angel Jose | Angelitoso-opp | **Responsabilidad:** soporte de diseño UX/UI en componentes visuales móviles y revisión de flujos durante el Sprint 2; liderazgo e implementación de la Épica 10 (Gestión de Notificaciones: US27, US28 y US30) en la aplicación móvil Android con arquitectura DDD y Jetpack Compose durante el Sprint 3. **Realizado:** soporte en el diseño de componentes visuales y revisión de flujos móviles. Durante el Sprint 3, definió el modelo de dominio (`NotificationItem`, `NotificationPreferences`, `ReviewDetails`); implementó API Retrofit, DTOs y DataStore reactivo (`NotificationPreferencesStore`); desarrolló casos de uso y ViewModels reactivos con StateFlow; construyó pantallas y componentes UI (`NotificationsScreen`, `NotificationPreferencesScreen`, badge en Toolbar); integró un mecanismo de fallback resiliente local-first en IAM para inicio de sesión offline; implementó una suite de 5 pruebas unitarias automatizadas (`NotificationsTest.kt`); y documentó las evidencias técnicas y capturas del Sprint 3 en el informe. |
+| Retuerto Rodriguez, Jorge Manuel | Calin1407 | **Responsabilidad:** soporte en persistencia relacional y esquemas de datos para las ampliaciones del Sprint 2 y la iteración correspondiente al Sprint 3. **Realizado:** participación de soporte en los aspectos de persistencia relacional y esquemas de base de datos para ambos incrementos. |
 
 ### TB2
 
-Para la entrega TB2 (Sprint 3), el equipo continuó aplicando la metodología de desarrollo basada en GitFlow sobre los repositorios del proyecto. Se desarrollaron e integraron las capacidades de gestión de reputación comercial y reseñas de productos (Épica 11) en backend y cliente móvil Flutter, junto con la implementación completa del centro de notificaciones de alertas de sensores IoT y reseñas (Épica 10: US27, US28 y US30) en Android nativo con Jetpack Compose y arquitectura DDD, registrando los cambios mediante ramas `feature/*` e integrándolos en `develop` a través de Pull Requests verificados.
+Para el cierre **TB2 (Sprint 4 y consolidación final, 10/11/2026 al 29/11/2026)**, el equipo operó bajo GitFlow sobre los cinco repositorios de la organización `AppMovil-NovaTech` (`BackEnd-TerraTech`, `App-Android-Terratech`, `terratech-flutter`, `LandingPage-TerraTech` y `terratech-project-report`), validando las integraciones mediante Pull Requests revisados y limpieza de ramas `feature/*` ya integradas.
 
-#### Registro preliminar de participación
+#### Registro consolidado de participación (TB2)
 
-| Integrante | Usuario de GitHub | Responsabilidad asignada |
+| Integrante | Usuario de GitHub | Responsabilidad asignada y actividades verificadas en repositorios |
 |:---|:---|:---|
-| Barba Estrada, Bryan Eduardo | bry4nbe | **Responsabilidad:** liderazgo e implementación de la Épica 11 (Comunidad y Reputación) en backend y cliente móvil Flutter, pruebas de integración xUnit y estructuración de la plantilla del Sprint 3 en el informe.<br><br>**Realizado:** endpoints REST y DTOs de comentarios y reputación (`CommentsController`); ACL desacoplada en IAM para resolución de autores; suite de 10 pruebas de integración xUnit (`ProductReviewsAndReputationTests.cs`); componentes móviles Flutter de visualización de estrellas y modal de reseñas; y documentación de las secciones 4.2.3.1 a 4.2.3.9 en el informe. |
-| Bendezú Navarro, Rúbens Fitzgerald | Lucemz | **Responsabilidad:** soporte técnico de arquitectura backend, infraestructura de despliegue en Google Cloud Run y base de datos Aiven MySQL para la iteración TB2. |
-| Delgado Perez, James Caleb | JAmsy06 | **Responsabilidad:** revisión editorial y de coherencia del informe de proyecto, verificación de lineamientos y enlaces para la entrega TB2. |
-| Pariona Chacca, Angel Jose | Angelitoso-opp | **Responsabilidad:** liderazgo e implementación de la Épica 10 (Gestión de Notificaciones: US27, US28 y US30) en la aplicación móvil Android con arquitectura DDD y Jetpack Compose, pruebas unitarias automatizadas y contingencia offline.<br><br>**Realizado:** definición del modelo de dominio (`NotificationItem`, `NotificationPreferences`, `ReviewDetails`); implementación de API Retrofit, DTOs y DataStore reactivo (`NotificationPreferencesStore`); desarrollo de casos de uso y ViewModels reactivos con StateFlow; construcción de pantallas y componentes UI (`NotificationsScreen`, `NotificationPreferencesScreen`, badge en Toolbar); integración de fallback resiliente local-first en IAM para login offline; suite de 5 pruebas unitarias automatizadas (`NotificationsTest.kt`); y documentación de evidencias técnicas y capturas del Sprint 3 en el informe. |
-| Retuerto Rodriguez, Jorge Manuel | Calin1407 | **Responsabilidad:** soporte en persistencia relacional y esquemas de base de datos para la iteración TB2. |
+| Barba Estrada, Bryan Eduardo | bry4nbe | **Repositorios:** todos los 5 repositorios (`BackEnd-TerraTech`, `App-Android-Terratech`, `terratech-flutter`, `LandingPage-TerraTech`, `terratech-project-report`).<br>**Realizado:** validación 10–500 caracteres en `Comment.cs` (US35, PR #6 `9cfd289`) y exposición de `ownerUserId`/`ownerProfileId` en `ProductResource` + snapshot OpenAPI de 89 operaciones (PR #7 `2703563`, merge `c3b73ed`); liderazgo de correcciones P0 en Android (`b4f644c`, `fix/android-audit` PR #11 `13a5a25`, `fix/android-i18n` PR #14 `f1c8291` con fix táctil `48dp` `FlowRow` en `60fa232`, merge `main` `98ee3f2`) y Flutter (`6623811`, `38b7996`); rediseño integral (`7856a9f`), idioma inglés por defecto (`8353748`) y cláusulas éticas ACM/IEEE y CIP (`34bf3eb`, `993c88b`) en Landing Page; y consolidación final del informe TB2. |
+| Bendezú Navarro, Rúbens Fitzgerald | Lucemz | **Repositorios:** `BackEnd-TerraTech`, `App-Android-Terratech`, `terratech-flutter`, `terratech-project-report`.<br>**Realizado:** migración productiva del backend a PostgreSQL en Supabase y Cloud Run (`58e5fe9`); implementación completa de US20 (`LatestReadingResource` con batería, `elapsedMinutes`, `isStale >= 30`, códigos `404` diferenciados) y US21 (`RecommendationWebhooksController`, `WebhookApiKeyFilter` con `X-Api-Key` y `SHA-256`, migraciones duales MySQL/PostgreSQL, merge `a0cd5e1`); integración Android US20/US21 con sincronización Room v5 (`4f985e8`) y eliminación de fallback de login demo (`d765468`); rediseño Material 3 en `terratech-flutter` (`54c51b6`); y registro de evidencia Sprint 4 en `23cc669` (`docs/sprint4-us20-us21-validation.json`). |
+| Delgado Perez, James Caleb | JAmsy06 | **Repositorios:** `BackEnd-TerraTech`, `App-Android-Terratech`, `terratech-flutter`, `terratech-project-report`.<br>**Realizado:** implementación en Android de Epic 09 Inventario al cierre de Sprint 3 (`1bfc5c9`, `4ea7540`); desarrollo completo de US29 (`ProductInactivityBackgroundService` y endpoints de interés), US32 (`ProductFavoritesController` y alertas por precio/stock, `408999c`) y US31 (`ProductPreferencesController` por categoría, `805f91b`) con migraciones duales en `BackEnd-TerraTech`; implementación de los flujos, BLoCs y pantallas US29/US32/US31 en `terratech-flutter` (`00119fd`, `77fcc3e`, `88ae5a0`); y revisiones editoriales en el informe (`6ab1582`–`e9fce49`, `82c8d04`). |
+| Pariona Chacca, Angel Jose | Angelitoso-opp | **Repositorios:** todos los 5 repositorios (`App-Android-Terratech`, `terratech-flutter`, `LandingPage-TerraTech`, `BackEnd-TerraTech`, `terratech-project-report`).<br>**Realizado:** integración final de Epic 10 notificaciones en Android (`143489b`, `d257ae5`) y corrección de limpieza ante perfil `404` (`d1c6d2b`); desarrollo integral del módulo IAM + compuerta de Términos en `terratech-flutter` (`ac16e8f`, merge `23442dd`, permiso `INTERNET` e ID `com.novatech.terratech.flutter` en `bda51b1`/`9d57fe2`); enlace al PDF legal y actualización de URL del video YouTube en `LandingPage-TerraTech` (`59c266a`, `746df0e`); ajuste de pruebas de migración y merge `epic10` a `main` en backend (`47f9d92`, `cd749db`); y documentación de Sprint 3 Epic 10 en el informe (`c87b7a6`). |
+| Retuerto Rodriguez, Jorge Manuel | Calin1407 | **Repositorios:** `BackEnd-TerraTech`, `App-Android-Terratech`, `terratech-flutter`, `terratech-project-report`.<br>**Realizado:** estructuración inicial de `terratech-flutter` (`117446c`–`97568df`: arquitectura base, `DioClient`, `EnvConfig` y catálogo US39/US40); implementación de reseñas en inventario (`57a5a20`), registro IoT con validación `MacAddress` e historial multi-indicador US41 (`IndicatorHistoryChart` en `e05ef22`–`94b1088`) en Android; reconciliación IAM y auto-provisión de sensores en backend (`d640047`); organización de la sesión de **Sprint Planning 4** y creación inicial de la plantilla `4.2.4` del Sprint 4 en el informe (`617559a`–`90c1552`). |
 
 <div class="page"></div>
 
@@ -208,6 +218,68 @@ Para la entrega TB2 (Sprint 3), el equipo continuó aplicando la metodología de
     - Resolver los conflictos de integración conservando los cambios válidos de ambos integrantes, especialmente cuando varios miembros modifican archivos compartidos como `README.md`.
     - Mantener ramas `feature/*` cortas y asociadas a una responsabilidad concreta para facilitar la revisión mediante Pull Requests.
 
+### Collaboration Insights AV2
+
+Desarrollo de Reporte Contributors
+
+<p align="center">
+  <img src="assets/av2/report-av2.png"
+       alt="Contribuciones"
+       width="100%">
+</p>
+
+Desarrollo de Aplicacion Multiplataforma Contributors
+
+<p align="center">
+  <img src="assets/av2/flutter-av2.png"
+       alt="Contribuciones"
+       width="100%">
+</p>
+
+Desarrollo de Aplicacion Movil Contributors
+
+<p align="center">
+  <img src="assets/av2/movil-av2.png"
+       alt="Contribuciones"
+       width="100%">
+</p>
+    
+Desarrollo de Back End Contributors
+
+<p align="center">
+  <img src="assets/av2/back-av2.png"
+       alt="Contribuciones"
+       width="100%">
+</p>
+
+### Collaboration Insights TB2
+
+Contribuciones al cierre **TB2 (Sprint 4 y consolidación final)** en los repositorios públicos de la organización `AppMovil-NovaTech`:
+
+<p align="center">
+  <img src="assets/images/cap4/sprint4/github-insights-report.png"
+       alt="GitHub Insights Contributors — terratech-project-report"
+       width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/images/cap4/sprint4/github-insights-backend.png"
+       alt="GitHub Insights Contributors — BackEnd-TerraTech"
+       width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/images/cap4/sprint4/github-insights-android.png"
+       alt="GitHub Insights Contributors — App-Android-Terratech"
+       width="100%">
+</p>
+
+<p align="center">
+  <img src="assets/images/cap4/sprint4/github-insights-flutter.png"
+       alt="GitHub Insights Contributors — terratech-flutter"
+       width="100%">
+</p>
+
 <div class="page"></div>
 
 ## Contenido
@@ -217,6 +289,7 @@ Para la entrega TB2 (Sprint 3), el equipo continuó aplicando la metodología de
     - [AV1](#av1)
     - [TB1](#tb1)
     - [AV2](#av2)
+    - [TB2](#tb2)
 - [Student Outcome](#student-outcome)
 - [Objetivos SMART](#objetivos-smart)
 - [Capítulo I: Presentación](#capítulo-i-presentación)
@@ -251,6 +324,8 @@ Para la entrega TB2 (Sprint 3), el equipo continuó aplicando la metodología de
         - [2.5.2. Context Mapping](#252-context-mapping)
         - [2.5.3. Software Architecture](#253-software-architecture)
     - [2.6. Tactical-Level Domain-Driven Design](#26-tactical-level-domain-driven-design)
+        - [2.6.7. Bounded Context: Commercial Management](#267-bounded-context-commercial-management)
+        - [2.6.8. Bounded Context: Community Management](#268-bounded-context-community-management)
 - [Capítulo III: Solution UI/UX Design](#capítulo-iii-solution-uiux-design)
     - [3.1. Product design](#31-product-design)
         - [3.1.1. Style Guidelines](#311-style-guidelines)
@@ -272,6 +347,10 @@ Para la entrega TB2 (Sprint 3), el equipo continuó aplicando la metodología de
             - [3.1.4.5. Mobile Applications Prototyping](#3145-mobile-applications-prototyping)
 - [Capítulo IV: Product Implementation & Validation](#capitulo-4-product-implementation--validation)
     - [4.1. Software Configuration Management](#41-software-configuration-management)
+        - [4.1.1. Software Development Environment Configuration](#411-software-development-environment-configuration)
+        - [4.1.2. Source Code Management](#412-source-code-management)
+        - [4.1.3. Source Code Style Guide & Conventions](#413-source-code-style-guide--conventions)
+        - [4.1.4. Software Deployment Configuration](#414-software-deployment-configuration)
     - [4.2. Landing Page & Mobile Application Implementation](#42-landing-page--mobile-application-implementation)
         - [4.2.1. Sprint 1](#421-sprint-1)
             - [4.2.1.1. Sprint Planning 1](#4211-sprint-planning-1)
@@ -303,16 +382,39 @@ Para la entrega TB2 (Sprint 3), el equipo continuó aplicando la metodología de
             - [4.2.3.7. Services Documentation Evidence for Sprint Review](#4237-services-documentation-evidence-for-sprint-review)
             - [4.2.3.8. Software Deployment Evidence for Sprint Review](#4238-software-deployment-evidence-for-sprint-review)
             - [4.2.3.9. Team Collaboration Insights during Sprint](#4239-team-collaboration-insights-during-sprint)
+        - [4.2.4. Sprint 4](#424-sprint-4)
+            - [4.2.4.1. Sprint Planning 4](#4241-sprint-planning-4)
+            - [4.2.4.2. Aspect Leaders and Collaborators](#4242-aspect-leaders-and-collaborators)
+            - [4.2.4.3. Sprint Backlog 4](#4243-sprint-backlog-4)
+            - [4.2.4.4. Development Evidence for Sprint Review](#4244-development-evidence-for-sprint-review)
+            - [4.2.4.5. Testing Suite Evidence for Sprint Review](#4245-testing-suite-evidence-for-sprint-review)
+            - [4.2.4.6. Execution Evidence for Sprint Review](#4246-execution-evidence-for-sprint-review)
+            - [4.2.4.7. Services Documentation Evidence for Sprint Review](#4247-services-documentation-evidence-for-sprint-review)
+            - [4.2.4.8. Software Deployment Evidence for Sprint Review](#4248-software-deployment-evidence-for-sprint-review)
+            - [4.2.4.9. Team Collaboration Insights during Sprint](#4249-team-collaboration-insights-during-sprint)
     - [4.3. Validation Interviews](#43-validation-interviews)
+        - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
+        - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
+        - [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas)
 - [Conclusiones](#conclusiones)
     - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
         - [AV1 - Conclusiones acumuladas](#av1---conclusiones-acumuladas)
         - [TB1 - Conclusiones del incremento](#tb1---conclusiones-del-incremento)
         - [TB1 - Recomendaciones para el roadmap](#tb1---recomendaciones-para-el-roadmap)
+        - [AV2 - Conclusiones y recomendaciones](#av2---conclusiones-y-recomendaciones)
+        - [TB2 - Conclusiones y recomendaciones finales](#tb2---conclusiones-y-recomendaciones-finales)
+    - [Video App Validation](#video-app-validation)
+    - [Video About-the-Product](#video-about-the-product)
+    - [Video About-The-Team](#video-about-the-team)
+- [Ética y responsabilidad](#ética-y-responsabilidad)
+- [Glosario](#glosario)
 - [Bibliografía](#bibliografía)
     - [Dominio de negocio](#dominio-de-negocio)
     - [Métodos y técnicas de ingeniería de software](#métodos-y-técnicas-de-ingeniería-de-software)
+    - [Lenguajes, frameworks y herramientas](#lenguajes-frameworks-y-herramientas)
 - [Anexos](#anexos)
+    - [Anexo A: Enlaces a artefactos de diseño y gestión](#anexo-a-enlaces-a-artefactos-de-diseño-y-gestión)
+    - [Anexo B: Videos de Exposiciones](#anexo-b-videos-de-exposiciones)
 
 <div class="page"></div>
 
@@ -329,13 +431,13 @@ En el siguiente cuadro se describe las acciones realizadas y enunciados de concl
 por parte del grupo, que permiten sustentar el haber alcanzado el logro del ABET –
 EAC - Student Outcome 7.
 
-| Criterio específico | Acciones realizadas                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Conclusiones                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|---|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y, en especial, para su proyecto en soluciones de software. | **Barba Estrada, Bryan Eduardo** - **AV1:** Revisé los lineamientos del curso y los apliqué al desarrollo de 2.3 Needfinding y 2.4 Requirements Specification. Aprendí a elaborar User Personas, User Task Matrix, User Journey Maps, Empathy Maps y Ubiquitous Language, y a redactar User Stories con criterios de aceptación en formato Given–When–Then, Technical Stories, Spike Stories, Impact Mapping y Product Backlog. Reforcé además el uso de Markdown, GitFlow y Conventional Commits.<br>**Evidencias:** secciones 2.3 y 2.4 del README, imágenes de los artefactos y commits de la rama `feature/av1-needfinding-requirements`.<br><br>**Barba Estrada, Bryan Eduardo** - **TB1:** Desarrollé la documentación de la sección 4.3 Validation Interviews, incluyendo el diseño de las entrevistas, la adaptación de sus resúmenes a los recorridos definidos y la redacción del apartado de evaluación de usabilidad según las heurísticas de Jakob Nielsen.<br>**Evidencias:** sección 4.3 del README y commits de la rama `feature/validation-interviews`.<br><br>**Barba Estrada, Bryan Eduardo** - **AV2:** Investigué y apliqué patrones de integración con servicios externos meteorológicos (Open-Meteo) y de teledetección satelital multitemporal (NDVI). En backend implementé clientes HTTP resilientes, manejo de caché en memoria con TTL de 3 horas y pruebas de integración xUnit con base de datos MySQL aislada en contenedor. En la aplicación móvil Android investigué e implementé migraciones complejas de base de datos local con Room v4, pruebas de contrato HTTP mediante MockWebServer y componentes reactivos en Jetpack Compose para superposición de capas satelitales y comparación temporal de índices de vegetación.<br>**Evidencias:** secciones 4.2.2.4 a 4.2.2.8 del README, pruebas xUnit (`WeatherTests.cs`, `SatelliteImageTests.cs`), pruebas Android (`ExternalServicesContractTest.kt`, `CompareVegetationPeriodTest.kt`), migración `TerraDatabase` v4 y commits en `feature/weather-forecast`, `feature/satellite-images` y `feature/external-services-us22-us23`.<br><br>**Bendezú Navarro, Rúbens Fitzgerald** - **AV1:** Investigó y aplicó los principios de Domain-Driven Design (DDD) Estratégico (descubrimiento de Bounded Contexts, Domain Storytelling, Bounded Context Canvases y Context Mapping) junto con el modelado de arquitectura C4 (Contexto, Contenedores y Despliegue) orientado a aplicaciones móviles nativas Android con persistencia local Room y arquitectura limpia, asegurando una base técnica escalable para el monitoreo agrícola.<br>**Evidencias:** Diagramas de Big Picture EventStorming, Domain Storytelling, Bounded Context Canvases (5 contextos), Context Mapping y diagramas C4 incorporados en la sección 2.5 del README.<br><br>**Bendezú Navarro, Rúbens Fitzgerald** - **TB1:** Apliqué Kotlin, Jetpack Compose, StateFlow, Hilt y Room para implementar el recorrido móvil y conservar consultas por usuario tras reiniciar sin conexión. Amplié ASP.NET Core .NET 10 y EF Core con autenticación JWT estándar, acceso por propietario, mediciones fechadas y migraciones incrementales. Contrasté estas decisiones mediante pruebas Debug, dos cuentas aisladas, concurrencia y pruebas por clics con Artemis, y desplegué el backend en Cloud Run con MySQL Aiven.<br>**Evidencias:** secciones 4.2.1.4 a 4.2.1.8, commits y resultados versionados en assets/evidence/sprint1.<br><br>**Delgado Perez, James Caleb** - **AV1:** Revisé los lineamientos del curso y el material de referencia de Lean UX para adaptar el Capítulo I de TerraTech al proyecto de aplicaciones móviles, reutilizando la base tecnológica del proyecto previo y alineando el Capítulo I con el alcance funcional actualmente documentado para TerraTech. Apliqué la técnica 5W + 2H para organizar la problemática y desarrollé los Problem Statements, Assumptions, Hypothesis Statements y Lean UX Canvas. Asimismo, revisé el sustento estadístico de los segmentos objetivo y organicé las referencias bibliográficas en formato APA 7. Estas actividades me permitieron aplicar los conocimientos adquiridos mediante la consulta de fuentes y la revisión de la coherencia entre las secciones relacionadas con mi aporte.<br>**Evidencias:** Capítulo I actualizado, Lean UX Canvas y bibliografía incorporados en el README de la AV1. <br><br>**TB1:** Revisé y apliqué conceptos de Product Design, diseño responsive y arquitectura de información para desarrollar la documentación del Capítulo III correspondiente a la Landing Page de TerraTech. Definí y documenté los sistemas de etiquetado, metadatos SEO, mecanismos de búsqueda y navegación, y elaboré wireframes y mock-ups responsive para Desktop y Mobile. Asimismo, adapté estos artefactos al alcance funcional actual de la TB1, manteniendo coherencia con las historias priorizadas de registro, inicio de sesión, perfil, gestión de parcelas y sensores, indicadores del suelo, histórico de mediciones y consulta sin conexión. <br><br>**Pariona Chacca, Angel Jose** - **AV1:** Investigué el mercado de soluciones agrícolas móviles y la formulación de entrevistas semiestructuradas, profundizando en patrones de diseño accesible para usuarios con baja alfabetización digital y en arquitecturas móviles resilientes con soporte sin conexión (almacenamiento local SQLite/Room) y conectividad evaluada para campo. Apliqué estos conceptos al benchmark de competidores y a la sistematización de 7 entrevistas reales para extraer requisitos aplicables a la solución móvil.<br>**Evidencias:** secciones 2.1 y 2.2 del README con matrices de análisis competitivo, registro de entrevistas y análisis estadístico-cualitativo.<br><br>**Pariona Chacca, Angel Jose** - **TB1:** Investigué y apliqué los principios de diseño de experiencia de usuario (UX) e interfaz móvil (UI) basados en Material Design 3 y heurísticas de usabilidad para entornos rurales. Diseñé 8 pantallas en baja fidelidad (wireframes) y alta fidelidad (mockups), un wireflow operacional P1-P8, 4 diagramas modulares de User Flow y rutas de contingencia (Unhappy Paths), asegurando la trazabilidad con las 8 historias de usuario priorizadas (US06, US07, US09, US10, US11, US12, US17 y Consulta sin conexión). Además, validé los estándares vectoriales de 16 archivos SVG estructurados y semánticos, garantizando la consistencia geométrica de 390 × 844 px y áreas de contacto mínimas de 48 × 48 dp.<br>**Evidencias:** sección 3.1.4 del README, 16 archivos SVG estandarizados, 5 diagramas de flujos en `assets/images/cap3/` y prototipo interactivo en Figma.<br><br>**Pariona Chacca, Angel Jose** - **TB2:** Investigué y apliqué la arquitectura Domain-Driven Design (DDD) táctica en 4 capas para desarrollo nativo Android con Jetpack Compose. Diseñé e implementé el sistema de gestión de notificaciones (Épica 10: US27, US28 y US30), integrando persistencia reactiva mediante Jetpack DataStore, consumo desacoplado con Retrofit y patrones de contingencia offline (Local-First) ante indisponibilidad del backend. Asimismo, implementé pruebas unitarias automatizadas con JUnit 4 y StateFlow para verificar el filtrado de alertas de sensores IoT y la clasificación de reseñas por estrellas.<br>**Evidencias:** subsecciones 4.2.3.4 a 4.2.3.6 del README, suite de pruebas unitarias `NotificationsTest.kt`, persistencia `NotificationPreferencesStore`, capturas de ejecución y commits en la rama `feature/epic10-notifications` integrada en `develop` vía Pull Request #5.<br><br>**Retuerto Rodriguez, Jorge Manuel** - **AV1:** Investigué y apliqué patrones de diseño de software táctico y modelado de datos para soluciones móviles e IoT. Diseñé los diagramas de clases del dominio de software por cada Bounded Context y desarrollé el diseño de base de datos relacional y local (Room/SQLite), asegurando la correcta representación de entidades, agregados, relaciones e interacciones de datos para la persistencia offline y sincronización del sistema. | **AV1 - Conclusión grupal:** La revisión de Lean UX, requisitos, entrevistas y modelado DDD/C4 permitió al equipo relacionar las necesidades de los segmentos con una arquitectura móvil y de persistencia. La aplicación de estos conceptos produjo los artefactos de los capítulos I y II; las hipótesis de beneficio permanecieron sujetas a validación.<br><br>**TB1 - Conclusión grupal:** El equipo amplió la base de AV1 mediante diseño UI/UX, arquitectura de información y documentación de validación, junto con una implementación móvil que consume servicios de identidad, parcelas, sensores y mediciones. Los contratos REST, la persistencia Room, la autorización por propietario y las pruebas de reinicio offline permitieron contrastar decisiones de diseño con comportamientos ejecutables. El despliegue Cloud Run/Aiven aportó evidencia de integración. Este aprendizaje se acredita mediante los artefactos y pruebas de 3.1, 4.2.1 y 4.3, diferenciando resultados técnicos de la validación de beneficios y de la aceptación física pendiente.<br><br>**AV2 - Conclusión grupal:** El equipo consolidó el aprendizaje en arquitecturas distribuidas mediante la integración de servicios externos meteorológicos y satelitales, reconociendo los desafíos de disponibilidad, latencia y persistencia local sin conexión. La implementación de migraciones Room v4, pruebas automatizadas en ambos extremos (xUnit y MockWebServer) y verificación de despliegue en Google Cloud Run demostraron la importancia de contrastar técnicamente cada decisión de arquitectura con evidencia auditable de ejecución.<br><br>**TB2 - Conclusión grupal:** El equipo amplió las capacidades de la plataforma integrando el sistema de reputación comercial y el centro de notificaciones proactivas de alertas de sensores IoT y retroalimentación de clientes. La aplicación de patrones DDD tácticos en 4 capas, la resiliencia offline local-first ante indisponibilidad de servicios en la nube y la verificación exhaustiva mediante suites de pruebas automatizadas (xUnit en backend y JUnit 4 en Android) demostraron la necesidad de contrastar continuamente la arquitectura con escenarios reales de fallo, garantizando que el usuario conserve la operatividad y la trazabilidad del estado en cualquier condición de conectividad. |
-| Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software. | **Barba Estrada, Bryan Eduardo** - **AV1:** Identifiqué que las herramientas de análisis de experiencia (UXPressia) y de modelado (Miro) requieren práctica continua, por lo que investigué su documentación y buenas prácticas. Comprendí también la importancia de mantener actualizados los conceptos de especificación de requisitos y de trabajo colaborativo con ramas, merges y revisión de cambios.<br>**Evidencias:** artefactos de Needfinding, user stories y product backlog incorporados en el README.<br><br>**Barba Estrada, Bryan Eduardo** - **TB1:** Reconocí la importancia de revisar los criterios de usabilidad y mantener la coherencia entre los requisitos, el diseño de las entrevistas y su documentación. Revisé la redacción de la sección 4.3 y organicé los cambios en tres commits para conservar la trazabilidad de mi aporte.<br>**Evidencias:** sección 4.3 del README e historial de commits de `feature/validation-interviews`.<br><br>**Barba Estrada, Bryan Eduardo** - **AV2:** Reconocí la necesidad de investigar de forma continua las especificaciones y limitaciones de APIs externas (cuotas de uso, tiempos de respuesta y manejo de fallos 502 Bad Gateway) y su impacto en la experiencia del usuario en campo con baja conectividad. Comprendí la importancia del aprendizaje permanente en estrategias de almacenamiento en caché, migraciones incrementales de esquemas locales sin pérdida de datos en dispositivos móviles y la validación rigurosa de despliegues en Google Cloud Run para asegurar alta disponibilidad del backend.<br>**Evidencias:** subsecciones 4.2.2.5, 4.2.2.7 y 4.2.2.8 del README, documentación de endpoints OpenAPI en `docs/backend-openapi.snapshot.json` y verificación de despliegue en `docs/sprint2-deployment.json`.<br><br>**Bendezú Navarro, Rúbens Fitzgerald** - **AV1:** Reconoció la importancia de la autoformación permanente en patrones modernos de arquitectura móvil nativa (Jetpack Compose, Kotlin Coroutines, Room y Offline-First) para resolver desafíos de baja conectividad en el sector agrícola peruano.<br>**Evidencias:** Diagramas de Big Picture EventStorming, Domain Storytelling, Bounded Context Canvases (5 contextos), Context Mapping y diagramas C4 incorporados en la sección 2.5 del README.<br><br>**Bendezú Navarro, Rúbens Fitzgerald** - **TB1:** Reconocí la necesidad de contrastar la documentación y el código heredado antes de reutilizarlos. Utilicé Codegraph para examinar componentes del backend y revisé los contratos Android, las reglas de propiedad y los resultados de pruebas. La investigación del fallo de conexión en Cloud Run permitió corregir el formato URI de Aiven sin confundir el puerto HTTP con el de MySQL. Aprendí a distinguir cobertura de código de porcentaje funcional y evidencia de emulador de aceptación física, manteniendo trazabilidad y pendientes explícitos.<br>**Evidencias:** 4.2.1.5, 4.2.1.8, 4.2.1.9 y checklist de cierre.<br><br>**Delgado Perez, James Caleb** - **AV1:** Reconocí la necesidad de ampliar mis conocimientos de Markdown, Git y GitFlow para responder a los cambios en la organización del informe. Apliqué estos conocimientos al consolidar la estructura del informe en un único README, ajustar los enlaces del índice y registrar mis aportes mediante ramas y commits. También actualicé el registro de versiones, el registro de participación, el Student Outcome y los objetivos SMART, y revisé la coherencia del Capítulo I con el alcance funcional actualizado de TerraTech. La revisión del Lean UX Canvas y de las fuentes estadísticas me permitió reconocer que los supuestos del proyecto deben contrastarse y actualizarse conforme se obtiene nueva evidencia.<br>**Evidencias:** README consolidado, Capítulo I actualizado, Lean UX Canvas, registro de versiones, registro de participación e historial de commits de la AV1.<br><br>**TB1: Reconocí la necesidad de continuar fortaleciendo mis conocimientos de diseño UI/UX responsive, arquitectura de información y documentación de interfaces para mantener coherencia entre el diseño y la implementación real del producto. Durante la elaboración del Capítulo III tuve que contrastar los wireframes y mock-ups con el alcance actualizado de la TB1 y con las funcionalidades soportadas por la aplicación Android y el backend. También reforcé el uso de Git y GitFlow al organizar mi trabajo en una rama feature y registrar por separado la documentación, los wireframes y los mock-ups mediante commits independientes.**<br><br>**Pariona Chacca, Angel Jose** - **AV1:** Reconocí que el análisis del entorno de mercado y las expectativas de los usuarios no son estáticos, sino que exigen una constante actualización sobre nuevas tecnologías móviles y diseño inclusivo. Comprendí la necesidad del aprendizaje continuo para contrastar hipótesis teóricas con la retroalimentación directa de los usuarios en campo, adaptando las soluciones de software de forma ágil y profesional.<br>**Evidencias:** análisis comparativo de competidores, síntesis estadística de entrevistas en el README y registro de actividades colaborativas en GitHub.<br><br>**Pariona Chacca, Angel Jose** - **TB1:** Reconocí la necesidad de investigar y dominar el uso de herramientas de diseño vectorial (Figma), estándares de gráficos escalables (SVG semántico y XML bien formado) y flujos colaborativos de Git para garantizar la fidelidad entre el diseño UX/UI y la implementación móvil. Asimismo, comprendí la importancia de revisar y refinar continuamente los flujos de interacción a partir de la retroalimentación técnica y las restricciones del backend, asegurando la coherencia entre las historias de usuario, los wireframes, los user flows y los prototipos interactivos.<br>**Evidencias:** sección 3.1.4 del README, validación de archivos SVG, imágenes actualizadas en `assets/images/cap3/` e historial de commits de `feature/cap3-mobile-ux-ui`.<br><br>**Pariona Chacca, Angel Jose** - **TB2:** Reconocí la importancia de la actualización continua en patrones de resiliencia móvil y sincronización local cuando los servicios backend o de nube presentan intermitencias. Aprendí a no asumir la disponibilidad inmediata de APIs externas y a estructurar soluciones basadas en el principio Local-First con valores por defecto resilientes. Asimismo, comprendí el valor de la modularidad estricta (una clase por archivo), el control de calidad con linters automatizados y la entrega atómica de cambios mediante Conventional Commits para asegurar la mantenibilidad del código en equipos ágiles.<br>**Evidencias:** Pull Request #5, commits atómicos (`836bed0` a `121a4b1`), scripts de verificación (`check-modularity.py`, `check-kotlin-style.py`) y documentación de evidencias en `docs/evidence/sprint3/`.<br><br>**Retuerto Rodriguez, Jorge Manuel** - **AV1:** Investigué y apliqué patrones de diseño de software táctico y modelado de datos para soluciones móviles e IoT. Diseñé los diagramas de clases del dominio de software por cada Bounded Context y desarrollé el diseño de base de datos relacional y local (Room/SQLite), asegurando la correcta representación de entidades, agregados, relaciones e interacciones de datos para la persistencia offline y sincronización del sistema.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | **AV1 - Conclusión grupal:** El equipo reconoció que el desarrollo requiere investigación continua de herramientas de diseño, modelado, persistencia móvil y control de versiones. La revisión de fuentes y necesidades de los usuarios permitió mejorar la coherencia entre requisitos y arquitectura, conservando la trazabilidad de los aportes.<br><br>**TB1 - Conclusión grupal:** La evolución de los diseños y la reutilización del backend exigieron revisar contratos, tecnologías y decisiones de seguridad en lugar de asumir que la implementación heredada cubría los requisitos. La separación de clases, las pruebas en entornos aislados y la investigación del formato de conexión de Aiven evidenciaron la necesidad de actualizar conocimientos y comprobar decisiones con resultados. El equipo mantiene como siguientes aprendizajes la evaluación con usuarios, el contraste con hardware real y la operación de la solución desplegada. Se distingue cobertura de código, cumplimiento funcional y validación de hipótesis para evitar conclusiones sin respaldo.<br><br>**AV2 - Conclusión grupal:** El equipo consolidó el aprendizaje en arquitecturas distribuidas mediante la integración de servicios externos meteorológicos y satelitales, reconociendo los desafíos de disponibilidad, latencia y persistencia local sin conexión. La implementación de migraciones Room v4, pruebas automatizadas en ambos extremos (xUnit y MockWebServer) y verificación de despliegue en Google Cloud Run demostraron la importancia de contrastar técnicamente cada decisión de arquitectura con evidencia auditable de ejecución.<br><br>**TB2 - Conclusión grupal:** El equipo amplió las capacidades de la plataforma integrando el sistema de reputación comercial y el centro de notificaciones proactivas de alertas de sensores IoT y retroalimentación de clientes. La aplicación de patrones DDD tácticos en 4 capas, la resiliencia offline local-first ante indisponibilidad de servicios en la nube y la verificación exhaustiva mediante suites de pruebas automatizadas (xUnit en backend y JUnit 4 en Android) demostraron la necesidad de contrastar continuamente la arquitectura con escenarios reales de fallo, garantizando que el usuario conserve la operatividad y la trazabilidad del estado en cualquier condición de conectividad. |
+| Criterio específico | Acciones realizadas | Conclusiones |
+|---|---|---|
+| **Actualiza conceptos y conocimientos necesarios para su desarrollo profesional y, en especial, para su proyecto en soluciones de software.** | **Barba Estrada, Bryan Eduardo - AV1:** Revisé los lineamientos del curso y los apliqué al desarrollo de 2.3 Needfinding y 2.4 Requirements Specification. Aprendí a elaborar User Personas, User Task Matrix, User Journey Maps, Empathy Maps y Ubiquitous Language, y a redactar User Stories con criterios de aceptación en formato Given–When–Then, Technical Stories, Spike Stories, Impact Mapping y Product Backlog. Reforcé además el uso de Markdown, GitFlow y Conventional Commits.<br>**Evidencias:** secciones 2.3 y 2.4 del README, imágenes de los artefactos y commits de la rama `feature/av1-needfinding-requirements`.<br><br>**Barba Estrada, Bryan Eduardo - TB1:** Desarrollé la documentación de la sección 4.3 Validation Interviews, incluyendo el diseño de las entrevistas, la adaptación de sus resúmenes a los recorridos definidos y la redacción de la sección de evaluación de usabilidad según las heurísticas de Jakob Nielsen.<br>**Evidencias:** sección 4.3 del README y commits de la rama `feature/validation-interviews`.<br><br>**Barba Estrada, Bryan Eduardo - AV2:** Investigué y apliqué patrones de integración con servicios externos meteorológicos (Open-Meteo) y de teledetección satelital multitemporal (NDVI). En backend implementé clientes HTTP resilientes, manejo de caché en memoria con TTL de 3 horas y pruebas de integración xUnit con base de datos MySQL aislada en contenedor. En la aplicación móvil Android investigué e implementé migraciones complejas de base de datos local con Room v4, pruebas de contrato HTTP mediante MockWebServer y componentes reactivos en Jetpack Compose para superposición de capas satelitales y comparación temporal de índices de vegetación. Asimismo, integré EF Core con PostgreSQL en Supabase, Cloud Run, autenticación robusta y gestión de reputación comercial y notificaciones proactivas con arquitectura DDD en 4 capas y persistencia reactiva.<br>**Evidencias:** secciones 4.2.2.4 a 4.2.2.8 del README, pruebas xUnit (`WeatherTests.cs`, `SatelliteImageTests.cs`), pruebas Android (`ExternalServicesContractTest.kt`, `CompareVegetationPeriodTest.kt`, `NotificationsTest.kt`), migración `TerraDatabase` v4 y commits en `feature/weather-forecast`, `feature/satellite-images`, `feature/external-services-us22-us23` y `feature/epic10-notifications`.<br><br>**Bendezú Navarro, Rúbens Fitzgerald - AV1:** Investigó y aplicó los principios de Domain-Driven Design (DDD) Estratégico (descubrimiento de Bounded Contexts, Domain Storytelling, Bounded Context Canvases y Context Mapping) junto con el modelado de arquitectura C4 (Contexto, Contenedores y Despliegue) orientado a aplicaciones móviles nativas Android con persistencia local Room y arquitectura limpia, asegurando una base técnica escalable para el monitoreo agrícola.<br>**Evidencias:** Diagramas de Big Picture EventStorming, Domain Storytelling, Bounded Context Canvases (5 contextos), Context Mapping y diagramas C4 incorporados en la sección 2.5 del README.<br><br>**Bendezú Navarro, Rúbens Fitzgerald - TB1:** Apliqué Kotlin, Jetpack Compose, StateFlow, Hilt y Room para implementar el recorrido móvil y conservar consultas por usuario tras reiniciar sin conexión. Amplié ASP.NET Core .NET 10 y EF Core con autenticación JWT estándar, acceso por propietario, mediciones fechadas y migraciones incrementales. Contrasté estas decisiones mediante pruebas Debug, dos cuentas aisladas, concurrencia y pruebas por clics con Artemis, y desplegué el backend en Cloud Run con MySQL Aiven.<br>**Evidencias:** secciones 4.2.1.4 a 4.2.1.8, commits y resultados versionados en `assets/evidence/sprint1`.<br><br>**Bendezú Navarro, Rúbens Fitzgerald - AV2:** Apliqué EF Core con Npgsql para configurar el backend con PostgreSQL en Supabase. Aprendí a gestionar la conexión mediante Secret Manager y a comprobar la disponibilidad de la revisión de Cloud Run. Ajusté el inicio de sesión de Android para que los fallos de autenticación se comuniquen al usuario y verifiqué el recorrido de acceso, parcela y clima en emulador.<br>**Evidencias:** [Evidencia del cierre](docs/release-v2.1.0-validation.json).<br><br>**Delgado Perez, James Caleb - AV1:** Revisé los lineamientos del curso y el material de referencia de Lean UX para adaptar el Capítulo I de TerraTech al proyecto de aplicaciones móviles, reutilizando la base tecnológica del proyecto previo y alineando el Capítulo I con el alcance funcional actualmente documentado para TerraTech. Apliqué la técnica 5W + 2H para organizar la problemática y desarrollé los Problem Statements, Assumptions, Hypothesis Statements y Lean UX Canvas. Asimismo, revisé el sustento estadístico de los segmentos objetivo y organicé las referencias bibliográficas en formato APA 7. Estas actividades me permitieron aplicar los conocimientos adquiridos mediante la consulta de fuentes y la revisión de la coherencia entre las secciones relacionadas con mi aporte.<br>**Evidencias:** Capítulo I actualizado, Lean UX Canvas y bibliografía incorporados en el README de la AV1.<br><br>**Delgado Perez, James Caleb - TB1:** Revisé y apliqué conceptos de Product Design, diseño responsive y arquitectura de información para desarrollar la documentación del Capítulo III correspondiente a la Landing Page de TerraTech. Definí y documenté los sistemas de etiquetado, metadatos SEO, mecanismos de búsqueda y navegación, y elaboré wireframes y mock-ups responsive para Desktop y Mobile. Asimismo, adapté estos artefactos al alcance funcional actual de la TB1, manteniendo coherencia con las historias priorizadas de registro, inicio de sesión, perfil, gestión de parcelas y sensores, indicadores del suelo, histórico de mediciones y consulta sin conexión.<br><br>**Delgado Perez, James Caleb - AV2:** Apliqué y reforcé conocimientos de desarrollo móvil Android e integración con backend durante los Sprints 2 y 3 de TerraTech. En el Sprint 2 trabajé en funcionalidades de Monitoring correspondientes a la **EPIC 04 - Fertility Map** y **EPIC 06 - Gestión de Sensores**, integrando y validando componentes Android y backend. En el Sprint 3 implementé en Android la **EPIC 09 - Inventory/Stock Management**, desarrollando las historias **US24, US25 y US26** para registrar insumos, consultar y filtrar el inventario y actualizar el stock. Este trabajo comprendió **12 Engineering Tasks con 53 horas estimadas, todas completadas**. Asimismo, realicé pruebas de compilación, instalación y ejecución funcional, verificando una suite de **86 pruebas unitarias aprobadas**, además de realizar la verificación editorial y de consistencia del informe para AV2.<br>**Evidencias:** ramas `feature/epic04-epic06`, `integration/epic04-epic06-develop-test` y `feature/epic09-inventory`; integración de Monitoring; implementación Android de US24, US25 y US26; tareas S3-19 a S3-30; pruebas automatizadas y ejecución funcional.<br><br>**Pariona Chacca, Angel Jose - AV1:** Investigué el mercado de soluciones agrícolas móviles y la formulación de entrevistas semiestructuradas, profundizando en patrones de diseño accesible para usuarios con baja alfabetización digital y en arquitecturas móviles resilientes con soporte sin conexión (almacenamiento local SQLite/Room) y conectividad evaluada para campo. Apliqué estos conceptos al benchmark de competidores y a la sistematización de 7 entrevistas reales para extraer requisitos aplicables a la solución móvil.<br>**Evidencias:** secciones 2.1 y 2.2 del README con matrices de análisis competitivo, registro de entrevistas y análisis estadístico-cualitativo.<br><br>**Pariona Chacca, Angel Jose - TB1:** Investigué y apliqué los principios de diseño de experiencia de usuario (UX) e interfaz móvil (UI) basados en Material Design 3 y heurísticas de usabilidad para entornos rurales. Diseñé 8 pantallas en baja fidelidad (wireframes) y alta fidelidad (mockups), un wireflow operacional P1-P8, 4 diagramas modulares de User Flow y rutas de contingencia (Unhappy Paths), asegurando la trazabilidad con las 8 historias de usuario priorizadas (US06, US07, US09, US10, US11, US12, US17 y Consulta sin conexión). Además, validé los estándares vectoriales de 16 archivos SVG estructurados y semánticos, garantizando la consistencia geométrica de 390 × 844 px y áreas de contacto mínimas de 48 × 48 dp.<br>**Evidencias:** sección 3.1.4 del README, 16 archivos SVG estandarizados, 5 diagramas de flujos en `assets/images/cap3/` y prototipo interactivo en Figma.<br><br>**Pariona Chacca, Angel Jose - AV2:** Investigué y apliqué la arquitectura Domain-Driven Design (DDD) táctica en 4 capas para desarrollo nativo Android con Jetpack Compose. Diseñé e implementé el sistema de gestión de notificaciones (Épica 10: US27, US28 y US30), integrando persistencia reactiva mediante Jetpack DataStore, consumo desacoplado con Retrofit y patrones de contingencia offline (Local-First) ante indisponibilidad del backend. Asimismo, implementé pruebas unitarias automatizadas con JUnit 4 y StateFlow para verificar el filtrado de alertas de sensores IoT y la clasificación de reseñas por estrellas.<br>**Evidencias:** subsecciones 4.2.3.4 a 4.2.3.6 del README, suite de pruebas unitarias `NotificationsTest.kt`, persistencia `NotificationPreferencesStore`, capturas de ejecución y commits en la rama `feature/epic10-notifications` integrada en `develop` vía Pull Request #5.<br><br>**Retuerto Rodriguez, Jorge Manuel - AV1:** Investigué y apliqué patrones de diseño de software táctico y modelado de datos para soluciones móviles e IoT. Diseñé los diagramas de clases del dominio de software por cada Bounded Context y desarrollé el diseño de base de datos relacional y local (Room/SQLite), asegurando la correcta representación de entidades, agregados, relaciones e interacciones de datos para la persistencia offline y sincronización del sistema.<br><br>**Retuerto Rodriguez, Jorge Manuel - TB1:** Investigué y apliqué conceptos de arquitectura web REST y desarrollo backend con C# y ASP.NET Core estructurado bajo los principios de Domain-Driven Design (DDD). Diseñé e implementé los componentes de dominio, aplicación, infraestructura e interfaces, integrando autenticación JWT y servicios de gestión de usuarios, parcelas, dispositivos IoT y telemetría de mediciones. Documenté los contratos API mediante Swagger/OpenAPI y efectué el despliegue del backend para su consumo integrado.<br>**Evidencias:** especificación OpenAPI/Swagger, controladores e interfaces de aplicación backend, endpoints de autenticación JWT y configuración de servicios backend.<br><br>**Retuerto Rodriguez, Jorge Manuel - AV2:** Profundicé en patrones de persistencia relacional y esquemas de base de datos para la ampliación de servicios backend en ASP.NET Core durante los Sprints 2 y 3. Investigué e implementé la estructura de tablas y mapeos entidad-relación necesarios para dar soporte a la integración de servicios meteorológicos y satelitales (Sprint 2), así como a los módulos de reputación comercial, comentarios de productos y registro de notificaciones IoT (Sprint 3), manteniendo el desacoplamiento entre contextos delimitados.<br>**Evidencias:** migraciones de base de datos backend, esquemas relacionales del dominio para comentarios y reputación, e integración de modelos de datos en `develop`.<br><br>**Barba Estrada, Bryan Eduardo - TB2:** Apliqué patrones de diseño responsivo, gestión de estado en Flutter (`flutter_bloc`/controladores) y refactorización de arquitectura móvil en Android (`FieldInsightsViewModel`), además de reforzar reglas de dominio (`Comment.cs` de 10 a 500 caracteres en backend y `ownerUserId` en `ProductResource`), liderar las correcciones P0 e internacionalización ES/EN en los clientes móviles (`fix/android-audit` PR #11 y `fix/android-i18n` PR #14), rediseñar la Landing Page con inglés predeterminado y secciones éticas ACM/IEEE y CIP, y consolidar el informe final TB2.<br>**Evidencias:** commits en `BackEnd-TerraTech` (`1048d3d`, `6683d41`, `b97a6ea`, `c3b73ed`), `App-Android-Terratech` (`b4f644c`, `13a5a25`, `60fa232`, `98ee3f2`), `terratech-flutter` (`e1e0253`, `6623811`, `38b7996`), `LandingPage-TerraTech` (`7856a9f`, `993c88b`) y rama `feature/tb2-final-report-consolidation`.<br><br>**Bendezú Navarro, Rúbens Fitzgerald - TB2:** Migré el despliegue de `BackEnd-TerraTech` a Supabase PostgreSQL y Google Cloud Run (`58e5fe9`), implementando las historias US20 (lectura más reciente enriquecida con batería, tiempo transcurrido y 404 diferenciado) y US21 (ingesta webhook con `WebhookApiKeyFilter` mediante `X-Api-Key` y validación `SHA-256` en tiempo constante, más migraciones duales MySQL/PostgreSQL). En Android implementé `ElapsedTimeFormatter`, el indicador de batería y la sincronización Room v5 de recomendaciones con respaldo sin conexión (`4f985e8`), y en `terratech-flutter` ejecuté el rediseño visual bajo Material 3 (`54c51b6`).<br>**Evidencias:** commits `9e598c8`, `734d213`, `a0cd5e1` (`BackEnd-TerraTech`), `e3e7fff`, `beefa5e`, `b817822`, `4f985e8` (`App-Android-Terratech`), `54c51b6` (`terratech-flutter`), `fec79bd`/`23cc669` (`terratech-project-report`) y [docs/sprint4-us20-us21-validation.json](docs/sprint4-us20-us21-validation.json).<br><br>**Delgado Perez, James Caleb - TB2:** Implementé de extremo a extremo las capacidades comerciales del Sprint 4 en `.NET 10` (`BackEnd-TerraTech`) y Flutter (`terratech-flutter`): métricas de consultas e inactividad comercial con `ProductInactivityBackgroundService` (US29), gestión de favoritos y avisos de precio/disponibilidad con `ProductFavoritesController` (US32), y suscripción de preferencias por categoría con `ProductPreferencesController` (US31), junto con sus BLoCs, repositorios, pantallas en Flutter y migraciones duales MySQL/PostgreSQL.<br>**Evidencias:** commits `d9a4ee1`–`ac60457` y merges `408999c`/`805f91b` (`BackEnd-TerraTech`), `1c0a6ee`/`00119fd`, `77fcc3e` y `88ae5a0` (`terratech-flutter`), y revisiones editoriales `6ab1582`–`e9fce49` y `82c8d04` (`terratech-project-report`).<br><br>**Pariona Chacca, Angel Jose - TB2:** Desarrollé el módulo completo de identidad y acceso en Flutter (`feature/iam-auth` PR #3 `ac16e8f`: `AuthBloc`, `ProfileBloc`, almacenamiento seguro, expiración `401`, `WelcomeScreen`, `SignInScreen`, `SignUpScreen` con compuerta de términos, `ForgotPassword` y `Profile`), configuré `com.novatech.terratech.flutter` y el permiso `INTERNET` (`bda51b1`, `9d57fe2`), corregí el fallback de perfil `404` en Android (`d1c6d2b`), incorporé en la Landing Page el enlace al PDF de términos y el video oficial en YouTube (`59c266a`, `746df0e`), e integré `epic10` a `main` en el backend (`cd749db`).<br>**Evidencias:** `ac16e8f`, `23442dd`, `bda51b1`, `9d57fe2` (`terratech-flutter`), `d1c6d2b` (`App-Android-Terratech`), `47f9d92`/`cd749db` (`BackEnd-TerraTech`) y `67e10e9` (`LandingPage-TerraTech`).<br><br>**Retuerto Rodriguez, Jorge Manuel - TB2:** Desarrollé la base estructural del cliente multiplataforma Flutter (`117446c`–`97568df`: arquitectura inicial, `DioClient`, `EnvConfig`, catálogo comercial y trazabilidad US39/US40), implementé en Android las reseñas en inventario (`57a5a20`), registro IoT con validación `MacAddress` e historial multi-indicador US41 (`IndicatorHistoryChart` en `e05ef22`–`94b1088`), apliqué la reconciliación IAM y auto-provisión de sensores en backend (`d640047`), organicé la sesión de Planning 4 y estructuré la base de Sprint 4 en el informe (`617559a`–`90c1552`).<br>**Evidencias:** `117446c`–`97568df` (`terratech-flutter`), `27366f1`–`57a5a20` y `e05ef22`–`94b1088` (`App-Android-Terratech`), `d640047` (`BackEnd-TerraTech`) y `617559a`–`7537aa2` (`terratech-project-report`). | **AV1 - Conclusión grupal:** La revisión de Lean UX, requisitos, entrevistas y modelado DDD/C4 permitió al equipo relacionar las necesidades de los segmentos con una arquitectura móvil y de persistencia. La aplicación de estos conceptos produjo los artefactos de los capítulos I y II; las hipótesis de beneficio permanecieron sujetas a validación.<br><br>**TB1 - Conclusión grupal:** El equipo amplió la base de AV1 mediante diseño UI/UX, arquitectura de información y documentación de validación, junto con una implementación móvil que consume servicios de identidad, parcelas, sensores y mediciones. Los contratos REST, la persistencia Room, la autorización por propietario y las pruebas de reinicio offline permitieron contrastar decisiones de diseño con comportamientos ejecutables. El despliegue Cloud Run/Aiven aportó evidencia de integración. Este aprendizaje se acredita mediante los artefactos y pruebas de 3.1, 4.2.1 y 4.3, diferenciando resultados técnicos de la validación de beneficios y de la aceptación física pendiente.<br><br>**AV2 - Conclusión grupal:** El equipo consolidó el aprendizaje en arquitecturas distribuidas mediante la integración de servicios externos meteorológicos y satelitales, reconociendo los desafíos de disponibilidad, latencia y persistencia local sin conexión. La implementación de migraciones Room v4, pruebas automatizadas en ambos extremos (xUnit y MockWebServer) y verificación de despliegue en Google Cloud Run demostraron la importancia de contrastar técnicamente cada decisión de arquitectura con evidencia auditable de ejecución.<br><br>**TB2 - Conclusión grupal:** El equipo amplió las capacidades de la plataforma integrando el sistema de reputación comercial y el centro de notificaciones proactivas de alertas de sensores IoT y retroalimentación de clientes. La aplicación de patrones DDD tácticos en 4 capas, la resiliencia offline local-first ante indisponibilidad de servicios en la nube y la verificación exhaustiva mediante suites de pruebas automatizadas (xUnit en backend y JUnit 4 en Android) demostraron la necesidad de contrastar continuamente la arquitectura con escenarios reales de fallo, garantizando que el usuario conserve la operatividad y la trazabilidad del estado en cualquier condición de conectividad. |
+| **Reconoce la necesidad del aprendizaje permanente para el desempeño profesional y el desarrollo de proyectos en soluciones de software.** | **Barba Estrada, Bryan Eduardo - AV1:** Identifiqué que las herramientas de análisis de experiencia (UXPressia) y de modelado (Miro) requieren práctica continua, por lo que investigué su documentación y buenas prácticas. Comprendí también la importancia de mantener actualizados los conceptos de especificación de requisitos y de trabajo colaborativo con ramas, merges y revisión de cambios.<br>**Evidencias:** artefactos de Needfinding, user stories y product backlog incorporados en el README.<br><br>**Barba Estrada, Bryan Eduardo - TB1:** Reconocí la importancia de revisar los criterios de usabilidad y mantener la coherencia entre los requisitos, el diseño de las entrevistas y su documentación. Revisé la redacción de la sección 4.3 y organicé los cambios en tres commits para conservar la trazabilidad de mi aporte.<br>**Evidencias:** sección 4.3 del README e historial de commits de `feature/validation-interviews`.<br><br>**Barba Estrada, Bryan Eduardo - AV2:** Reconocí la necesidad de investigar de forma continua las especificaciones y limitaciones de APIs externas (cuotas de uso, tiempos de respuesta y manejo de fallos 502 Bad Gateway) y su impacto en la experiencia del usuario en campo con baja conectividad. Comprendí la importancia del aprendizaje permanente en estrategias de almacenamiento en caché, migraciones incrementales de esquemas locales sin pérdida de datos en dispositivos móviles y la validación rigurosa de despliegues en Google Cloud Run para asegurar alta disponibilidad del backend.<br>**Evidencias:** subsecciones 4.2.2.5, 4.2.2.7 y 4.2.2.8 del README, documentación de endpoints OpenAPI en `docs/backend-openapi.snapshot.json` y verificación de despliegue en `docs/sprint2-deployment.json`.<br><br>**Bendezú Navarro, Rúbens Fitzgerald - AV1:** Reconoció la importancia de la autoformación permanente en patrones modernos de arquitectura móvil nativa (Jetpack Compose, Kotlin Coroutines, Room y Offline-First) para resolver desafíos de baja conectividad en el sector agrícola peruano.<br>**Evidencias:** Diagramas de Big Picture EventStorming, Domain Storytelling, Bounded Context Canvases (5 contextos), Context Mapping y diagramas C4 incorporados en la sección 2.5 del README.<br><br>**Bendezú Navarro, Rúbens Fitzgerald - TB1:** Reconocí la necesidad de contrastar la documentación y el código heredado antes de reutilizarlos. Utilicé Codegraph para examinar componentes del backend y revisé los contratos Android, las reglas de propiedad y los resultados de pruebas. La investigación del fallo de conexión en Cloud Run permitió corregir el formato URI de Aiven sin confundir el puerto HTTP con el de MySQL. Aprendí a distinguir cobertura de código de porcentaje funcional y evidencia de emulador de aceptación física, manteniendo trazabilidad y pendientes explícitos.<br>**Evidencias:** 4.2.1.5, 4.2.1.8, 4.2.1.9 y checklist de cierre.<br><br>**Bendezú Navarro, Rúbens Fitzgerald - AV2:** Contrasté el estado del despliegue, las respuestas HTTP y el comportamiento de la APK para decidir qué podía acreditar. Separé las pruebas automatizadas del recorrido contra la API pública y comprobé la URL de la escena satelital además de sus metadatos. Esto me permitió registrar el 404 de la imagen y dejar la validación en un teléfono físico como pendiente.<br>**Evidencias:** [Evidencia del cierre](docs/release-v2.1.0-validation.json).<br><br>**Delgado Perez, James Caleb - AV1:** Reconocí la necesidad de ampliar mis conocimientos de Markdown, Git y GitFlow para responder a los cambios en la organización del informe. Apliqué estos conocimientos al consolidar la estructura del informe en un único README, ajustar los enlaces del índice y registrar mis aportes mediante ramas y commits. También actualizé el registro de versiones, el registro de participación, el Student Outcome y los objetivos SMART, y revisé la coherencia del Capítulo I con el alcance funcional actualizado de TerraTech. La revisión del Lean UX Canvas y de las fuentes estadísticas me permitió reconocer que los supuestos del proyecto deben contrastarse y actualizarse conforme se obtiene nueva evidencia.<br>**Evidencias:** README consolidado, Capítulo I actualizado, Lean UX Canvas, registro de versiones, registro de participación e historial de commits de la AV1.<br><br>**Delgado Perez, James Caleb - TB1:** Reconocí la necesidad de continuar fortaleciendo mis conocimientos de diseño UI/UX responsive, arquitectura de información y documentación de interfaces para mantener coherencia entre el diseño y la implementación real del producto. Durante la elaboración del Capítulo III tuve que contrastar los wireframes y mock-ups con el alcance actualizado de la TB1 y con las funcionalidades soportadas por la aplicación Android y el backend. También reforcé el uso de Git y GitFlow al organizar mi trabajo en una rama feature y registrar por separado la documentación, los wireframes y los mock-ups mediante commits independientes.<br><br>**Delgado Perez, James Caleb - AV2:** Reconocí la necesidad de continuar profundizando en la integración entre la aplicación Android, el backend y la persistencia de datos para implementar nuevas funcionalidades sin afectar los componentes existentes de TerraTech. Durante los Sprints 2 y 3 tuve que revisar código previamente desarrollado, integrar cambios provenientes de distintas ramas y validar su compatibilidad antes de incorporarlos a `develop`. Este proceso me permitió reforzar el uso de Jetpack Compose, repositorios, consumo de servicios, manejo de estados y persistencia en Android, además de mejorar mi trabajo con Git y GitFlow. La implementación de Inventory/Stock Management también me permitió comprobar la importancia de validar cada incremento mediante compilación, pruebas automatizadas y ejecución funcional antes de integrarlo al producto.<br>**Evidencias:** integración de las ramas de Monitoring e Inventory, implementación y validación de US24, US25 y US26, historial de ramas y merges, compilación e instalación de la aplicación y suite de 86 pruebas unitarias aprobadas.<br><br>**Pariona Chacca, Angel Jose - AV1:** Reconocí que el análisis del entorno de mercado y las expectativas de los usuarios no son estáticos, sino que exigen una constante actualización sobre nuevas tecnologías móviles y diseño inclusivo. Comprendí la necesidad del aprendizaje continuo para contrastar hipótesis teóricas con la retroalimentación directa de los usuarios en campo, adaptando las soluciones de software de forma ágil y profesional.<br>**Evidencias:** análisis comparativo de competidores, síntesis estadística de entrevistas en el README y registro de actividades colaborativas en GitHub.<br><br>**Pariona Chacca, Angel Jose - TB1:** Reconocí la necesidad de investigar y dominar el uso de herramientas de diseño vectorial (Figma), estándares de gráficos escalables (SVG semántico y XML bien formado) y flujos colaborativos de Git para garantizar la fidelidad entre el diseño UX/UI y la implementación móvil. Asimismo, comprendí la importancia de revisar y refinar continuamente los flujos de interacción a partir de la retroalimentación técnica y las restricciones del backend, asegurando la coherencia entre las historias de usuario, los wireframes, los user flows y los prototipos interactivos.<br>**Evidencias:** sección 3.1.4 del README, validación de archivos SVG, imágenes actualizadas en `assets/images/cap3/` e historial de commits de `feature/cap3-mobile-ux-ui`.<br><br>**Pariona Chacca, Angel Jose - AV2:** Reconocí la importancia de la actualización continua en patrones de resiliencia móvil y sincronización local cuando los servicios backend o de nube presentan intermitencias. Aprendí a no asumir la disponibilidad inmediata de APIs externas y a estructurar soluciones basadas en el principio Local-First con valores por defecto resilientes. Asimismo, comprendí el valor de la modularidad estricta (una clase por archivo), el control de calidad con linters automatizados y la entrega atómica de cambios mediante Conventional Commits para asegurar la mantenibilidad del código en equipos ágiles.<br>**Evidencias:** Pull Request #5, commits atómicos (`836bed0` a `121a4b1`), scripts de verificación (`check-modularity.py`, `check-kotlin-style.py`) y documentación de evidencias en `docs/evidence/sprint3/`.<br><br>**Retuerto Rodriguez, Jorge Manuel - AV1:** Investigué y apliqué patrones de diseño de software táctico y modelado de datos para soluciones móviles e IoT. Diseñé los diagramas de clases del dominio de software por cada Bounded Context y desarrollé el diseño de base de datos relacional y local (Room/SQLite), asegurando la correcta representación de entidades, agregados, relaciones e interacciones de datos para la persistencia offline y sincronización del sistema.<br><br>**Retuerto Rodriguez, Jorge Manuel - TB1:** Reconocí la necesidad de mantener actualizados los conocimientos sobre marcos de desarrollo backend modernos como ASP.NET Core en C# y arquitecturas en capas orientadas al dominio (DDD). Comprendí la importancia de validar rigurosamente la integración de seguridad basada en tokens JWT con los clientes móviles y asegurar contratos REST bien estructurados documentados en Swagger para evitar desalineaciones durante el consumo en entornos distribuidos.<br>**Evidencias:** especificación OpenAPI/Swagger, arquitectura del backend en capas y pruebas de integración de endpoints.<br><br>**Retuerto Rodriguez, Jorge Manuel - AV2:** Reconocí la necesidad de investigar de forma permanente la evolución y adaptación de esquemas relacionales de base de datos frente a la incorporación de servicios externos e interacciones complejas de usuario. Comprendí que el aprendizaje continuo en diseño de datos desacoplado y técnicas de migración relacional es fundamental para asegurar la consistencia del sistema ante incrementos funcionales como reputación, comentarios y notificaciones IoT.<br>**Evidencias:** migración de modelos de datos, esquemas relacionales integrados y registro de Pull Requests en `develop`.<br><br>**Barba Estrada, Bryan Eduardo - TB2:** Reconocí que cerrar un producto multi-repositorio exige auditar de forma continua accesibilidad táctil (`48dp` con `FlowRow` en `HistoryScreen.kt`), internacionalización completa ES/EN (`values-es/strings.xml`), coherencia de contratos API (`ownerUserId`) y trazabilidad documental alineada con los códigos éticos ACM/IEEE y CIP.<br>**Evidencias:** `60fa232`, `f1c8291`, `98ee3f2` (`App-Android-Terratech`), `6623811` (`terratech-flutter`), `34bf3eb` (`LandingPage-TerraTech`) y verificación integral del informe TB2.<br><br>**Bendezú Navarro, Rúbens Fitzgerald - TB2:** Aprendí a contrastar el despliegue productivo en Google Cloud Run + Supabase con pruebas de integración locales y móviles antes de certificar cada historia, incorporando verificación criptográfica `SHA-256` en tiempo constante para webhooks y rediseño Material 3 en Flutter sin introducir regresiones en producción.<br>**Evidencias:** `WebhookApiKeyFilter.cs`, `Us20SensorReadingsTest.kt`, `Us21WebhookRecommendationsTest.kt`, `54c51b6` y `docs/sprint4-us20-us21-validation.json`.<br><br>**Delgado Perez, James Caleb - TB2:** Reconocí la importancia de diseñar procesos periódicos desacoplados en servidor (`BackgroundService`) y flujos reactivos en Flutter (`BLoC`), diferenciando el alcance verificado en pruebas automatizadas de las mejoras pendientes de región en US31.<br>**Evidencias:** `ProductInactivityBackgroundService.cs`, `ProductPreferencesController.cs`, `commercial_test.dart` y revisión editorial en `82c8d04`.<br><br>**Pariona Chacca, Angel Jose - TB2:** Comprendí la necesidad de aplicar controles de seguridad preventiva y cumplimiento legal desde el registro (`Terms gate`, expiración `401`, limpieza de caché ante `404`), validándolos sistemáticamente con pruebas unitarias, BLoC y widgets en Flutter.<br>**Evidencias:** `auth_bloc_test.dart`, `iam_repository_test.dart`, `iam_screens_test.dart`, `d1c6d2b` y `bda51b1`/`9d57fe2`.<br><br>**Retuerto Rodriguez, Jorge Manuel - TB2:** Reconocí la necesidad de mantener sincronizados los contratos de entrada y la configuración de entorno entre clientes móviles (`--dart-define=API_BASE_URL` en Flutter y `MacAddress`/gráficos en Android) y el backend REST, documentando ajustes reales de integración tras refactorizaciones en `main`.<br>**Evidencias:** `env_config.dart`, `IndicatorHistoryChart`, `d640047` y planificación/estructura inicial de Sprint 4 (`617559a`–`90c1552`). | **AV1 - Conclusión grupal:** El equipo reconoció que el desarrollo requiere investigación continua de herramientas de diseño, modelado, persistencia móvil y control de versiones. La revisión de fuentes y necesidades de los usuarios permitió mejorar la coherencia entre requisitos y arquitectura, conservando la trazabilidad de los aportes.<br><br>**TB1 - Conclusión grupal:** La evolución de los diseños y la reutilización del backend exigieron revisar contratos, tecnologías y decisiones de seguridad en lugar de asumir que la implementación heredada cubría los requisitos. La separación de clases, las pruebas en entornos aislados y la investigación del formato de conexión de Aiven evidenciaron la necesidad de actualizar conocimientos y comprobar decisiones con resultados. El equipo mantiene como siguientes aprendizajes la evaluación con usuarios, el contraste con hardware real y la operación de la solución desplegada. Se distingue cobertura de código, cumplimiento funcional y validación de hipótesis para evitar conclusiones sin respaldo.<br><br>**AV2 - Conclusión grupal:** El equipo consolidó el aprendizaje en arquitecturas distribuidas mediante la integración de servicios externos meteorológicos y satelitales, reconociendo los desafíos de disponibilidad, latencia y persistencia local sin conexión. La implementación de migraciones Room v4, pruebas automatizadas en ambos extremos (xUnit y MockWebServer) y verificación de despliegue en Google Cloud Run demostraron la importancia de contrastar técnicamente cada decisión de arquitectura con evidencia auditable de ejecución.<br><br>**TB2 - Conclusión grupal:** El equipo amplió las capacidades de la plataforma integrando el sistema de reputación comercial y el centro de notificaciones proactivas de alertas de sensores IoT y retroalimentación de clientes. La aplicación de patrones DDD tácticos en 4 capas, la resiliencia offline local-first ante indisponibilidad de servicios en la nube y la verificación exhaustiva mediante suites de pruebas automatizadas (xUnit en backend y JUnit 4 en Android) demostraron la necesidad de contrastar continuamente la arquitectura con escenarios reales de fallo, garantizando que el usuario conserve la operatividad y la trazabilidad del estado en cualquier condición de conectividad. |
 
 
-**Organización por entrega:** las acciones se registran por integrante y las conclusiones del cuadro son grupales, acumulando AV1, TB1, AV2 y TB2. Las [reflexiones individuales de versiones anteriores](docs/STUDENT_OUTCOME_REFLEXIONES_HISTORICAS.md) se preservan como anexo. Bryan, Rúbens y Angel cuentan con acciones documentadas con evidencia de código y despliegue; el bloque de Jorge aún requiere su actualización individual, sin sustituirla por una atribución no confirmada.
+**Organización por entrega:** las acciones se registran por integrante y las conclusiones del cuadro son grupales, acumulando AV1, TB1, AV2 y TB2. Las [reflexiones individuales de versiones anteriores](docs/STUDENT_OUTCOME_REFLEXIONES_HISTORICAS.md) se preservan como anexo. Los cinco integrantes cuentan con bloques individuales verificados hasta el cierre **TB2** a partir de la auditoría de commits y Pull Requests en los cinco repositorios de `AppMovil-NovaTech`.
 
 ## Objetivos SMART
 
@@ -359,9 +461,9 @@ relevantes y estar delimitados por un plazo.
 
 | Elemento SMART | Objetivo 1 | Objetivo 2 |
 |:---|:---|:---|
-| Objetivo profesional | Certificación Profesional en Android | Especialización en Arquitectura Cloud y DDD |
-| Específico | Obtener la certificación oficial Google Associate Android Developer (AAD). | Obtener la certificación AWS Certified Solutions Architect - Associate. |
-| Medible | Aprobar el examen practical oficial y publicar al menos 2 aplicaciones con Jetpack Compose y Clean Architecture. | Completar la ruta formativa de Cloud Architecture y aprobar la certificación con puntaje \>= 800/1000. |
+| Objetivo profesional | Portafolio profesional en Android | Especialización en Arquitectura Cloud y DDD |
+| Específico | Desarrollar y publicar dos aplicaciones Android con Jetpack Compose y Clean Architecture. | Obtener la certificación AWS Certified Solutions Architect - Associate. |
+| Medible | Publicar dos aplicaciones y documentar en sus repositorios la arquitectura, la instalación y las pruebas realizadas. | Completar la ruta formativa de Cloud Architecture y aprobar la certificación con puntaje \>= 800/1000. |
 | Alcanzable | Estudiando 10 horas semanales y aplicando los conocimientos en proyectos de producción. | Desarrollando laboratorios prácticos de microservicios, eventos distribuidos y DDD durante 8 meses. |
 | Relevante | Consolida el perfil profesional en desarrollo nativo móvil de alto rendimiento. | Permite diseñar arquitecturas móviles y cloud escalables y resilientes a nivel empresarial. |
 | Plazo | 6 meses post-graduación | 14 meses post-graduación |
@@ -393,7 +495,7 @@ relevantes y estar delimitados por un plazo.
 | Elemento SMART | Objetivo 1 | Objetivo 2 |
 |:---|:---|:---|
 | Objetivo profesional | Introducirme en el mercado, dentro de una empresa de tecnologia y teniendo un puesto como desarrollador junior. | Poner en marcha mis proyectos propios. |
-| Específico | Conseguir un puesto de trabajo como Desarrollador Junior (Frontend, Backend o Fullstack) en una empresa del sector tecnológico o consultoría TI, aplicando metodologías ágiles y arquitecturas limpias. | Lanzar una versión funcional (MVP - Minimum Viable Product) de una aplicación o plataforma propia, desplegada en producción y accesible para los primeros usuarios de prueba. |
+| Específico | Conseguir un puesto de trabajo como Desarrollador Junior (Frontend, Backend o Fullstack) en una empresa del sector tecnológico o consultoría TI, aplicando marcos de trabajo ágiles y arquitecturas limpias. | Lanzar una versión funcional (MVP - Minimum Viable Product) de una aplicación o plataforma propia, desplegada en producción y accesible para los primeros usuarios de prueba. |
 | Medible | Postular a un mínimo de 10 ofertas semanales, realizar al menos 5 entrevistas técnicas o de selección y obtener al menos 1 oferta laboral formal. | Completar el 100% de las funcionalidades clave definidas en el backlog del MVP y alcanzar un primer grupo de al menos 20 usuarios activos que prueben la solución. |
 | Alcanzable | Preparar y mantener un portafolio con los proyectos desarrollados durante la carrera, reforzar las tecnologías requeridas para puestos junior y organizar las postulaciones y la preparación de entrevistas dentro del plazo establecido. | Utilizar arquitecturas conocidas, herramientas de código abierto o infraestructura en la nube con capas gratuitas (e.g., Firebase, Vercel, AWS Free Tier) para reducir costos iniciales y avanzar de forma incremental. |
 | Relevante | Me permitirá iniciar mi experiencia profesional en desarrollo de software, aplicar los conocimientos adquiridos durante la carrera y fortalecer mis competencias técnicas y de trabajo en equipo. | Permitirá validar una idea de negocio propia en el mercado, poner en práctica habilidades de liderazgo, producto y desarrollo integral, y diversificar las fuentes de ingresos/portafolio. |
@@ -599,7 +701,15 @@ o registros aislados.
 Esta falta de información también afecta a los proveedores que necesitan
 sustentar sus recomendaciones y a los clientes finales y compradores que
 desean conocer la procedencia y el tratamiento de los productos
-agrícolas.
+agrícolas. Desde la literatura reciente de agricultura de precisión,
+[Vinod Chandra et al. (2024)](#bibliografía) destacan que la integración de
+sensores de campo, analítica inteligente y trazabilidad de datos mejora la
+sostenibilidad operativa del productor cuando las métricas se traducen en
+decisiones accionables de riego y fertilización. Asimismo, [Abdelmoneim et
+al. (2025)](#bibliografía) advierten que los sensores capacitivos de bajo
+costo requieren calibración y verificación periódica de su validez temporal,
+lo cual fundamenta la regla de vigencia e indicación de antigüedad adoptada en
+TerraTech.
 
 La investigación realizada previamente para TerraTech se conserva como
 antecedente del proyecto. Sus entrevistas y hallazgos deben contrastarse
@@ -4078,7 +4188,7 @@ funcionalidades.
      
 <tr>
       <td style="text-align: center;">US37</td>
-      <td>Proveedor</td>
+      <td>Agricultor</td>
       <td style="text-align: center;">Media</td>
       <td>EPIC12 - Analytics & Catalog</td>
     </tr>
@@ -4086,7 +4196,7 @@ funcionalidades.
     
    <tr>
      <th style="text-align: center; background-color: #f9f9f9; font-weight: bold;">Title</th>
-     <td colspan="3">Consulta de productos con mayor interés</td>
+     <td colspan="3">Consulta de comentarios y calificaciones de productos agrícolas</td>
    </tr>
 
     
@@ -4097,8 +4207,9 @@ funcionalidades.
     
    <tr>
      <td colspan="4">
-       <b>Como</b> proveedor,<br>
-       <b>deseo</b> consultar los productos con mayor interés de los agricultores para orientar mi oferta.
+       <b>Como</b> agricultor,<br>
+       <b>deseo</b> consultar los comentarios y calificaciones registrados sobre los productos agrícolas en la aplicación móvil nativa y el catálogo,<br>
+       <b>para</b> conocer las experiencias y valoraciones de otros usuarios antes de seleccionar un producto.
      </td>
    </tr>
 
@@ -4109,23 +4220,25 @@ funcionalidades.
 
 <tr>
      <td colspan="4">
-       <b>Scenario 1: Consulta del interés</b><br>
-        <b>Given</b> el proveedor ha iniciado sesión con su rol<br>
-        <b>When</b> consulta la sección de analíticas de interés<br>
-        <b>Then</b> el sistema presenta una tabla con producto, consultas, favoritos, contactos y tendencia<br>
-        <b>And</b> la tabla se ordena por número de consultas de mayor a menor<br>
-        <br>
-        <b>Scenario 2: Tendencia por producto</b><br>
-        <b>Given</b> el proveedor consulta el interés por un producto específico<br>
-        <b>When</b> el sistema carga la información<br>
-        <b>Then</b> se presenta la evolución mensual de las consultas de los últimos 12 meses con los valores de cada periodo<br>
-        <br>
-        <b>Scenario 3: Filtros de interés</b><br>
-        <b>Given</b> el proveedor consulta la tabla de interés<br>
-        <b>When</b> aplica un filtro por región<br>
-        <b>Then</b> el sistema actualiza la información con las consultas de esa región
-      </td>
-    </tr>
+       <b>Scenario 1: Consulta de comentarios de un producto</b><br>
+       <b>Given</b> el agricultor se encuentra consultando un producto del catálogo o inventario<br>
+       <b>When</b> accede a la sección de comentarios del producto<br>
+       <b>Then</b> el sistema presenta los comentarios disponibles asociados a dicho producto<br>
+       <b>And</b> muestra la calificación correspondiente a cada comentario, cuando esté disponible<br>
+       <br>
+       <b>Scenario 2: Consulta del resumen de calificaciones</b><br>
+       <b>Given</b> el agricultor ha seleccionado un producto<br>
+       <b>When</b> consulta sus calificaciones<br>
+       <b>Then</b> el sistema presenta la calificación promedio del producto y la cantidad de valoraciones registradas<br>
+       <b>And</b> la información corresponde exclusivamente al producto seleccionado<br>
+       <br>
+       <b>Scenario 3: Producto sin comentarios ni calificaciones</b><br>
+       <b>Given</b> el agricultor selecciona un producto que no posee comentarios ni calificaciones registradas<br>
+       <b>When</b> consulta la sección de valoraciones<br>
+       <b>Then</b> el sistema presenta un mensaje indicando que todavía no existen valoraciones disponibles<br>
+       <b>And</b> permite continuar consultando la información del producto sin errores
+     </td>
+   </tr>
   </tbody>
 </table>
 <table width="100%" border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; text-align: left; margin-bottom: 24px;">
@@ -4336,7 +4449,7 @@ funcionalidades.
      
 <tr>
       <td style="text-align: center;">US41</td>
-      <td>Proveedor</td>
+      <td>Agricultor</td>
       <td style="text-align: center;">Media</td>
       <td>EPIC12 - Analytics & Catalog</td>
     </tr>
@@ -4344,7 +4457,7 @@ funcionalidades.
     
    <tr>
      <th style="text-align: center; background-color: #f9f9f9; font-weight: bold;">Title</th>
-     <td colspan="3">Consulta de la información de los cultivos de los clientes</td>
+     <td colspan="3">Consulta de indicadores e historial de cultivos</td>
    </tr>
 
     
@@ -4355,8 +4468,9 @@ funcionalidades.
     
    <tr>
      <td colspan="4">
-       <b>Como</b> proveedor o asesor autorizado,<br>
-       <b>deseo</b> consultar la información registrada de los cultivos de mis clientes para sustentar mis recomendaciones de insumos.
+       <b>Como</b> agricultor,<br>
+       <b>deseo</b> consultar las lecturas actuales e históricas multi-indicador registradas por los dispositivos asociados a mis campos agrícolas,<br>
+       <b>para</b> conocer las condiciones de mis cultivos y realizar seguimiento gráfico de la evolución de sus indicadores.
      </td>
    </tr>
 
@@ -4367,22 +4481,31 @@ funcionalidades.
 
 <tr>
      <td colspan="4">
-       <b>Scenario 1: Consulta autorizada</b><br>
-       <b>Given</b> el proveedor cuenta con autorización de un agricultor para consultar la información de sus cultivos<br>
-       <b>When</b> consulta la información registrada<br>
-        <b>Then</b> el sistema presenta las parcelas, el cultivo, la humedad, los nutrientes y las alertas registradas del cliente<br>
-        <br>
-        <b>Scenario 2: Consulta sin autorización</b><br>
-        <b>Given</b> el proveedor no cuenta con autorización de un agricultor<br>
-        <b>When</b> intenta consultar la información de sus cultivos<br>
-        <b>Then</b> el sistema deniega el acceso y no muestra información del cliente<br>
-        <br>
-        <b>Scenario 3: Consulta del histórico</b><br>
-        <b>Given</b> el proveedor cuenta con autorización vigente<br>
-        <b>When</b> consulta el histórico de un cultivo de su cliente<br>
-        <b>Then</b> el sistema presenta la evolución de los indicadores y las recomendaciones registradas
-      </td>
-    </tr>
+       <b>Scenario 1: Consulta de indicadores actuales</b><br>
+       <b>Given</b> el agricultor ha iniciado sesión y posee un campo con dispositivos registrados<br>
+       <b>When</b> selecciona un dispositivo para consultar sus indicadores<br>
+       <b>Then</b> el sistema presenta la última lectura disponible del dispositivo<br>
+       <b>And</b> muestra los indicadores registrados, sus valores y la fecha y hora correspondientes a la medición<br>
+       <br>
+       <b>Scenario 2: Consulta del historial de lecturas</b><br>
+       <b>Given</b> el agricultor ha seleccionado uno de sus dispositivos registrados<br>
+       <b>When</b> accede a la sección de historial<br>
+       <b>Then</b> el sistema presenta las lecturas históricas disponibles del dispositivo<br>
+       <b>And</b> permite visualizar la evolución de los indicadores (humedad, temperatura, N, P y K) mediante gráficos, de acuerdo con los datos registrados<br>
+       <br>
+       <b>Scenario 3: Ausencia de lecturas registradas</b><br>
+       <b>Given</b> el agricultor posee un dispositivo que todavía no cuenta con lecturas disponibles<br>
+       <b>When</b> consulta sus indicadores o su historial<br>
+       <b>Then</b> el sistema informa que no existen lecturas registradas para el dispositivo<br>
+       <b>And</b> mantiene disponible la navegación hacia sus campos y dispositivos<br>
+       <br>
+       <b>Scenario 4: Consulta de información de campos propios</b><br>
+       <b>Given</b> el agricultor ha iniciado sesión en la aplicación<br>
+       <b>When</b> consulta las lecturas e indicadores de un campo<br>
+       <b>Then</b> el sistema permite acceder únicamente a la información de los campos y dispositivos que le corresponden<br>
+       <b>And</b> impide consultar información perteneciente a otros agricultores
+     </td>
+   </tr>
   </tbody>
 </table>
 
@@ -5198,11 +5321,11 @@ historias que los habilitan.
 
 | Business Goal | Actor / Persona | Impact | Deliverable | User Story |
 |:---|:---|:---|:---|:---|
-| BG-01: Lograr que al menos el 80% de los agricultores participantes utilice TerraTech de forma regular durante los 3 meses posteriores al piloto. | Agricultor | Mejorar la gestión y el monitoreo del suelo en tiempo real. | Monitoreo de los parámetros del suelo en tiempo real con indicadores e histórico. | US10: Como agricultor, deseo consultar en tiempo real los valores de humedad, nutrientes y temperatura para decidir oportunamente el riego y la fertilización.<br>US12: Como agricultor, deseo consultar el histórico de humedad para identificar tendencias. |
+| BG-01: Lograr que al menos el 80% de los agricultores participantes utilice TerraTech de forma regular durante los 3 meses posteriores al piloto. | Agricultor | Mejorar la gestión y el monitoreo del suelo con datos actualizados. | Monitoreo de los parámetros del suelo con indicadores e histórico gráfico multi-indicador. | US10: Como agricultor, deseo consultar los valores de humedad, nutrientes y temperatura para decidir oportunamente el riego y la fertilización.<br>US12: Como agricultor, deseo consultar el histórico de humedad para identificar tendencias.<br>US41: Como agricultor, deseo consultar las lecturas actuales e históricas multi-indicador de mis campos para dar seguimiento a la evolución de mis cultivos. |
 | BG-01: Lograr que al menos el 80% de los agricultores participantes utilice TerraTech de forma regular durante los 3 meses posteriores al piloto. | Agricultor | Tomar decisiones informadas para optimizar los cultivos. | Recomendaciones automáticas de riego y fertilización con análisis predictivo. | US15: Como agricultor, deseo recibir una recomendación automática de riego para optimizar el uso del agua.<br>US16: Como agricultor, deseo recibir una recomendación de fertilización para evitar la sobrefertilización. |
 | BG-02: Reducir entre 25% y 30% el uso innecesario de agua en los cultivos de los agricultores usuarios al finalizar el primer ciclo de uso. | Agricultor | Reducir costos de agua y fertilizantes. | Alertas configurables por umbral y recomendaciones basadas en el pronóstico del clima. | US18: Como agricultor, deseo configurar umbrales personalizados de humedad y nutrientes para recibir alertas.<br>US22: Como agricultor, deseo consultar el pronóstico del clima junto con los datos de mi suelo para coordinar el riego. |
 | BG-03: Reducir en 20% los costos relacionados con el uso innecesario de fertilizantes durante el primer ciclo de uso. | Agricultor | Aplicar fertilizantes según los niveles de nutrientes registrados del suelo. | Recomendaciones y alertas basadas en los niveles de nutrientes del suelo. | US16: Como agricultor, deseo recibir una recomendación de fertilización para evitar la sobrefertilización.<br>US18: Como agricultor, deseo configurar umbrales personalizados de humedad y nutrientes para recibir alertas. |
-| BG-04: Lograr que al menos el 70% de los proveedores participantes utilice la información registrada en TerraTech para sustentar sus recomendaciones durante el piloto. | Proveedor | Acceder a información autorizada de los cultivos de sus clientes para respaldar sus recomendaciones. | Consulta autorizada de información e histórico de los cultivos de los clientes. | US41: Como proveedor o asesor autorizado, deseo consultar la información registrada de los cultivos de mis clientes para sustentar mis recomendaciones de insumos. |
+| BG-04: Lograr que al menos el 70% de los proveedores participantes utilice la información registrada en TerraTech para orientar su oferta y recomendaciones durante el piloto. | Proveedor | Ajustar la oferta de productos según el interés, alertas de demanda y retroalimentación de los usuarios en la plataforma. | Alertas de interés sobre productos y consulta de reputación y comentarios de clientes. | US29: Como proveedor, deseo recibir alertas cuando el interés por un producto supere un umbral para anticipar la revisión de su disponibilidad.<br>US33: Como proveedor, deseo consultar las reseñas y calificaciones de mis productos para mejorar mi servicio.<br>US34: Como proveedor, deseo consultar la reputación promedio de mis productos para orientar mis recomendaciones comerciales. |
 | BG-05: Lograr que al menos el 60% de los clientes finales y compradores participantes consulte la información de trazabilidad al menos una vez durante el piloto. | Cliente final | Conocer el origen y la trazabilidad del producto. | Ficha de producto con información de origen y línea de tiempo del cultivo. | US40: Como cliente final, deseo consultar la información detallada de un producto, incluyendo su origen y trazabilidad, para tomar una decisión de compra informada. |
 | BG-05: Lograr que al menos el 60% de los clientes finales y compradores participantes consulte la información de trazabilidad al menos una vez durante el piloto. | Cliente final | Tomar decisiones de compra con mayor confianza. | Catálogo de productos con reseñas y calificaciones de otros compradores. | US39: Como cliente final, deseo consultar el catálogo de productos con filtros por categoría, región y características registradas del producto.<br>US36: Como cliente final, deseo consultar las reseñas de otros compradores para evaluar la calidad de un producto antes de comprarlo. |
 
@@ -5215,7 +5338,7 @@ compartición desde UXPressia.
 
 ### 2.4.3. Product Backlog
 
-El Product Backlog consolida y prioriza las 54 historias del proyecto (53 estimadas y HU-OFF01 pendiente de estimación) (historias de usuario, historias técnicas y spikes de investigación) ordenadas estrictamente por su valor para el negocio, dependencias técnicas y precedencia arquitectónica a lo largo de los **4 Sprints** de desarrollo del ciclo académico. La estimación utiliza la escala de Fibonacci (1, 2, 3, 5 y 8 Story Points).
+El Product Backlog consolida y prioriza las 54 historias estimadas del proyecto (historias de usuario, historias técnicas y spikes de investigación) ordenadas por su valor para el negocio, dependencias técnicas y precedencia arquitectónica a lo largo de los **4 Sprints** de desarrollo del ciclo académico. La estimación utiliza la escala de Fibonacci (1, 2, 3, 5 y 8 Story Points).
 
 | \# Orden | User Story ID | Título | Story Points (1 / 2 / 3 / 5 / 8) | Sprint |
 |:---|:---|:---|:---|:---|
@@ -5267,9 +5390,9 @@ El Product Backlog consolida y prioriza las 54 historias del proyecto (53 estima
 | 46 | US29 | Alertas de interés sobre productos | 3 | Sprint 4 |
 | 47 | US31 | Notificaciones de nuevos productos de interés | 3 | Sprint 4 |
 | 48 | US32 | Notificaciones de novedades y disponibilidad | 3 | Sprint 4 |
-| 49 | US37 | Consulta de productos con mayor interés | 5 | Sprint 4 |
+| 49 | US37 | Consulta de comentarios y calificaciones de productos agrícolas | 5 | Sprint 4 |
 | 50 | US38 | Consulta de zonas con mayor actividad | 5 | Sprint 4 |
-| 51 | US41 | Consulta de la información de los cultivos de los clientes | 5 | Sprint 4 |
+| 51 | US41 | Consulta de indicadores e historial de cultivos | 5 | Sprint 4 |
 | 52 | US19 | Documentación interactiva de la API | 2 | Sprint 4 |
 | 53 | US20 | Consulta de datos de un sensor | 3 | Sprint 4 |
 | 54 | US21 | Registro de recomendaciones mediante webhook | 5 | Sprint 4 |
@@ -5278,19 +5401,19 @@ El Product Backlog consolida y prioriza las 54 historias del proyecto (53 estima
 
 | Sprint | Enfoque principal del Sprint | Historias asignadas | Story Points | % del Backlog |
 |:---|:---|:---:|:---:|:---:|
-| **Sprint 1** | Infraestructura, Landing Page, Spike IoT, autenticación, gestión de perfil, sensores, indicadores y consulta offline. | 18 (17 estimadas + HU-OFF01) | 49 SP + 8 (HU-OFF01) | 25.9% |
-| **Sprint 2** | Ampliación de autenticación, perfiles agrícolas, investigación de sincronización offline, analítica del suelo, recomendaciones agrícolas, clima, satélite e inventario. | 13 | 52 SP | 27.5% |
-| **Sprint 3** | Gestión de inventario, notificaciones push, comunidad, reputación, calificaciones y catálogo de productos. | 14 | 54 SP | 28.6% |
-| **Sprint 4** | Alertas de interés comercial, notificaciones de productos, indicadores de actividad, información de cultivos y funcionalidades de integración mediante API y webhook. | 9 | 34 SP | 18.0% |
-| **Total** | **Proyecto completo TerraTech** | **54 historias (53 estimadas + 1 HU-OFF01)** | **189 SP estimados + 8 (HU-OFF01) pendiente** | **100%** |
+| **Sprint 1** | Infraestructura, Landing Page, Spike IoT, autenticación, gestión de perfil, sensores, indicadores y consulta offline. | 18 | 60 SP (52 SP + 8 SP HU-OFF01) | 30.0% |
+| **Sprint 2** | Ampliación de autenticación, perfiles agrícolas, investigación de sincronización offline, analítica del suelo, recomendaciones agrícolas, clima, satélite e inventario. | 13 | 52 SP | 26.0% |
+| **Sprint 3** | Gestión de inventario, notificaciones push, comunidad, reputación, calificaciones y catálogo de productos. | 14 | 54 SP | 27.0% |
+| **Sprint 4** | Alertas de interés comercial, notificaciones de productos, consulta de reseñas en app nativa, seguimiento multi-indicador de cultivos e integración mediante API y webhook. | 9 | 34 SP | 17.0% |
+| **Total** | **Proyecto completo TerraTech** | **54 historias** | **200 SP** | **100.0%** |
 
 **Criterios de priorización y distribución:** La organización del Product Backlog considera el valor para el negocio, las dependencias entre funcionalidades y la precedencia arquitectónica necesaria para el desarrollo de la aplicación móvil. Las historias técnicas y los spikes de investigación se distribuyen considerando su relación con las funcionalidades que habilitan o complementan.
 
-La distribución contempla cuatro Sprints y mantiene la asignación de HU-OFF01 al Sprint 1, cuyo alcance se limita a la consulta de información previamente descargada, sin permitir operaciones de registro o edición sin conexión. La sincronización de escrituras permanece fuera de este alcance.
+La distribución contempla cuatro Sprints y mantiene la asignación de HU-OFF01 al Sprint 1 (8 SP), cuyo alcance se limita a la consulta de información previamente descargada, sin permitir operaciones de registro o edición sin conexión. La sincronización de escrituras permanece fuera de este alcance.
 
 **Consideraciones sobre la planificación:** La reorganización del Product Backlog representa una actualización de la planificación y distribución del trabajo. No implica, por sí misma, cambios en el estado de implementación, la aceptación de historias de usuario ni la validación de funcionalidades. El avance efectivo debe sustentarse en las evidencias y resultados documentados para cada Sprint.
 
-Los porcentajes representan la proporción del esfuerzo estimado de las 53 historias con estimación definida, tomando como base un total de 189 Story Points. HU-OFF01 permanece pendiente de estimación, por lo que no se incluye en dicho cálculo.
+Los porcentajes representan la proporción del esfuerzo estimado de las 54 historias del proyecto, tomando como base exacta un total de **200 Story Points** (incluidos los 8 SP de HU-OFF01).
 
 ## 2.5. Strategic-Level Domain-Driven Design
 
@@ -5474,71 +5597,51 @@ gobernanza de datos entre los Bounded Contexts y los servicios externos:
 
 ### 2.5.3. Software Architecture
 
-La solución de software de TerraTech se modela utilizando el enfoque **C4 Model** para representar su contexto y sus contenedores principales, complementándolo con un diagrama de despliegue que muestra la distribución de los artefactos de software en la infraestructura prevista. La arquitectura se orienta a una aplicación móvil nativa Android que consume los servicios del backend reutilizado de TerraTech.
+La solución de software de TerraTech se modela utilizando el enfoque **C4 Model** para representar su contexto y sus contenedores principales, complementándolo con un diagrama de despliegue que muestra la distribución de los artefactos de software en la infraestructura prevista. En el cierre TB2, la arquitectura evolucionó desde la base inicial Android + MySQL en Aiven hacia un ecosistema conformado por la aplicación móvil nativa Android, el cliente móvil multiplataforma **Flutter**, la Landing Page estática, la Web API REST en **Google Cloud Run**, la base de datos **Supabase PostgreSQL** (manteniendo compatibilidad con MySQL en pruebas) y servicios externos como **Open-Meteo API**.
 
 #### 2.5.3.1. Software Architecture Context Level Diagrams (C4 Nivel 1)
 
-El diagrama de contexto define los límites del sistema TerraTech, sus
-usuarios clave y las integraciones con servicios externos de terceros:
+El diagrama de contexto base define los límites del sistema TerraTech, sus usuarios clave y las integraciones con servicios externos de terceros *(nota: el diagrama vectorial refleja el diseño de línea base AV1/TB1; la evolución de servicios de TB2 se detalla en la descripción vigente y en la sección 4.1.4)*:
 
 ![Strategic Context Map](assets/images/strategic-ddd/c4-context.svg)
 
 
 - **Actores Principales:**
-    - **Agricultor / Productor Agrícola:** Interactúa con la aplicación móvil para consultar y gestionar información relacionada con sus terrenos, monitoreo, alertas y actividades agrícolas.
-    - **Ingeniero Agrónomo / Asesor:** Puede brindar orientación técnica al agricultor dentro de las capacidades de asesoría contempladas por TerraTech.
-    - **Proveedor de Insumos Agrícolas:** Utiliza información autorizada para apoyar sus recomendaciones y consultar información relevante para el seguimiento de sus clientes y productos.
-    - **Cliente Final / Comprador:** Consulta información sobre productos agrícolas, su procedencia, opiniones y datos de trazabilidad disponibles en TerraTech.
-- **Sistema TerraTech:** Plataforma integral que procesa datos de campo,
-  correlaciona variables ambientales y genera diagnósticos preventivos.
-- **Sistemas Externos SaaS:**
-    - **OpenWeatherMap API:** Provee telemetría y pronósticos climáticos
-      georreferenciados.
-    - **Firebase Cloud Messaging (FCM):** Plataforma de mensajería push
-      para notificación en tiempo real en dispositivos móviles.
+    - **Agricultor / Productor Agrícola:** Interactúa con la aplicación móvil Android para consultar y gestionar información relacionada con sus terrenos, sensores IoT, monitoreo climático/satelital, recomendaciones de riego y alertas.
+    - **Ingeniero Agrónomo / Asesor:** Orienta al agricultor a partir de métricas compartidas y recomendaciones técnicas.
+    - **Proveedor de Insumos Agrícolas:** Gestiona su catálogo de productos, umbrales de interés, inventarios y reseñas de clientes desde el cliente móvil multiplataforma Flutter y la aplicación Android.
+    - **Cliente Final / Comprador:** Consulta productos agrícolas, su procedencia mediante trazabilidad QR, reseñas, preferencias por categoría y favoritos en Flutter y Android.
+- **Sistema TerraTech:** Plataforma integral que procesa datos de campo, correlaciona variables ambientales, administra la trazabilidad comercial y centraliza preferencias y notificaciones.
+- **Sistemas Externos SaaS y APIs:**
+    - **Open-Meteo API (integración implementada en Sprint 2):** Provee pronósticos climáticos georreferenciados sin llave propietaria, con caché en memoria (TTL de 3 horas) en backend y manejo de contingencias HTTP `502` *(reemplazó en implementación la referencia preliminar a OpenWeatherMap del diseño AV1)*.
+    - **Webhooks externos autenticados (Sprint 4 — US21):** Proveen recomendaciones externas de riego mediante `POST /api/v1/recommendations/webhook` con cabecera `X-Api-Key` (`SHA-256`).
+    - **Firebase Cloud Messaging / Notificaciones en plataforma:** Servicio contemplado en diseño para entrega push, complementado en TB2 por el centro de notificaciones REST y persistencia local reactiva en DataStore/Room.
 
 #### 2.5.3.2. Software Architecture Container Level Diagrams (C4 Nivel 2)
 
-El diagrama de contenedores detalla las aplicaciones ejecutables,
-almacenes de datos y protocolos de comunicación que componen la
-solución:
+El diagrama de contenedores base detalla las aplicaciones ejecutables, almacenes de datos y protocolos de comunicación de la línea base *(el diagrama actualizado con todos los contenedores TB2 se encuentra en `4.1.4 Software Deployment Configuration`)*:
 
 ![Strategic Context Map](assets/images/strategic-ddd/c4-container.svg)
 
-- **Contenedores de la Solución:**
-    1.  **Android Mobile Application (Kotlin / Jetpack Compose):**
-        Aplicación nativa para smartphones Android. Emplea arquitectura
-        *MVVM + Clean Architecture*, StateFlow para reactividad, inyección
-        de dependencias con Hilt/Koin y cliente Retrofit para comunicación
-        HTTPS con el backend.
-    2.  **Local SQLite / Room Database:** Base de datos embebida en el dispositivo Android. 
-        Conserva información previamente descargada para consultar parcelas, sensores y mediciones cuando no existe conexión, mostrando su fecha y antigüedad. La implementación documentada en TB1 permite consultas offline; la sincronización de escrituras requiere una implementación y validación independientes.
-    3.  **Web Landing Page (HTML5 / CSS3 / JavaScript):** Sitio web
-        institucional responsivo, sin dependencias de frontend ni paso de
-        compilación. Presenta el producto, el alcance funcional, los planes
-        y el equipo, y deriva a la solicitud de demostración. La versión
-        bilingüe ES/EN se carga desde diccionarios JSON.
-    4.  **Backend REST API (C# / ASP.NET Core):** API modular organizada mediante capas de Domain,
-         Application, Interface e Infrastructure. Expone endpoints REST consumidos por la aplicación móvil
-         y utiliza mecanismos de autenticación y autorización basados en JWT.
-         La persistencia del backend se gestiona mediante Entity Framework Core.
-    5.  **Relational Database (MySQL):** Base de datos centralizada utilizada por el backend para persistir la información de los Bounded Contexts. El despliegue documentado en TB1 utiliza MySQL administrado en Aiven y acceso mediante Entity Framework Core.
+- **Contenedores de la Solución (alcance TB2):**
+    1.  **Android Mobile Application (Kotlin / Jetpack Compose):** Aplicación nativa para smartphones Android con arquitectura *DDD en capas / MVVM*, `StateFlow`, inyección de dependencias con Hilt y cliente Retrofit sobre HTTPS.
+    2.  **Multiplatform Mobile Application (Flutter / Dart):** Aplicación móvil multiplataforma estructurada con `flutter_bloc`, `dio` y `flutter_secure_storage` orientada a catálogo comercial, trazabilidad QR, reseñas comunitarias, alertas de interés, favoritos y preferencias.
+    3.  **Local SQLite / Room Database (v5) & DataStore:** Base de datos embebida en Android que conserva parcelas, sensores, lecturas, pronósticos meteorológicos y recomendaciones de webhook para consulta sin conexión (`HU-OFF01`), junto con preferencias locales reactivas en DataStore.
+    4.  **Web Landing Page (HTML5 / CSS3 / JavaScript):** Sitio web institucional responsivo publicado en GitHub Pages (`LandingPage-TerraTech`), sin paso de compilación, con selector bilingüe EN/ES (inglés predeterminado), modal legal y PDFs con códigos éticos ACM/IEEE y CIP.
+    5.  **Backend REST API (C# / .NET 10 ASP.NET Core):** API modular organizada en Bounded Contexts (`Iam`, `Profile`, `Monitoring`, `InventoryManagement`, `Notification`, `CommercialManagement`, `CommunityManagement` y `Shared`), con autenticación JWT Bearer (HS256), filtro `X-Api-Key` (`SHA-256`) y Entity Framework Core.
+    6.  **Relational Database (Supabase PostgreSQL / MySQL):** Base de datos centralizada que persiste los esquemas de los Bounded Contexts en el esquema `terratech` de **Supabase PostgreSQL** en producción (desplegada junto con Cloud Run desde Sprint 3) y mantiene compatibilidad dual con **MySQL 8** en pruebas de integración.
 
 #### 2.5.3.3. Software Architecture Deployment Diagram
 
-El diagrama de despliegue representa la distribución de los artefactos
-de software en los entornos de hardware físico y cloud, detallando
-protocolos de red y seguridad:
+El diagrama de despliegue base representa la distribución inicial de artefactos en nodos físicos y cloud; la topología operativa vigente al cierre TB2 se detalla en la sección [4.1.4. Software Deployment Configuration](#414-software-deployment-configuration):
 
 ![Strategic Context Map](assets/images/strategic-ddd/c4-deployment.svg)
 
-- **Nodos de Infraestructura y Despliegue:**
-    - **Nodo Cliente - Smartphone Android:** Dispositivo que ejecuta la aplicación TerraTech. Utiliza Room para conservar y consultar información previamente descargada cuando no existe conexión. La sincronización de escrituras no forma parte del comportamiento acreditado en el Sprint 1.
-
-    - **Nodo Cloud - Infraestructura de despliegue:**
-        - **Backend REST API:** Servicio que ejecuta la API ASP.NET Core reutilizada por TerraTech y expone sus endpoints mediante HTTPS.
-        - **Base de datos relacional:** Servicio MySQL administrado en Aiven que conserva la información centralizada del backend. La conexión y las migraciones se gestionan mediante la configuración del entorno y Entity Framework Core.
-    - **Nodo SaaS Externo:** Servicios externos utilizados por TerraTech, como el proveedor de información climática y el servicio seleccionado para el envío de notificaciones push.
+- **Nodos de Infraestructura y Despliegue (vigente TB2):**
+    - **Nodo Cliente — Smartphone Android / Multiplataforma:** Ejecuta `App-Android-Terratech` (con Room v5 para soporte offline) y `terratech-flutter` (con almacenamiento seguro de sesión JWT).
+    - **Nodo Cloud — Google Cloud Run & GitHub Pages:** Ejecuta el contenedor ASP.NET Core de `BackEnd-TerraTech` (`https://terratech-api.lucemz.com/`) en Google Cloud Run con secreto gestionado por Secret Manager, y publica la Landing Page en GitHub Pages (`https://appmovil-novatech.github.io/LandingPage-TerraTech/`).
+    - **Base de datos gestionada — Supabase PostgreSQL:** Conserva los datos centralizados del backend en el esquema `terratech` mediante Npgsql y migraciones versionadas en EF Core.
+    - **Nodo SaaS Externo:** Integra `Open-Meteo API` para pronósticos georreferenciados e ingesta de webhooks autenticados.
 
 ## 2.6. Tactical-Level Domain-Driven Design
 
@@ -5947,19 +6050,97 @@ la mantenibilidad del sistema.
 | GlobalExceptionHandlerMiddleware.cs | ASP.NET Core Middleware | Middleware centralizado de gestión de excepciones no capturadas para transformarlas en respuestas normalizadas Problem Details. |
 | MiddlewareExtensions.cs | Middleware Extension | Método de extensión de IApplicationBuilder para registrar de forma limpia el middleware de excepciones globales en el pipeline HTTP. |
 
+### 2.6.7. Bounded Context: Commercial Management
+
+Bounded Context incorporado en la evolución del producto (TB2) para gestionar el catálogo comercial de productos agrícolas con trazabilidad, pedidos, seguimiento de interés/inactividad, favoritos y suscripciones de preferencias por categoría.
+
+#### 2.6.7.1. Domain Layer
+
+| Archivo | Tipo de Componente | Responsabilidad Principal |
+|:---|:---|:---|
+| Product.cs / ProductAudit.cs | Aggregate Root / Audit | Modela productos agrícolas publicados, precio, categoría, stock, dueño (`OwnerProfileId`) y umbral de inactividad comercial. |
+| Order.cs | Aggregate Root | Gestiona órdenes comerciales, validación y transición de estados mediante `OrderStatus` y `PaymentMethod`. |
+| FavoriteProduct.cs | Aggregate Root | Registra la relación de productos marcados como favoritos por cliente para alertas de precio y disponibilidad (US32). |
+| ProductPreference.cs | Aggregate Root | Almacena preferencias y suscripciones de categorías de interés por usuario (US31). |
+| CheckProductInactivityCommand.cs / ConfigureProductInterestThresholdCommand.cs / RegisterProductConsultationCommand.cs | Domain Commands | Comandos para registrar consultas mensuales, configurar umbrales de interés y evaluar inactividad comercial (US29). |
+| IProductRepository.cs / IOrderRepository.cs / IFavoriteProductRepository.cs / IProductPreferenceRepository.cs | Domain Repository Interfaces | Contratos de persistencia desacoplados para productos, órdenes, favoritos y preferencias. |
+
+#### 2.6.7.2. Interface Layer
+
+| Archivo | Tipo de Componente | Responsabilidad Principal |
+|:---|:---|:---|
+| ProductsController.cs | REST Controller | Expone CRUD de productos, registro de consultas, configuración de umbral e indicador de interés mensual (US29, US39, US40). |
+| OrdersController.cs | REST Controller | Gestiona creación, validación y actualización de estado de órdenes B2B/comerciales. |
+| ProductFavoritesController.cs | REST Controller | Administra favoritos y dispara notificaciones por cambios de precio o disponibilidad (US32). |
+| ProductPreferencesController.cs | REST Controller | Administra suscripciones por categoría y consulta de categorías disponibles (US31). |
+| ProductResource.cs / ProductInterestResource.cs / OrderResource.cs | Outbound Resources (DTOs) | Representaciones JSON REST de productos (incluyendo `ownerUserId` y `ownerProfileId`), métricas de interés y pedidos. |
+
+#### 2.6.7.3. Application Layer
+
+| Archivo | Tipo de Componente | Responsabilidad Principal |
+|:---|:---|:---|
+| ProductService.cs / IProductService.cs | Application Service | Orquesta creación/actualización de catálogo, consultas mensuales, verificación de inactividad y cálculo de alertas US29. |
+| FavoriteProductService.cs / IFavoriteProductService.cs | Application Service | Gestiona favoritos por usuario y evalúa notificaciones ante variación de precio o disponibilidad. |
+| ProductPreferenceService.cs / IProductPreferenceService.cs | Application Service | Gestiona preferencias por categoría y notifica al publicarse nuevos productos coincidentes (US31). |
+| OrderService.cs / IOrderService.cs | Application Service | Ejecuta creación, validación y cambios de estado de órdenes comerciales. |
+
+#### 2.6.7.4. Infrastructure Layer
+
+| Archivo | Tipo de Componente | Responsabilidad Principal |
+|:---|:---|:---|
+| ProductRepository.cs / OrderRepository.cs / FavoriteProductRepository.cs / ProductPreferenceRepository.cs | Repository Implementations | Implementan consultas y persistencia con Entity Framework Core para MySQL y PostgreSQL. |
+| ProductInactivityBackgroundService.cs | Background Hosted Service | Evalúa periódicamente (cada 24 horas) productos inactivos respecto a su umbral configurado para emitir alertas US29. |
+| ModelBuilderExtensions.cs | ORM Mapping Configuration | Configura tablas, restricciones e índices del Bounded Context `CommercialManagement`. |
+
+### 2.6.8. Bounded Context: Community Management
+
+Bounded Context implementado para la reputación comercial, perfiles públicos de comunidad y sistema de reseñas y calificaciones de productos agrícolas (Épica 11: US33–US37).
+
+#### 2.6.8.1. Domain Layer
+
+| Archivo | Tipo de Componente | Responsabilidad Principal |
+|:---|:---|:---|
+| Comment.cs / CommentAudit.cs | Aggregate Root / Audit | Modela reseñas y calificaciones (1 a 5 estrellas, longitud de contenido validada entre 10 y 500 caracteres según US35). |
+| CommunityProfile.cs / CommunityProfileAudit.cs | Aggregate Root / Audit | Representa perfiles comunitarios (`CommunityNickname`, `PublicBio`, `Reputation`, `VisibilityStatus`). |
+| ProductRatingSummary.cs | Value Object | Encapsula el promedio de calificación, total de reseñas y desglose por estrellas de cada producto. |
+| CreateCommentCommand.cs / UpdateCommentCommand.cs / DeleteCommentCommand.cs | Domain Commands | Comandos para publicar, editar y eliminar reseñas con verificación de autoría y no auto-reseña del dueño del producto. |
+| ICommentRepository.cs / ICommunityProfileRepository.cs | Domain Repository Interfaces | Contratos de acceso a reseñas, resúmenes de calificación y perfiles públicos. |
+
+#### 2.6.8.2. Interface Layer
+
+| Archivo | Tipo de Componente | Responsabilidad Principal |
+|:---|:---|:---|
+| CommentsController.cs | REST Controller | Expone endpoints para listar comentarios con filtro por calificación, consultar resumen de ratings, crear, editar y eliminar reseñas. |
+| CommunityProfilesController.cs | REST Controller | Administra creación, consulta y actualización de perfiles públicos comunitarios. |
+| CommentResource.cs / ProductRatingSummaryResource.cs / RatingBreakdownResource.cs / CommunityProfileResource.cs | Outbound Resources (DTOs) | DTOs REST para respuestas JSON tipadas de reseñas, resúmenes estadísticos y perfiles. |
+| CommentResourceFromEntityAssembler.cs / ProductRatingSummaryResourceFromEntityAssembler.cs | Assemblers / Mappers | Transforman entidades y agregaciones del dominio a recursos HTTP desacoplados. |
+
+#### 2.6.8.3. Application Layer
+
+| Archivo | Tipo de Componente | Responsabilidad Principal |
+|:---|:---|:---|
+| CommentService.cs / ICommentService.cs | Application Service | Orquesta validación de longitud (10–500 caracteres), restricción de auto-reseña al dueño, resolución de autor mediante ACL con IAM y emisión de resumen. |
+| CommunityProfileService.cs / ICommunityProfileService.cs | Application Service | Orquesta creación, actualización y búsqueda de perfiles comunitarios por identificador o perfil de usuario. |
+
+#### 2.6.8.4. Infrastructure Layer
+
+| Archivo | Tipo de Componente | Responsabilidad Principal |
+|:---|:---|:---|
+| CommentRepository.cs / CommunityProfileRepository.cs | Repository Implementations | Persistencia de comentarios, cálculos de distribución de calificaciones y perfiles sobre EF Core (MySQL/PostgreSQL). |
+| ModelBuilderExtensions.cs | ORM Mapping Configuration | Configura entidades, índices y claves foráneas del Bounded Context `CommunityManagement`. |
+
 <div class="page"></div>
 
 # Capítulo III: Solution UI/UX Design
 
 ## 3.1. Product design
 
-El Product Design de **TerraTech** establece los lineamientos visuales, de organización y de navegación que permiten mantener una experiencia coherente entre la Landing Page y la aplicación móvil. Para la TB1 se reutiliza la Landing Page desarrollada previamente para el proyecto, adaptando su documentación al alcance actual de TerraTech y manteniendo una implementación web basada en **HTML5, CSS3 y JavaScript**.
+El Product Design de **TerraTech** establece los lineamientos visuales, de organización y de navegación entre la Landing Page pública y los clientes móviles. A lo largo del ciclo de vida del proyecto la Landing Page evolucionó en dos cortes documentados dentro del repositorio [`LandingPage-TerraTech`](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech):
 
-La propuesta de diseño busca comunicar de manera sencilla el propósito de TerraTech y permitir que un visitante comprenda rápidamente cómo la solución integra sensores IoT y servicios digitales para apoyar el monitoreo agrícola. La Landing Page funciona como el principal punto de presentación del producto y orienta al usuario hacia la propuesta de valor, las características principales, la información del proyecto y la solicitud de una demostración.
+1. **Línea base TB1/AV2 (`ff7785e`):** implementación estática inicial HTML5/CSS3/JS en español por defecto (`es_PE`), tipografía **Inter**, secciones de beneficios, soluciones, **Planes** (*Plan Pro* / *Empresarial*) y **Contacto** con formulario de demostración.
+2. **Rediseño integral TB2 (`7856a9f` -> `993c88b`):** reconstrucción completa sin dependencias de compilación sobre identidad visual **Bricolage Grotesque + Inter**, paleta muestreada del campo agrícola (`#0f3523`, `#2e7d32`, `#f2c230`), inglés predeterminado (`en_US`) con selector bilingüe **ES / EN**, capturas reales de la aplicación Android en producción, integración del video oficial en YouTube (`fQqUtdN2Ubk`), eliminación de planes y formulario ficticio, contacto directo por WhatsApp y diálogo modal/PDF de Términos y Condiciones con principios éticos **ACM/IEEE** y **CIP**.
 
-El diseño considera los tres segmentos objetivo identificados para TerraTech: pequeños y medianos agricultores, proveedores y asesores de insumos agrícolas, y clientes finales o compradores. Debido a que estos usuarios presentan distintos niveles de experiencia tecnológica, se prioriza una interfaz limpia, una jerarquía visual clara, textos breves y acciones fácilmente identificables.
-
-Asimismo, el diseño mantiene consistencia con la experiencia móvil definida para TerraTech, reutilizando una identidad visual basada en tonos relacionados con agricultura, sostenibilidad y tecnología, y asegurando que la Landing Page pueda visualizarse correctamente tanto en navegadores de escritorio como en dispositivos móviles.
+La propuesta de diseño busca que pequeños y medianos agricultores, proveedores/asesores de insumos agrícolas y compradores finales comprendan el funcionamiento de la plataforma con una jerarquía clara, textos breves y controles táctiles amplios, sin presentar capacidades inexistentes ni diagnósticos sustitutivos de un agrónomo.
 
 
 ### 3.1.1. Style Guidelines
@@ -5997,98 +6178,53 @@ El uso de un símbolo vectorial en lugar de una imagen rasterizada permite conse
 
 ##### Typography
 
-Para la Landing Page se establece **Inter** como familia tipográfica principal. La fuente se autoaloja en el repositorio dentro de `public/fonts/`, con los pesos 400 y 700 y su licencia SIL Open Font License, evitando depender de un servicio externo para la carga tipográfica.
+En la versión vigente (**TB2**, `993c88b`), la Landing Page combina **Bricolage Grotesque** (`public/fonts/bricolage-grotesque.woff2`, pesos 400–800, `--font-display`) para títulos y numerales con **Inter** (`public/fonts/inter.woff2`, pesos 400–700, `--font-body`) para cuerpo de texto y controles, ambas autoalojadas con `font-display: swap` y precargadas mediante `<link rel="preload">` (superando la versión inicial TB1 `ff7785e`, que empleaba únicamente Inter `regular`/`bold`).
 
-La declaración de la fuente utiliza `font-display: swap`, de modo que el texto se muestra con una tipografía de sistema mientras Inter se descarga, sin bloquear el primer renderizado.
-
-La jerarquía tipográfica propuesta es la siguiente:
-
-| Elemento | Tamaño aproximado | Peso | Uso |
-|:---|:---:|:---:|:---|
-| H1 | 36–56 px | 700 | Mensaje principal del Hero |
-| H2 | 28–36 px | 700 | Títulos de secciones |
-| H3 | 20–24 px | 700 | Títulos de características y tarjetas |
-| Hero description | 18–20 px | 400 | Texto introductorio del Hero |
-| Body | 16 px | 400 | Textos descriptivos, con interlineado 1.5 |
-| Small | 14 px | 400 | Información complementaria |
-| Button | 16 px | 700 | Call To Action |
-
-En Desktop, el H1 alcanza 56 px y el H2 36 px. A partir del breakpoint de 800 px, el H1 se reduce a 36 px y el H2 a 28 px, conservando la jerarquía visual sin provocar desbordamientos horizontales. La descripción del Hero pasa de 20 px a 18 px en ese mismo punto de corte.
-
-Los botones y campos de formulario mantienen una altura mínima de 48 px para asegurar un área de interacción adecuada, y los textos principales se mantienen en 16 px como mínimo para evitar problemas de lectura en pantallas reducidas.
+| Elemento / Token CSS (`993c88b`) | Valor vigente | Uso |
+|:---|:---:|:---|
+| `h1` (`--heading-xl`) | `clamp(40px, 5.6vw, 72px)` (700) | Titular principal del Hero |
+| `h2` (`--heading-lg`) | `clamp(32px, 4.2vw, 54px)` (700) | Títulos de sección |
+| `.feature-title` (`--heading-md`) | `clamp(30px, 3.4vw, 44px)` (700) | Bloques de funcionalidades Android |
+| `.measure-unit` (`--numeral`) | `clamp(64px, 8vw, 104px)` (700) | Unidades destacadas (`%`, `°C`, `ppm`) |
+| `h3` (`--title-sm`) | `20px` desktop / `19px` ≤ 860 px | Subtítulos de tarjetas y pasos |
+| Cuerpo (`--text-base` / `--text-lg`) | `17px`–`19px` (`16px`–`17px` móvil) | Párrafos descriptivos (`line-height: 1.6`) |
+| Botón (`.button`) | `16px` (600), altura mínima `48px` | Acciones primarias, secundarias y ghost |
 
 
 ##### Colors
 
-La identidad cromática de la Landing Page mantiene coherencia con la propuesta visual utilizada en la aplicación móvil de TerraTech.
+La identidad cromática TB2 mantiene el verde agrícola institucional y amplía la paleta con tonos muestreados de la fotografía aérea de parcelas definida en `:root` dentro de `public/css/styles.css`:
 
-| Nombre | HEX | Uso principal |
+| Token / Nombre | HEX | Uso principal |
 |:---|:---:|:---|
-| Verde TerraTech | `#2E7D32` | Color principal, botones CTA, títulos destacados e indicadores positivos |
-| Verde TerraTech hover | `#1B5E20` | Estado hover de botones y enlaces principales |
-| Verde TerraTech suave | `#E8F5E9` | Fondos de realce y superficies secundarias |
-| Ámbar TerraTech | `#F59E0B` | Elementos de atención, detalles visuales y estados de precaución |
-| Ámbar fondo | `#FEF3C7` | Fondo de los avisos y mensajes preventivos |
-| Ámbar texto | `#92400E` | Texto de los avisos, con contraste suficiente sobre el fondo ámbar |
-| Verde éxito | `#F0FDF4` | Fondo del mensaje de confirmación del formulario |
-| Rojo de alerta | `#EF4444` | Acento de los mensajes de error |
-| Rojo texto | `#B91C1C` | Texto de los mensajes de error, con contraste suficiente sobre fondo blanco |
-| Blanco | `#FFFFFF` | Fondos de tarjetas, superficies y contraste |
-| Gris muy claro | `#F8FAFC` | Fondo general de la página |
-| Gris oscuro | `#0F172A` | Títulos y textos de mayor énfasis |
-| Gris medio | `#334155` | Color base del texto del cuerpo |
-| Gris secundario | `#64748B` | Texto secundario y anotaciones de apoyo |
-| Gris borde | `#E2E8F0` | Bordes de tarjetas, separadores y miniaturas |
-| Gris borde de control | `#CBD5E1` | Bordes de campos de formulario y controles |
+| `--color-forest` (Verde bosque) | `#0f3523` | `theme-color`, fondo principal del Hero, pie de página y acento de marca |
+| `--color-forest-deep` | `#0a2618` | Degradados de contraste y fondos profundos de presentación |
+| `--color-leaf` (Verde TerraTech) | `#2e7d32` | Botones primarios (`.button-primary`), enlaces y marca vectorial |
+| `--color-leaf-hover` | `#1f5f24` | Estado hover de acciones primarias y bordes secundarios |
+| `--color-maize` (Ámbar / Maíz) | `#f2c230` | CTA de alto contraste en Hero (`.button-accent`), pines y selección |
+| `--color-maize-ink` | `#9a6a00` | Contraste accesible sobre fondo claro para unidades de temperatura |
+| `--color-soil` | `#7a5a3c` | Unidad de nutrientes (`ppm`) e identidad de suelo labrado |
+| `--color-mist` / `--color-surface` | `#f1f5ee` / `#ffffff` | Superficies alternas de sección y tarjetas limpias |
+| `--color-ink` / `--color-body` / `--color-muted` | `#13231a` / `#36463c` / `#55655b` | Jerarquía tipográfica de títulos, cuerpo y notas auxiliares |
+| `--color-whatsapp` | `#147a3b` | Botón flotante de contacto directo por WhatsApp |
+| `--color-warning-bg` / `--color-warning-text` | `#fdf3d0` / `#6f4d00` | Aviso destacado de aceptación obligatoria en el modal de Términos y Condiciones |
 
-El verde `#2E7D32` funciona como color principal por su relación con el sector agrícola y la sostenibilidad. El ámbar `#F59E0B` actúa como color de apoyo para resaltar información que requiere atención.
-
-La paleta se define como variables CSS en un único bloque `:root`, de modo que los estados de interacción, los avisos y los mensajes de error se resuelvan sin duplicar valores hexadecimales a lo largo de la hoja de estilos.
-
-Los colores de estado nunca deben utilizarse como único medio de comunicación. Siempre deben complementarse con texto, íconos o etiquetas para mantener la accesibilidad.
+La regla de accesibilidad se conserva intacta respecto a TB1: ningún estado o métrica depende únicamente del color, acompañándose siempre de texto, unidades explícitas y atributos ARIA.
 
 
 ##### Spacing and Layout
 
-La interfaz utiliza una escala de espaciado basada en múltiplos de **4 px**, declarada como variables CSS en el bloque `:root`. De esta forma, márgenes, paddings, botones, tarjetas y secciones comparten la misma retícula.
+La Landing Page TB2 utiliza un contenedor fluido `--container-max: 1200px` (`width: min(1200px, calc(100% - var(--gutter) * 2))`), altura de encabezado `--header-height: 72px` (`64px` en móvil), radios graduados (`--radius-pin: 4px` hasta `--radius-panel: 28px` y `--radius-pill: 999px`) y espaciado vertical fluido `--section-space: clamp(64px, 9vw, 120px)`.
 
-| Token | Valor | Uso |
-|:---|:---:|:---|
-| `--space-1` | 4 px | Separación mínima entre elementos muy próximos |
-| `--space-2` | 8 px | Separación interna breve |
-| `--space-3` | 12 px | Separación interna en componentes compactos |
-| `--space-4` | 16 px | Padding interno estándar |
-| `--space-6` | 24 px | Separación entre componentes |
-| `--space-8` | 32 px | Separación entre bloques |
-| `--space-12` | 48 px | Separación entre grupos de contenido |
-| `--space-16` | 64 px | Espacios amplios del layout |
-| `--space-24` | 96 px | Espacios principales del layout |
-
-Los tokens de layout complementan la escala de espaciado:
-
-| Token | Valor | Uso |
-|:---|:---:|:---|
-| `--container-max` | 1200 px | Ancho máximo del contenedor central |
-| `--control-height` | 48 px | Altura mínima de botones y campos |
-| `--section-space` | 56 px móvil / 96 px desktop | Espaciado vertical entre secciones |
-| `--radius-field` | 8 px | Campos de formulario, avisos y miniaturas |
-| `--radius-button` | 12 px | Botones y controles |
-| `--radius-card` | 16 px | Tarjetas de contenido |
-| `--radius-pill` | 999 px | Etiquetas de formato cerrado, como los tipos de suelo |
-
-La Landing Page utiliza un contenedor central con ancho máximo para evitar líneas de texto excesivamente largas en pantallas grandes. En dispositivos móviles, los componentes se reorganizan verticalmente.
-
-Los botones principales poseen un área suficientemente amplia para facilitar la interacción táctil. Las tarjetas utilizan bordes redondeados, espacio interno uniforme y separación clara entre elementos.
-
-El layout es fluido: el contenedor se resuelve con `min(1200px, 100% - 64px)` y la hoja de estilos no define un ancho mínimo, por lo que el contenido se adapta progresivamente al espacio disponible. La adaptación se organiza en tres breakpoints:
+La adaptación responsive emplea CSS Grid y Flexbox en tres puntos de corte reales verificados en `public/css/styles.css`:
 
 | Breakpoint | Ajustes principales |
 |:---:|:---|
-| 1150 px | Las opciones de navegación pasan de etiquetas a botones compactos y el menú colapsa |
-| 800 px | El H1 baja a 36 px y el H2 a 28 px; las secciones pasan a una sola columna |
-| 600 px | Ajustes finos de espaciado y de texto auxiliar |
+| `max-width: 1079px` | Menú principal colapsa a botón hamburguesa (`.menu-toggle`, `44 × 44 px`), botones ES/EN alcanzan `44 px` de alto y la grilla del equipo pasa a 3 columnas |
+| `max-width: 860px` | El Hero apila la fotografía (`5/4`) sobre el texto, el botón flotante de WhatsApp se compacta a círculo táctil de `48 × 48 px` y las secciones de producto/FAQ pasan a 1 columna |
+| `max-width: 600px` | Botones Hero al 100 % de ancho, sección de sensores y equipo en 1 columna compacta y modal de Términos con padding de `20 px` |
 
-La reorganización de los componentes se resuelve mediante CSS Grid y Flexbox, evitando desbordamiento horizontal en los anchos evaluados durante la validación de la interfaz.
+Asimismo, la hoja de estilos contempla `@media (prefers-reduced-motion: reduce)` para desactivar animaciones de trazado de polígonos, pines de lectura y transiciones del modal cuando el usuario prefiere movimiento reducido.
 
 
 ### 3.1.2. Information Architecture
@@ -6100,196 +6236,145 @@ Al tratarse de una Landing Page orientada principalmente a presentar TerraTech y
 
 #### 3.1.2.1. Organization Systems
 
-La Landing Page utiliza principalmente un sistema de organización **jerárquico y por tópicos**.
+La Landing Page utiliza principalmente un sistema de organización **jerárquico y por tópicos**. Primero presenta la propuesta de valor junto con datos de referencia sobre la parcela (`#inicio`), continúa con las variables medidas (`#sensores`) y los tres pasos de adopción (`#como-funciona`), muestra las capacidades reales de la aplicación móvil Android mediante capturas interactivas (`#funciones`), enlaza el video *About-the-Product* (`#producto`), presenta al equipo NovaTech (`#equipo`), resuelve dudas mediante un acordeón FAQ (`#preguntas`) y ofrece acceso directo por WhatsApp y documentación legal (`#terms-modal` y PDFs descargables en el Footer).
 
-La organización jerárquica presenta primero la información general del producto y posteriormente información más específica. De esta forma, el visitante conoce inicialmente la propuesta de valor de TerraTech, continúa con sus características y finalmente puede conocer el proyecto, el equipo y solicitar una demostración.
-
-La organización por tópicos agrupa la información según su función dentro de la página.
-
-La estructura principal queda definida de la siguiente manera:
+Respecto a la versión inicial TB1 (`ff7785e`), en el rediseño TB2 (`993c88b`) se retiraron las secciones `#planes` (*Plan Pro S/ 50*, *Empresarial*) y `#contacto` (formulario de demostración) para mantener coherencia estricta con el producto implementado y los principios de veracidad profesional.
 
 ```text
-Landing Page TerraTech
+Landing Page TerraTech (v2 / TB2 - commit 993c88b)
 │
 ├── Inicio (#inicio)
-│   ├── Propuesta de valor
-│   ├── Texto introductorio
-│   └── Call To Action: Solicitar demostración
+│   ├── Fotografía aérea de parcelas con polígonos SVG animados y pines de ejemplo (52.3 %, 25.6 °C, 35.0 ppm)
+│   ├── Propuesta de valor ("Monitor your plot with soil data.")
+│   └── CTAs: See features / Watch video
 │
-├── Beneficios (#beneficios)
-│   ├── Registro e inicio de sesión
-│   ├── Perfil y parcelas
-│   ├── Registro de sensor
-│   ├── Selección de parcela
-│   ├── Indicadores del suelo
-│   ├── Historial de mediciones
-│   └── Consulta sin conexión
+├── Sensores (#sensores)
+│   └── Métricas de suelo (%, °C, ppm)
 │
-├── Soluciones (#soluciones)
-│   ├── Explicación de la integración sensores + app
-│   ├── Resumen del alcance funcional de la TB1
-│   └── Visor de pantallas de la app (Indicadores, Histórico, Sin conexión)
+├── Cómo funciona (#como-funciona)
+│   └── Flujo en 3 pasos (Cuenta y parcela -> Vincular sensor -> Consultar suelo offline)
 │
-├── Planes (#planes)
-│   ├── Plan Pro
-│   └── Plan Empresarial
+├── Funcionalidades en la app (#funciones)
+│   ├── Bloque 1: Know your soil (tabs Indicators / History)
+│   ├── Bloque 2: Draw your plot (polígono 10.4253 ha, 4 vértices)
+│   └── Bloque 3: Check your data offline (lectura guardada + aviso > 30 min)
 │
-├── Equipo (#equipo)
-│   └── Cinco integrantes de NovaTech con fotografía, nombre y rol
+├── Sobre el producto (#producto)
+│   └── Video oficial en YouTube (fQqUtdN2Ubk) mediante fachada diferida + enlace externo
 │
-├── Contacto (#contacto)
-│   └── Formulario de solicitud de demostración
+├── Equipo NovaTech (#equipo)
+│   └── Cinco integrantes con fotografía `.webp` y rol asignado
 │
-└── Footer
-    ├── Enlaces del proyecto e informe
-    └── Crédito de la fotografía agrícola
+├── Preguntas frecuentes (#preguntas)
+│   └── 5 preguntas desplegables (<details>/<summary>)
+│
+├── Contacto directo flotante
+│   └── Botón WhatsApp hacia canal oficial de consultas
+│
+└── Footer y Documentación Legal
+    ├── Enlaces internos, crédito fotográfico Unsplash y descarga directa de PDF T&C
+    └── Modal interactivo <dialog id="terms-modal"> (11 secciones, incluye Ética ACM/IEEE [9] y CIP [10])
 ```
 
 #### 3.1.2.2. Labelling Systems
 
-El sistema de etiquetado de la Landing Page de **TerraTech** utiliza términos breves, comprensibles y orientados al usuario final. Debido a que la página tiene como objetivo presentar la propuesta de valor de la solución y facilitar el acceso a sus principales contenidos, se evita exponer nombres técnicos internos, Bounded Contexts o conceptos de implementación que no aporten valor al visitante.
+El sistema de etiquetado utiliza términos claros en **inglés por defecto (`en_US`)** y **español (`es_419`)**, conmutables mediante el selector **ES / EN** del encabezado sin recargar la página ni emplear bibliotecas externas. Todas las etiquetas y textos alternativos se gestionan mediante atributos `data-i18n` resueltos desde los diccionarios JSON en `public/js/i18n.js?v=3`, persistiendo la preferencia en `localStorage`.
 
-Las etiquetas se mantienen consistentes entre el Navbar, los títulos de las secciones y los Call To Action.
-
-| Etiqueta | Propósito |
+| Etiqueta (EN / ES) | Sección / Propósito |
 |:---|:---|
-| **Inicio** | Presentar la propuesta de valor principal de TerraTech. |
-| **Beneficios** | Resumir las capacidades que el visitante podrá encontrar en la aplicación. |
-| **Soluciones** | Explicar cómo se relacionan los sensores, los servicios y la aplicación, y mostrar el alcance funcional de la TB1. |
-| **Planes** | Presentar el plan Pro y la opción Empresarial. Al tratarse de una sección de contenido informativa, su presencia no implica que exista una lógica comercial implementada en el backend. |
-| **Equipo** | Presentar al equipo NovaTech responsable del proyecto. |
-| **Contacto** | Permitir que el visitante solicite información o una demostración. |
-| **Solicitar demostración** | Call To Action principal, presente en el Hero, en el Header y en el formulario. |
-| **Conocer funcionalidades** | Call To Action secundario que dirige a la sección de Beneficios. |
-| **Contactar con nosotros** | Call To Action asociado al plan Empresarial. |
-
-En la sección de Beneficios se utilizan siete etiquetas que reflejan directamente las historias priorizadas de la TB1: **Registro e inicio de sesión**, **Perfil y parcelas**, **Registro de sensor**, **Selección de parcela**, **Indicadores del suelo**, **Historial de mediciones** y **Consulta sin conexión**.
-
-La sección de Soluciones presenta un resumen del alcance funcional con las etiquetas **Acceso seguro**, **Parcelas y perfil**, **Sensores asociados**, **Últimas mediciones**, **Histórico de 7 y 30 días** e **Información descargada**. El visor de pantallas de la aplicación se opera mediante tres pestañas: **Indicadores**, **Histórico** y **Sin conexión**.
-
-Los títulos de sección emplean las etiquetas **Beneficios y características**, **Tecnología para conocer mejor tu suelo**, **Elige cómo empezar con TerraTech**, **Equipo NovaTech** y **Solicita una demostración**, manteniendo correspondencia con la función que cumple cada bloque.
-
-Los Call To Action utilizan expresiones directas como **“Solicitar demostración”** y **“Conocer funcionalidades”**, reduciendo ambigüedad y facilitando que el visitante comprenda la acción disponible.
-
-La Landing Page se publica en **español e inglés**, con el español como idioma predeterminado. El usuario cambia de idioma mediante un selector **ES / EN** situado en el Header. Ninguna etiqueta se escribe directamente en el HTML: todas se gestionan como claves de traducción en los diccionarios `public/i18n/es.json` y `public/i18n/en.json`, que el motor de `public/js/i18n.js` carga y aplica sobre la página mediante atributos `data-i18n`, sin recurrir a librerías externas.
-
-La cobertura de traducción comprende el contenido, la navegación, las etiquetas del formulario, los mensajes de validación y confirmación, los textos accesibles y los metadatos del documento. Este último punto se detalla en `3.1.2.3 SEO Tags and Meta Tags`.
-
-La preferencia de idioma se guarda en `localStorage`, por lo que se conserva al recargar la página. Las capturas originales de la aplicación Android permanecen en español, por lo que no se traducen; lo que sí se traduce son sus descripciones y textos alternativos, y el visor de pantallas informa de manera explícita el idioma original de las imágenes.
-
-Si la carga de los diccionarios falla, la página conserva el contenido original en español y los controles que dependen de la traducción permanecen deshabilitados, evitando presentar una interfaz incompleta. Al utilizar `fetch`, la Landing Page requiere servirse sobre HTTP; abrir el archivo `index.html` directamente desde el sistema de archivos no permite cargar los diccionarios, por lo que la revisión local se realiza mediante un servidor como Live Server o `python -m http.server`.
-
+| **Sensors / Sensores** (`#sensores`) | Presenta las magnitudes medidas: humedad (`%`), temperatura (`°C`) y nutrientes (`ppm`). |
+| **How it works / Cómo funciona** (`#como-funciona`) | Explica la puesta en marcha en tres pasos en la aplicación Android. |
+| **Features / Funcionalidades** (`#funciones`) | Agrupa las capturas reales de Android en *Know your soil*, *Draw your plot* y *Check your data offline*. |
+| **Watch video / Ver video** (`#producto`) | Call To Action principal en barra superior y Hero; lleva al video *About-the-Product* (`fQqUtdN2Ubk`). |
+| **Team / Equipo** (`#equipo`) | Presenta a los cinco integrantes de NovaTech. |
+| **FAQ / Preguntas** (`#preguntas`) | Acordeón de preguntas frecuentes sobre conectividad, hardware y alcance. |
+| **Terms and conditions / Términos y condiciones** | Abre `#terms-modal` o descarga `public/docs/terratech-terms-and-conditions.pdf` con las cláusulas legales y éticas (ACM/IEEE y CIP). |
 
 #### 3.1.2.3. SEO Tags and Meta Tags
 
-La Landing Page de TerraTech incorpora metadatos básicos orientados a facilitar su correcta visualización, descripción e indexación en navegadores, redes sociales y motores de búsqueda. La configuración se implementa directamente en HTML5 y se complementa con CSS3 y JavaScript para la presentación y las interacciones.
+Los metadatos HTML en `index.html` (`993c88b`) están configurados en inglés por defecto y se actualizan dinámicamente al seleccionar español:
 
-**Title**
+**Title (default EN / alterno ES)**
 
 ```text
+TerraTech | Monitor your plot with soil data
 TerraTech | Monitorea tu parcela con datos del suelo
 ```
 
 **Description**
 
 ```text
-Gestiona parcelas y sensores, consulta indicadores del suelo y revisa el histórico de humedad con TerraTech. Plan Pro por S/ 50 al mes.
+Check soil moisture, temperature and nutrients for your plots, map their boundaries, review moisture history and access saved data offline with TerraTech.
 ```
 
-Los metadatos implementados son:
-
-| Meta Tag | Valor |
+| Meta Tag / Recurso | Valor vigente (`993c88b`) |
 |:---|:---|
-| Charset | `utf-8` |
-| Viewport | `width=device-width, initial-scale=1` |
-| Theme color | `#2e7d32` |
-| Language (`html lang`) | `es` |
-| Open Graph title | `TerraTech \| Monitorea tu parcela con datos del suelo` |
-| Open Graph description | Igual que la descripción del documento |
-| Open Graph type | `website` |
-| Open Graph locale | `es_PE` |
-| Favicon | `public/favicon.svg`, declarado como imagen SVG |
-| Preload de fuentes | `inter-regular.ttf` e `inter-bold.ttf`, con `crossorigin` |
-| Scripts | `i18n.js` y `main.js`, cargados con `defer` |
-
-El atributo `lang` del elemento raíz declara el idioma del documento y se actualiza al cambiar el idioma de la interfaz, de modo que los lectores de pantalla interpretan el texto con la pronunciación correspondiente.
-
-La etiqueta `viewport` garantiza la adaptación del contenido a smartphones y otros dispositivos de pantalla reducida. El color de tema hace que la barra de direcciones del navegador móvil adopte el verde institucional de TerraTech.
-
-Los metadatos de Open Graph permiten que el enlace compartido en redes sociales muestre el título, la descripción y el idioma correctos. El `title` y la `description` se gestionan además desde los diccionarios de idioma, por lo que cada versión de la página declara sus propios valores.
-
-La precarga de las dos variantes de Inter evita que la tipografía principal se descargue después del primer renderizado, reduciendo el desplazamiento visual del texto.
-
+| Charset / Viewport | `utf-8` / `width=device-width, initial-scale=1` |
+| Theme color | `#0f3523` (en línea base `ff7785e`: `#2e7d32`) |
+| Language (`html lang`) | `en` por defecto (actualizado dinámicamente entre `en` y `es`) |
+| Open Graph title & URL | `TerraTech \| Monitor your plot with soil data` — `https://appmovil-novatech.github.io/LandingPage-TerraTech/` |
+| Open Graph image & Twitter | `share.jpg` (`1200 × 630 px`) con `summary_large_image` |
+| Open Graph locale | `en_US` (`es_419` al cambiar a español) |
+| Favicon | `public/favicon.svg` (`image/svg+xml`) |
+| Preload de fuentes | `bricolage-grotesque.woff2` e `inter.woff2`, con `crossorigin` |
+| Scripts / Hojas | `styles.css?v=2`, `i18n.js?v=3` y `main.js?v=3` con `defer` |
 
 #### 3.1.2.4. Searching Systems
 
-La Landing Page de TerraTech presenta un volumen reducido y estructurado de información, por lo que para la TB1 **no se requiere un motor de búsqueda interno**.
-
-La localización del contenido se resuelve mediante el Navbar y enlaces internos que permiten desplazarse directamente hacia cada sección de la página.
-
-Esta decisión responde a tres criterios:
-
-- La información se concentra en una única Landing Page.
-- El número de secciones es reducido y fácilmente identificable.
-- Incorporar una barra de búsqueda no aportaría valor adicional en el alcance actual.
-
-El visitante puede localizar rápidamente la propuesta de valor, los beneficios, las soluciones, los planes, el equipo y el formulario de contacto mediante la navegación principal.
-
-En futuras iteraciones, si TerraTech incorpora documentación, artículos, catálogos extensos u otros contenidos de mayor volumen, podría evaluarse la incorporación de un mecanismo de búsqueda específico.
-
+Debido a que la Landing Page concentra la presentación del producto en siete bloques verticales bien delimitados en una única página, **no requiere un motor de búsqueda interno**. El desplazamiento hacia sensores, funcionamiento, capturas, video, equipo o preguntas frecuentes se resuelve en un clic desde la barra superior y desde el pie de página.
 
 #### 3.1.2.5. Navigation Systems
 
-La Landing Page de TerraTech utiliza un sistema de navegación global mediante un **Navbar** ubicado en la parte superior de la interfaz.
-
-La navegación sigue una estructura lineal y predecible:
+La navegación global utiliza un encabezado pegajoso (`.site-header`) con enfoque directo y predecible:
 
 ```text
-Inicio → Beneficios → Soluciones → Planes → Equipo → Contacto
+Sensors (#sensores) -> How it works (#como-funciona) -> Features (#funciones) -> Team (#equipo) -> FAQ (#preguntas) -> CTA Watch video (#producto)
 ```
 
-Cada opción se asocia a un identificador HTML que desplaza al usuario hacia la sección correspondiente dentro de la misma página.
-
-Como primer elemento enfocable del documento, la Landing Page incluye un enlace de salto **“Ir al contenido”** que permite a quien navega con teclado o lector de pantalla saltar directamente al contenido principal, evitando recorrer el Header en cada visita.
-
-El botón **“Solicitar demostración”** funciona como Call To Action principal, presente en el Header, en el Hero y en el propio formulario, y dirige al visitante hacia la sección de contacto.
-
-En Desktop, las opciones principales permanecen visibles horizontalmente. En Mobile, el menú se adapta a un formato de tipo hamburguesa controlado mediante JavaScript para reducir el espacio ocupado por la navegación.
-
-La navegación entre secciones se resuelve mediante `smooth scrolling`. Al seleccionar una opción desde el menú móvil, el menú se cierra automáticamente y el contenido se desplaza hasta la sección correspondiente.
-
-El Footer complementa la navegación proporcionando acceso directo a los enlaces del proyecto y del informe, e incluye el crédito de la fotografía agrícola utilizada.
-
-Debe considerarse que las secciones comerciales de la Landing Page, como **Planes**, funcionan como contenido informativo. Su presencia permite documentar la estructura visual completa del sitio, aunque el alcance funcional de la TB1 se concentra en registro, inicio de sesión, perfil, gestión de parcelas, asociación y selección de sensores, indicadores del suelo, histórico de mediciones y consulta de información previamente descargada.
-
-La interfaz incorpora además un conjunto de medidas de accesibilidad orientadas a garantizar que el contenido sea operable mediante teclado y comprensible por tecnologías de asistencia.
-
-Como primer elemento enfocable del documento, la Landing Page incluye un enlace de salto **“Ir al contenido”** dirigido al contenido principal. El atributo `lang` del elemento raíz declara el idioma y se actualiza según el idioma activo, mientras que cada `section` referencia su título mediante `aria-labelledby` y el navbar y el selector de idioma incorporan su propio `aria-label`. La biblioteca de iconos SVG se marca como `aria-hidden` por tratarse de elementos decorativos.
-
-El visor de pantallas de la aplicación se implementa como `tablist` con `tab` y `tabpanel`, navegable con teclado y con gestión del foco. El formulario emplea `novalidate` con validación propia, asocia a cada campo su ayuda y su error mediante `aria-describedby`, y muestra los resultados en un contenedor con `role="status"`, `aria-live="polite"` y `aria-atomic`, de modo que el mensaje se anuncia sin interrumpir al usuario.
-
-El foco visible se representa mediante un contorno de 2 px en el color institucional, separado 4 px del elemento, y se respeta la preferencia `prefers-reduced-motion` desactivando las transiciones. Las imágenes declaran sus dimensiones para evitar desplazamientos de layout, y las del visor emplean carga diferida.
+- **Accesibilidad de teclado y lectores:** incluye enlace de salto **Skip to content** (`#main`), `aria-labelledby` en cada `<section>`, `tablist`/`tabpanel` navegable con teclado para alternar entre las vistas **Indicators** e **History**, acordeón nativo `<details>` para FAQ, y modal accesible `<dialog id="terms-modal">` con manejo de foco y cierre por tecla `Escape`.
+- **Responsive móvil:** por debajo de `1079 px`, el menú colapsa en botón hamburguesa controlado por `main.js` y se cierra automáticamente al seleccionar cualquier ancla interna.
+- **Canales externos:** botón flotante e enlace en pie hacia WhatsApp y descarga directa en nueva pestaña de `terratech-terms-and-conditions.pdf` (ES/EN según idioma seleccionado).
 
 
 
 ### 3.1.3. Landing Page UI Design
 
-El Landing Page UI Design de TerraTech materializa visualmente las Style Guidelines y la Information Architecture definidas previamente.
+El Landing Page UI Design de TerraTech materializa las Style Guidelines y la Information Architecture vigentes. Junto con los wireframes y mock-ups iniciales elaborados en la línea base TB1 (`ff7785e`), el producto evolucionó hacia la versión TB2 (`993c88b`) publicada en `https://appmovil-novatech.github.io/LandingPage-TerraTech/`.
 
-La Landing Page reutilizada se documenta considerando su implementación mediante **HTML5, CSS3 y JavaScript**, y se adapta al alcance funcional que será presentado en la TB1.
+#### Comparación visual: línea base TB1/AV2 (`ff7785e`) vs. rediseño TB2 (`993c88b`)
 
-La Landing Page no pretende simular que todas sus secciones dependen del backend. Su función principal es comunicar el producto. Por ello, las secciones de presentación y marketing conviven con una sección específica de **funcionalidades para el alcance TB1**, la cual refleja las historias que actualmente se encuentran contempladas por el backend y la aplicación Android:
+| Aspecto | Versión TB1/AV2 (`ff7785e`) | Versión vigente TB2 (`993c88b`) |
+|:---|:---|:---|
+| **Idioma predeterminado** | Español (`es_PE`) con conmutador `ES / EN` | **Inglés (`en_US`)** predeterminado con conmutador instantáneo `ES / EN` |
+| **Tipografía y paleta** | Inter (`regular`/`bold`), `#2E7D32`, `#F8FAFC` | **Bricolage Grotesque + Inter**, `#0f3523`, `#2e7d32`, `#f2c230`, `#f1f5ee` |
+| **Estructura y alcance** | Incluyó `#planes` (*Plan Pro S/ 50*) y formulario `#contacto` | Retira `#planes` y formulario sin backend; suma flujo en 3 pasos, galería real Android, video `fQqUtdN2Ubk`, FAQ `<details>`, WhatsApp FAB y modal legal (`#terms-modal`) |
+| **Ética y respaldo legal** | Enlaces informativos en Footer | Modal `#terms-modal` y PDFs descargables (ES/EN) con cláusulas explícitas **ACM/IEEE (sección 9)** y **CIP (sección 10)** |
 
-- **US06 — Registro:** creación de cuenta con nombre, correo, contraseña y confirmación, incluyendo validación de campos y correo duplicado.
-- **US07 — Inicio de sesión:** autenticación mediante JWT, presentación de errores y acceso únicamente a recursos propios.
-- **US09 — Perfil:** consulta y edición de datos personales y del terreno.
-- **US17 — Registro de sensor:** asociación de un dispositivo válido a una parcela propia, rechazando códigos inválidos o ya asociados.
-- **US11 — Selección de parcela/sensor:** selección de una parcela y consulta de sus dispositivos.
-- **US10 — Indicadores:** consulta de humedad, temperatura y nutrientes con fecha de actualización y aviso de datos desactualizados.
-- **US12 — Histórico:** consulta de humedad de los últimos 7 días, cambio a 30 días y visualización del detalle de una lectura.
-- **HU-OFF01 — Consulta sin conexión:** consulta de parcelas, sensores y mediciones previamente descargadas, indicando la antigüedad de la información.
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint2/landing-page-av2.png" alt="Landing Page TerraTech — Línea base TB1/AV2 (ff7785e)" style="width: 100%; max-width: 850px; height: auto;">
+</p>
 
-Se consideran versiones **Desktop Web Browser** y **Mobile Web Browser**, manteniendo el mismo contenido pero modificando la distribución de los componentes según el espacio disponible.
+<p align="center"><em>Figura 3.0a. Línea base TB1/AV2 de la Landing Page (commit ff7785e, español por defecto y sección Planes/Demo).</em></p>
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint4/landing-nueva-en.png" alt="Landing Page TerraTech — Rediseño TB2 en inglés predeterminado (993c88b)" style="width: 100%; max-width: 850px; height: auto;">
+</p>
+
+<p align="center"><em>Figura 3.0b. Rediseño TB2 de la Landing Page (commit 993c88b, inglés por defecto EN, Hero fotográfico con polígonos SVG y botón WhatsApp).</em></p>
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint4/landing-nueva-es.png" alt="Landing Page TerraTech — Rediseño TB2 conmutado a español ES (993c88b)" style="width: 100%; max-width: 850px; height: auto;">
+</p>
+
+<p align="center"><em>Figura 3.0c. Rediseño TB2 conmutado a español (ES) mostrando las lecturas de ejemplo sobre parcelas y navegación localizada.</em></p>
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint4/landing-terms-ethics.png" alt="Modal de Términos y Condiciones — Cláusulas éticas ACM/IEEE y CIP" style="width: 100%; max-width: 780px; height: auto;">
+</p>
+
+<p align="center"><em>Figura 3.0d. Modal de Términos y Condiciones (#terms-modal) con los principios de ética profesional ACM/IEEE (sección 9) y CIP (sección 10).</em></p>
+
+Se documentan asimismo los artefactos de diseño de la línea base TB1 elaborados por secciones (Desktop Web Browser y Mobile Web Browser):
 
 
 #### 3.1.3.1. Landing Page Wireframe
@@ -6624,47 +6709,57 @@ El prototipo funcional de la aplicación móvil se encuentra disponible para su 
 
 ### 4.1. Software Configuration Management
 
-La Gestión de la Configuración de Software en TerraTech garantiza 
-la trazabilidad, consistencia, integridad y mantenibilidad de los 
-artefactos generados tanto en la aplicación móvil nativa Android 
-como en el servicio Web API Backend.
+La Gestión de la Configuración de Software en TerraTech garantiza
+la trazabilidad, consistencia, integridad y mantenibilidad de los
+artefactos generados en la Landing Page, el servicio Web API Backend,
+la aplicación móvil nativa Android y la aplicación multiplataforma Flutter.
 
 #### 4.1.1. Software Development Environment Configuration
 
-Para garantizar un entorno de desarrollo homogéneo, reproducible y 
-libre de conflictos entre los integrantes del equipo NovaTech, 
-se establecieron las siguientes herramientas, SDKs y configuraciones 
+Para garantizar un entorno de desarrollo homogéneo, reproducible y
+libre de conflictos entre los integrantes del equipo NovaTech,
+se establecieron las siguientes herramientas, SDKs y configuraciones
 estandarizadas:
 
-- Entorno de Desarrollo para la Aplicacion Móvil
+- Entorno de Desarrollo para la Aplicación Móvil Nativa (Android)
   - IDE: Android Studio
-  - Lenguaje: Kotlin (versión 2.4)
-  - Framework UI: Jetpack Compose 
-  - Persistencia Local (Offline-First): Room Database v2.6+.
-  - Gestor de Dependencias: Gradle con versionamiento Catalogs (toml).
+  - Lenguaje: Kotlin (versión 2.x), cuya adopción en el ecosistema Android favorece la concisión y mantenibilidad frente al legado Java según evidencia empírica reciente ([Coppola et al., 2025](#bibliografía))
+  - Framework UI: Jetpack Compose (Material 3)
+  - Inyección de dependencias y red: Hilt y Retrofit / OkHttp
+  - Persistencia Local (Offline-First): Room Database v2.6+ (esquema v5) y DataStore
+  - Gestor de Dependencias: Gradle con Version Catalogs (`libs.versions.toml`)
+
+- Entorno de Desarrollo para la Aplicación Móvil Multiplataforma (Flutter)
+  - IDE: Android Studio / Visual Studio Code
+  - SDK: Flutter 3.47+ / Dart 3.13+, seleccionando una arquitectura limpia y pruebas de interfaz orientadas a mitigar los puntos de fricción frecuentes en gestión de estado e integración de SDK ([Alanazi & Alfayez, 2024](#bibliografía))
+  - Gestión de estado: `flutter_bloc` (`Bloc` y `ChangeNotifier`)
+  - Red y almacenamiento seguro: `dio` y `flutter_secure_storage`
 
 - Entorno de Desarrollo para el Backend
-  - IDE: Visual Studio Code/ JetBrains
-  - Framework: .NET 10 WEB Api.
+  - IDE: Visual Studio Code / JetBrains Rider
+  - Framework: .NET 10 Web API (ASP.NET Core)
   - Lenguaje: C# 13
-  - Persistencia/ORM: Entity Framework Core
-  - Autenticacion por JWT
-  - Documentacion de API: Swagger UI/ OpenAPI 3.0.
+  - Persistencia/ORM: Entity Framework Core (MySQL y PostgreSQL/Npgsql)
+  - Autenticación: JWT Bearer (HS256) y `X-Api-Key` para webhooks
+  - Documentación de API: Swagger UI / OpenAPI 3.0 (Swashbuckle)
+
+- Entorno de Desarrollo para la Landing Page
+  - IDE: Visual Studio Code
+  - Tecnologías: HTML5, CSS3 y JavaScript (ES6+) con diccionarios i18n JSON (`en`/`es`)
 
 #### 4.1.2. Source Code Management
 
-El código fuente de TerraTech se gestiona de manera centralizada en la 
-organización de GitHub AppMovil-Dato. Se adoptó la metodología de ramificación
-GitFlow adaptada para entregas incrementales y trabajo colaborativo iterativo.
-
-- Repositorios del Proyecto 
+El código fuente de TerraTech se gestiona de manera centralizada en la
+organización de GitHub **AppMovil-NovaTech**. Se adoptó el flujo de trabajo de ramificación
+GitFlow adaptado para entregas incrementales y trabajo colaborativo iterativo.
 
 - **Repositorios del proyecto**
 
-    - [terratech-project-report](https://github.com/AppMovil-Dato/terratech-project-report): documentación oficial del proyecto en Markdown.
-    - [App-Android-Terratech](https://github.com/AppMovil-Dato/App-Android-Terratech): código fuente de la aplicación nativa Android.
-    - [BackEnd-TerraTech](https://github.com/AppMovil-Dato/BackEnd-TerraTech): código fuente del backend REST desarrollado en C# y ASP.NET Core.
-    - [LandingPage-TerraTech](https://github.com/AppMovil-Dato/LandingPage-TerraTech): código fuente de la Landing Page.
+    - [terratech-project-report](https://github.com/AppMovil-NovaTech/terratech-project-report): documentación oficial del proyecto en Markdown.
+    - [App-Android-Terratech](https://github.com/AppMovil-NovaTech/App-Android-Terratech): código fuente de la aplicación nativa Android (Kotlin / Jetpack Compose).
+    - [terratech-flutter](https://github.com/AppMovil-NovaTech/terratech-flutter): código fuente de la aplicación multiplataforma Flutter (Dart).
+    - [BackEnd-TerraTech](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech): código fuente del backend REST desarrollado en C# y ASP.NET Core (.NET 10).
+    - [LandingPage-TerraTech](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech): código fuente de la Landing Page estática.
 
 - **GitFlow WorkFlow**
 
@@ -6900,6 +6995,80 @@ const getSoilData = async () => {
 };
 ```
 
+- **Convenciones para Kotlin (Android Nativo)**
+
+Para el desarrollo nativo en Android se siguen las **Kotlin Coding Conventions** oficiales y la arquitectura limpia por contexto delimitado (`domain`, `infrastructure`, `presentation`):
+
+- Utilizar `PascalCase` para clases, interfaces, composables y objetos (`HistoryScreen`, `MonitoringViewModel`, `FertilityZoneThresholds`).
+- Utilizar `camelCase` para propiedades, funciones y parámetros (`latestReading`, `registerSensor`), y `SCREAMING_SNAKE_CASE` para constantes.
+- Mantener una clase o componente principal por archivo (`check-kotlin-style.py` y `check-modularity.py`).
+- Externalizar textos visibles de UI en `res/values/strings.xml` (inglés por defecto) y `res/values-es/strings.xml` (español).
+
+- **Convenciones para C# (.NET / ASP.NET Core)**
+
+Para los servicios Web API REST en `.NET 10` se siguen las **C# Coding Conventions** de Microsoft y las guías internas de `docs/CODE_STYLE.md`:
+
+- Utilizar `PascalCase` para namespaces, clases, registros, métodos y propiedades públicas, y `camelCase` para parámetros y variables locales.
+- Separar cada Bounded Context en `Domain`, `Application`, `Infrastructure` e `Interfaces/REST` (controladores, recursos y assemblers).
+- Emplear sufijo `Async` en operaciones asíncronas y propagar `CancellationToken`.
+
+- **Convenciones para Dart (Flutter)**
+
+Para la aplicación multiplataforma Flutter se aplican las guías oficiales **Effective Dart** y verificación estática mediante `flutter analyze`:
+
+- Nombrar archivos en `snake_case` (`product_detail_screen.dart`, `auth_bloc.dart`), clases en `PascalCase` y miembros en `camelCase`.
+- Declarar constructores `const` en widgets inmutables y separar eventos, estados y BLoC/Controladores por archivo.
+- Evitar lógica de negocio en widgets; delegarla a repositorios, casos de uso y BLoCs.
+
+#### 4.1.4. Software Deployment Configuration
+
+La solución TerraTech se despliega de forma independiente por producto a partir de sus repositorios en GitHub (`AppMovil-NovaTech`), separando el sitio estático, la API REST con base de datos administrada y las aplicaciones móviles:
+
+1. **Landing Page (`LandingPage-TerraTech` → GitHub Pages):** la rama `main` publica automáticamente los archivos estáticos (`index.html`, `public/css/`, `public/js/`, `public/i18n/`, `public/docs/`, `public/images/`) en `https://appmovil-novatech.github.io/LandingPage-TerraTech/`.
+2. **Backend Web API (`BackEnd-TerraTech` → Google Cloud Run + Supabase PostgreSQL):**
+   - Construcción de imagen Docker multi-stage (`linux/amd64`, `.NET 10`) mediante `cloudbuild.manual.yaml` hacia Artifact Registry y despliegue en el servicio `backend-terratech-git` (`us-east1`, dominio personalizado `https://terratech-api.lucemz.com/`).
+   - Persistencia en **PostgreSQL administrado (Supabase)** bajo el esquema `terratech` (`Database__Provider=PostgreSql`, `Database__MigrateOnStartup=false` en producción y ejecución controlada de migraciones con `--migrate-only`).
+   - Gestión de secretos (`ConnectionStrings__DefaultConnection`, `TokenSettings__Secret`, `Email__ApiKey`, `Webhooks__ApiKey`) mediante Google Secret Manager y verificación de salud con `/health/live` y `/health/ready`.
+3. **Aplicaciones Móviles (`App-Android-Terratech` y `terratech-flutter` → Firebase App Distribution):**
+   - Compilación de artefactos instalables (`assembleDebug` / `assembleRelease` en Android nativo `com.novatech.terratech` y `flutter build apk` en Flutter `com.novatech.terratech.flutter`) apuntando al endpoint HTTPS `https://terratech-api.lucemz.com/`.
+   - Distribución a dispositivos físicos de prueba y usuarios de validación mediante **Firebase App Distribution** (en proceso de configuración de firma release y publicación para cierre TB2).
+
+**Deployment Diagram (C4 Model):**
+
+```mermaid
+flowchart TB
+    User["Usuarios Finales, Agricultores y Proveedores (Dispositivo Físico / Navegador)"]
+    Engine["Motor Externo de Recomendaciones (Webhook Client)"]
+
+    subgraph GH["GitHub Pages"]
+        Landing["Landing Page Estática (HTML5 / CSS3 / JS i18n)"]
+    end
+
+    subgraph GCP["Google Cloud Platform (us-east1)"]
+        CR["Google Cloud Run: backend-terratech-git (.NET 10 Web API)"]
+        SM["Secret Manager (JWT, DB, Resend, Webhook API Key)"]
+        CR -.-> SM
+    end
+
+    subgraph SUPA["Supabase"]
+        PG["PostgreSQL Administrado (Esquema terratech)"]
+    end
+
+    subgraph EXT["Servicios Externos"]
+        OM["Open-Meteo API (Pronóstico Climático)"]
+        RS["Resend API (Recuperación de Contraseña)"]
+        FAD["Firebase App Distribution (APK Android & Flutter)"]
+    end
+
+    User -->|"HTTPS"| Landing
+    User -->|"HTTPS REST + Bearer JWT (Android / Flutter)"| CR
+    Engine -->|"HTTPS POST + X-Api-Key"| CR
+    CR -->|"Npgsql TLS (Pooler 5432)"| PG
+    CR -->|"HTTPS"| OM
+    CR -->|"HTTPS"| RS
+    FAD -.->|"Instalación en dispositivo físico"| User
+```
+
 ### 4.2. Landing Page & Mobile Application Implementation
 
 #### 4.2.1. Sprint 1
@@ -7088,7 +7257,7 @@ El backend está desplegado en **Google Cloud Run**, proyecto `terratech-510620`
 
 | Paso | Implementación / evidencia |
 | --- | --- |
-| Construcción | Dockerfile multi-stag| | | | **Total estimado** | **98 horas** | | |e con SDK/runtime .NET 10, publicación Debug, usuario no root y plataforma linux/amd64. Fuente ab66a7f |
+| Construcción | Dockerfile multi-stage con SDK/runtime .NET 10, publicación Debug, usuario no root y plataforma linux/amd64. Fuente ab66a7f |
 | Repositorio e imagen | Cloud Build construye la imagen del commit de main en Artifact Registry; el trigger desplegó inicialmente una revisión que falló al interpretar la conexión |
 | Configuración HTTP | Servidor en 0.0.0.0 y PORT=8080 de Cloud Run; 16600 es el puerto de MySQL remoto, no el listener HTTP |
 | Credenciales | ConnectionStrings__DefaultConnection, TokenSettings__Secret, ASPNETCORE_ENVIRONMENT=Production y Database__MigrateOnStartup=true. Se documentan los nombres, sin valores secretos |
@@ -7120,8 +7289,7 @@ El incremento reutiliza el backend anterior y los artefactos de dominio y UI del
 | Rama individual | feature/rubens-fitzgerald-tb1-sprint1, creada desde origin/develop 1aa2092; integra los nueve subpuntos y evidencia en una rama independiente para revisión |
 | Landing Page | Implementación, internacionalización y publicación en GitHub Pages atribuidas a Barba Estrada, Bryan Eduardo mediante los commits de `LandingPage-TerraTech`; [historial](https://github.com/AppMovil-Dato/LandingPage-TerraTech/commits/main/) y [sitio publicado](https://appmovil-dato.github.io/LandingPage-TerraTech/). El diseño de 3.1.3 corresponde a Delgado Perez, James Caleb y se documenta por separado, sin atribuirle código. Faltan las capturas de analíticos de GitHub y las pantallas Desktop y Mobile reales que exige el checklist |
 
-**Interpretación:** separar contextos y archivos facilitó revisar cambios sin agrupar pantallas, DTOs y lógica; el contrato compartido evitó modificar rutas al cambiar de servidor local a Cloud Run. Las pruebas de dos cuentas y reinicio offline hicieron visible el trabajo de seguridad/persistencia. El fallo de despliegue se resolvió contrastando el error real y el formato de conexión, no cambiando el puerto de MySQL por el de HTTP.| **Prepared By** | Barba Estrada, Bryan Eduardo y Bendezú Navarro, Rúbens Fitzgerald |
-| **Attendees** | Barba Estrada, Bryan Eduardo; Bendezú Navarro, Rúbens Fitzgerald; Delgado Perez, James Caleb; Pariona Chacca, Angel Jose; Retuerto Rodriguez, Jorge Manuel |
+**Interpretación:** separar contextos y archivos facilitó revisar cambios sin agrupar pantallas, DTOs y lógica; el contrato compartido evitó modificar rutas al cambiar de servidor local a Cloud Run. Las pruebas de dos cuentas y reinicio offline hicieron visible el trabajo de seguridad/persistencia. El fallo de despliegue se resolvió contrastando el error real y el formato de conexión, no cambiando el puerto de MySQL por el de HTTP.
 
 **Mejoras para el próximo sprint:** registrar reunión/estimaciones antes de implementar; vincular tasks del board con commits y revisiones; completar la matriz LACX con acuerdos del equipo; añadir capturas de Contributors/Network/Pull Requests por cada repositorio; revisar el porcentaje funcional con criterios ponderados; y ejecutar el recorrido en teléfono sobre el servicio publicado. Un número de commits no mide esfuerzo ni acredita por sí solo participación de todos en cada producto.
 
@@ -7129,6 +7297,8 @@ El [checklist de cierre del Sprint 1](docs/TB1_SPRINT1_EVIDENCE_CHECKLIST.md) re
 
 
 #### 4.2.2. Sprint 2
+
+##### 4.2.2.1. Sprint Planning 2
 
 El Sprint 2 corresponde al incremento de TerraTech presentado en AV2. Su propósito es continuar el desarrollo del recorrido agrícola iniciado durante TB1, incorporando nuevas capacidades funcionales, ampliaciones técnicas y mejoras derivadas de las observaciones recibidas en la entrega anterior.
 
@@ -7249,7 +7419,7 @@ Los cambios de la Landing Page se incorporarán a esta tabla cuando formen parte
 
 ##### 4.2.2.5. Testing Suite Evidence for Sprint Review
 
-Las pruebas del Sprint 2 comprueban los criterios de las historias seleccionadas y las regresiones sobre las funcionalidades existentes. Cada resultado debe identificar el commit o versión evaluada, el entorno y la fec407 | — |ha de ejecución.
+Las pruebas del Sprint 2 comprueban los criterios de las historias seleccionadas y las regresiones sobre las funcionalidades existentes. Cada resultado debe identificar el commit o versión evaluada, el entorno y la fecha de ejecución.
 
 Las comprobaciones previas del proyecto incluyen navegación del mapa de fertilidad y operaciones de guardado y restablecimiento de umbrales. Estos antecedentes orientan las pruebas de regresión, pero sus resultados deben contrastarse con la versión integrada que se presentará en AV2.
 
@@ -7379,16 +7549,13 @@ La colaboración del Sprint 2 se documenta mediante las tareas del tablero, los 
 
 Los integrantes trabajan sobre ramas destinadas a sus aportes y coordinan la integración de cambios que afectan componentes compartidos. Las correcciones del informe mantienen coherencia con los cambios del código y las evidencias del incremento.
 
-Se incorporan capturas de contribuciones, ramas y revisiones de los productos correspondientes al sprint, indicando el período representado.
-
 | Producto | Evidencia de colaboración | Período | Aportes relacionados |
 | --- | --- | --- | --- |
-| Backend | Ramas `feature/weather-forecast` y `feature/satellite-images` fusionadas en `develop` vía commits [4fe9c65](https://github.com/AppMovil-Dato/BackEnd-TerraTech/commit/4fe9c65b955ecd00b34c4f81167c26bb06d4e789) y [21ef446](https://github.com/AppMovil-Dato/BackEnd-TerraTech/commit/21ef44600ac3524dd6328aa7b817fdce4d4ebdda) | 28/10/2026 | Implementación de cliente Open-Meteo, cálculo de recomendación combinada de riego, servicio de catálogo satelital multitemporal, controladores REST, DTOs, OpenAPI snapshot y 7 pruebas de integración xUnit atribuibles a Barba Estrada, Bryan Eduardo (`bry4nbe`). |
-| Aplicación móvil | Rama `feature/external-services-us22-us23` integrada mediante Pull Request #2 ([56eddd1](https://github.com/AppMovil-Dato/App-Android-Terratech/commit/56eddd14f58737a58adfc7fbe2fd52100b4ec498)) | 28/10/2026 | Desarrollo de entidades de dominio, casos de uso `GetFieldWeather`, `GetSatelliteImage`, `CompareVegetationPeriod`, migración Room v4, DAOs, endpoints Retrofit en `MonitoringApi`, ViewModel con StateFlow, componentes Compose (`WeatherForecastCard`, `IrrigationSuspensionBanner`, `SatelliteOverlayViewer`, `VegetationComparisonCard`, `VegetationComparisonScreen`) y 6 pruebas automatizadas atribuibles a Barba Estrada, Bryan Eduardo (`bry4nbe`). |
-| Informe | Rama de trabajo del sprint y pull requests de documentación | 28/10/2026 - 31/10/2026 | Documentación de los nueve subpuntos de 4.2.2 para US22 y US23, actualización del Sprint Backlog, trazabilidad de pruebas y matriz de cumplimiento funcional atribuibles a Barba Estrada, Bryan Eduardo (`bry4nbe`). |
-| Landing Page, cuando corresponda | Rama `main` de LandingPage-TerraTech | 28/10/2026 - 31/10/2026 | Verificación de enlaces, consistencia con el catálogo de servicios de monitoreo y despliegue continuo en GitHub Pages. |
-
-La interpretación de los analíticos relaciona las contribuciones con las tareas y resultados del sprint. Las gráficas acumuladas se identifican como tales para distinguirlas de las contribuciones realizadas exclusivamente durante esta iteración.
+| **Backend** | Repositorio `BackEnd-TerraTech`: ramas `feature/weather-forecast` y `feature/satellite-images`, fusionadas en `develop`. Adicionalmente, repositorio `BackEnd-NovaTech`: rama `feature/epic11-product-reviews-ratings` e integraciones relacionadas con `implements_commercial`, Commercial, Community e IAM. | 28/10/2026 - 31/10/2026 | Implementación del cliente Open-Meteo, cálculo de recomendación combinada de riego, servicio de catálogo satelital multitemporal, controladores REST, DTOs, OpenAPI snapshot y 7 pruebas de integración xUnit. Asimismo, implementación y actualización de los Bounded Contexts Commercial y Community, documentación del despliegue de IAM y confirmación del envío de correos electrónicos, además de lecturas simuladas de sensores y alertas por umbrales. |
+| **Aplicación móvil (Android nativo)** | Repositorio `App-Android-Terratech`: rama `feature/external-services-us22-us23`, integrada mediante Pull Request #2. | 28/10/2026 | Desarrollo de entidades de dominio, casos de uso `GetFieldWeather`, `GetSatelliteImage` y `CompareVegetationPeriod`, migración Room v4, DAOs, endpoints Retrofit en `MonitoringApi`, ViewModel con StateFlow y componentes Compose (`WeatherForecastCard`, `IrrigationSuspensionBanner`, `SatelliteOverlayViewer`, `VegetationComparisonCard` y `VegetationComparisonScreen`). Implementación de 6 pruebas automatizadas. |
+| **Aplicación multiplataforma (Flutter)** | Repositorio `AppMovil-NovaTech`: rama `feature/epic11-product-reviews-ratings`. Integración de `feature/implements_commercial` en `develop`, junto con cambios de arquitectura e infraestructura compartida (`feat(core): implemented shared architecture and infrastructure`). | Durante el desarrollo del Sprint 2 | Implementación de la arquitectura compartida y la infraestructura base de la aplicación multiplataforma Flutter. Desarrollo e integración de funcionalidades relacionadas con la Epic 11, correspondiente a las reseñas y calificaciones de productos. |
+| **Informe** | Rama de trabajo del Sprint 2 y pull requests de documentación del proyecto TerraTech. | 28/10/2026 - 31/10/2026 | Documentación de los nueve subpuntos de 4.2.2 para US22 y US23, actualización del Sprint Backlog, trazabilidad de pruebas y matriz de cumplimiento funcional. |
+| **Landing Page** | Repositorio `LandingPage-TerraTech`: rama `main`. Rama de trabajo asociada a la implementación de características del suelo y el diálogo de términos y condiciones. | 28/10/2026 - 31/10/2026 | Implementación de funcionalidades informativas sobre las características del suelo y un cuadro de diálogo para la visualización de los términos y condiciones. Adicionalmente, verificación de enlaces, consistencia con el catálogo de servicios de monitoreo y despliegue continuo en GitHub Pages. |
 
 La retrospectiva final del Sprint 2 registrará los resultados de la integración, las dificultades encontradas y las acciones de mejora acordadas para la siguiente iteración.
 
@@ -7408,11 +7575,14 @@ El Sprint 3 corresponde al incremento evaluado para el hito **TB2**. La planific
 | **Attendees** | Barba Estrada, Bryan Eduardo; Bendezú Navarro, Rúbens Fitzgerald; Delgado Perez, James Caleb; Pariona Chacca, Angel Jose; Retuerto Rodriguez, Jorge Manuel |
 | **Sprint 2 Review Summary** | En el Sprint 2 (AV2) se implementó y verificó la integración de servicios externos meteorológicos (Open-Meteo con regla de suspensión de riego) e imágenes satelitales multitemporales (NDVI y comparación temporal), respaldados por suites xUnit en backend, persistencia Room v4 y despliegue en Google Cloud Run. |
 | **Sprint 2 Retrospective Summary** | Se consolidó la trazabilidad de contratos REST y se resolvieron inconsistencias de esquemas. Como lección aprendida, se acordó validar los contratos de API y las pruebas de integración en backend antes de iniciar la implementación en clientes móviles, manteniendo nomenclatura formal de ramas y commits atómicos. |
-| **Sprint 3 Goal** | Habilitar el ecosistema de retroalimentación comercial y toma de decisiones mediante la implementación del sistema de reseñas, calificaciones y reputación de productos agrícolas (Épica 11), permitiendo a compradores y agricultores consultar reputación y evaluar insumos, complementado con el centro de notificaciones de alertas IoT y nuevas reseñas (Épica 10: US27, US28 y US30), inventarios y visualización analítica. |
-| **Métrica de cumplimiento** | 100 % de los criterios de aceptación técnicos y funcionales de US27, US28, US30, US33, US34, US35 y US36 aprobados, respaldados por pruebas de integración xUnit en backend, pruebas unitarias y de interfaz en cliente móvil Android (Jetpack Compose) y contratos OpenAPI publicados. |
-| **Historias seleccionadas** | Épica 11: US33 (Consulta de comentarios y calificaciones - 3 SP), US34 (Consulta de reputación de productos - 3 SP), US35 (Publicación de reseñas - 3 SP), US36 (Consulta de reseñas de compradores - 2 SP) y TS11 (Gestión técnica de comunidad - 8 SP); Épica 10: US27 (Consulta de notificaciones de los sensores - 3 SP), US28 (Configuración de preferencias de notificaciones - 5 SP) y US30 (Notificaciones de nuevas reseñas - 3 SP). |
-| **Sprint 3 Velocity** | 35 SP comprometidos para el Sprint 3 por el equipo de desarrollo. |
-| **Sum of Story Points** | 30 SP correspondientes a la Épica 11 (Comunidad y Reputación, 19 SP) y Épica 10 (Gestión de Notificaciones, 11 SP), dentro del compromiso total del incremento. |
+| **Sprint 3 Goal** | Ampliar el ecosistema comercial y de monitoreo agrícola mediante la implementación de la gestión de inventarios de insumos (US24, US25 y US26), el sistema de comunidad, reseñas y reputación de productos agrícolas (Épica 11), y el centro de notificaciones IoT y comerciales (Épica 10). Asimismo, habilitar la consulta del catálogo de productos, su detalle y trazabilidad (US39 y US40), fortaleciendo la interacción entre agricultores y compradores B2B. |
+| **Métrica de cumplimiento** | Avance de las 13 historias de usuario y técnicas consideradas en el Sprint 3, correspondientes a 51 Story Points. El alcance comprende la gestión de inventarios, comunidad y reputación, notificaciones, catálogo comercial y trazabilidad de productos. La validación del cumplimiento deberá sustentarse en los criterios de aceptación y las pruebas funcionales, de integración y de interfaz correspondientes. |
+| **Historias seleccionadas** | **Gestión de inventarios:** US24 (Registro de insumos - 3 SP), US25 (Consulta y filtrado del inventario - 3 SP) y US26 (Actualización del stock de insumos - 5 SP). **Épica 11 — Comunidad y reputación:** TS11 (Gestión de la comunidad y reseñas - 8 SP), US33 (Consulta de comentarios y calificaciones - 3 SP), US34 (Consulta de la reputación de productos - 3 SP), US35 (Publicación de reseñas de productos - 3 SP) y US36 (Consulta de reseñas de otros compradores - 2 SP). **Épica 10 — Gestión de notificaciones:** US27 (Consulta de notificaciones de los sensores - 3 SP), US28 (Configuración de preferencias de notificaciones - 5 SP) y US30 (Notificaciones de nuevas reseñas - 3 SP). **Épica comercial — Catálogo de productos:** US39 (Consulta del catálogo de productos - 5 SP) y US40 (Consulta del detalle y la trazabilidad de un producto - 5 SP). |
+| Campo | Registro actualizado |
+| **Sprint 3 Velocity** | 51 SP, correspondientes a las 13 historias y elementos del Product Backlog trabajados durante el Sprint 3. |
+| **Sum of Story Points** | 51 SP distribuidos entre Gestión de inventarios (11 SP), Comunidad y reputación (19 SP), Gestión de notificaciones (11 SP) y Catálogo comercial (10 SP). |
+
+
 
 ##### 4.2.3.2. Aspect Leaders and Collaborators
 
@@ -7420,45 +7590,80 @@ La matriz LACX del Sprint 3 asigna los liderazgos y colaboraciones para la itera
 
 | Team Member | GitHub Username | Aplicación móvil | Backend e integración | Pruebas y validación | Informe y evidencias |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| Barba Estrada, Bryan Eduardo | bry4nbe | L | L | L | L |
+| Barba Estrada, Bryan Eduardo | bry4nbe | C | L | L | C |
 | Bendezú Navarro, Rúbens Fitzgerald | Lucemz | C | C | C | C |
 | Delgado Perez, James Caleb | JAmsy06 | C | — | C | C |
 | Pariona Chacca, Angel Jose | Angelitoso-opp | L | — | C | C |
-| Retuerto Rodriguez, Jorge Manuel | Calin1407 | — | C | C | — |
+| Retuerto Rodriguez, Jorge Manuel | Calin1407 | C | C | - | L |
 
 *Convención: L = Líder de aspecto, C = Colaborador, — = No acreditado.*
 
 ##### 4.2.3.3. Sprint Backlog 3
 
-El Sprint Backlog organiza las historias de usuario de la Épica 11 en tareas atómicas verificables:
-
-| User Story ID | Title | Task ID | Title | Description | Estimation (Hours) | Assigned To | Status |
+| User Story ID | Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
 | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
-| US33 / US36 | Consulta de comentarios y calificaciones | S3-01 | Capa ACL en IAM y Facade de nombres | Extensión de `IIamContextFacade` para resolución desacoplada de nombres de autor por lote (`FetchFullNamesByUserIds`) | 4 | Barba Estrada, Bryan Eduardo | Done |
-| US34 | Consulta de reputación de productos | S3-02 | Modelo de dominio y VO de resumen | Creación de `ProductRatingSummary` y queries `GetCommentsByProductIdQuery` y `GetProductRatingSummaryQuery` | 4 | Barba Estrada, Bryan Eduardo | Done |
-| US33 / US34 | Reputación y comentarios en BD | S3-03 | Repositorio de comentarios y consultas | Implementación de `FindByProductIdAsync` y `GetRatingSummaryByProductIdAsync` en `CommentRepository` | 6 | Barba Estrada, Bryan Eduardo | Done |
-| US33 a US36 | Servicios de aplicación de reseñas | S3-04 | Servicio de aplicación de comunidad | Implementación de handlers en `CommentService` para validación de rango de estrellas 1–5 y producto existente | 6 | Barba Estrada, Bryan Eduardo | Done |
-| US33 a US36 | Controladores REST y OpenAPI | S3-05 | Endpoints REST de reseñas y reputación | Implementación de `GET /products/{id}/comments`, `GET /products/{id}/ratings-summary` y DTOs en `CommentsController` | 5 | Barba Estrada, Bryan Eduardo | Done |
-| US33 a US36 | Pruebas de integración xUnit | S3-06 | Suite de pruebas de integración xUnit | Creación de suite `ProductReviewsAndReputationTests` (10 casos de prueba automatizados con verificación completa) | 6 | Barba Estrada, Bryan Eduardo | Done |
-| US33 a US36 | Cliente móvil: Capa de datos | S3-07 | Remote DataSource y DTOs móviles | Implementación de cliente API, modelos DTO y repositorio para consumo de endpoints de reseñas y reputación | 6 | Barba Estrada, Bryan Eduardo | In-Process |
-| US33 a US36 | Cliente móvil: Casos de uso y estado | S3-08 | Casos de uso y controladores de estado | Implementación de casos de uso de consulta y mutación de reseñas con manejo de estados reactivos | 5 | Barba Estrada, Bryan Eduardo | In-Process |
-| US34 / US36 | Cliente móvil: Resumen y desglose UI | S3-09 | Componentes UI de resumen y estrellas | Tarjeta de reputación con promedio, total de reseñas, barras de distribución y chips de filtro por estrellas | 6 | Barba Estrada, Bryan Eduardo | In-Process |
-| US35 | Cliente móvil: Formulario de reseña | S3-10 | Modal de publicación y edición | Diálogo interactivo con selector de 1 a 5 estrellas y validación de texto (10 a 500 caracteres) | 5 | Barba Estrada, Bryan Eduardo | In-Process |
-| US33 a US36 | Cliente móvil: Pruebas automatizadas | S3-11 | Pruebas unitarias y de widgets | Pruebas automatizadas de repositorio, validación de reglas de negocio y renderizado de componentes | 5 | Barba Estrada, Bryan Eduardo | To-do |
-| US27 / US30 | Cliente móvil: Modelo de dominio y contratos | S3-12 | Definición de entidades, VO y repositorios | Entidades `NotificationItem`, `NotificationPreferences`, `NotificationType`, `ReviewDetails`, interfaces `NotificationRepository` y `NotificationPreferencesRepository` | 4 | Pariona Chacca, Angel Jose | Done |
-| US27 / US30 | Cliente móvil: Infraestructura remota y DTOs | S3-13 | Remote DataSource, DTOs y mappers | Implementación de `NotificationApi` (Retrofit), DTOs de lectura/creación, mapeo de severidad de sensores y prioridad de reseñas | 6 | Pariona Chacca, Angel Jose | Done |
-| US28 | Cliente móvil: Persistencia local | S3-14 | DataStore para preferencias de usuario | Implementación de `NotificationPreferencesStore` con Jetpack DataStore y repositorio reactivo de preferencias | 4 | Pariona Chacca, Angel Jose | Done |
-| US27 a US30 | Cliente móvil: Casos de uso y ViewModels | S3-15 | Lógica de aplicación y gestión de estados | Implementación de `NotificationActions`, `NotificationsViewModel` y `NotificationPreferencesViewModel` con StateFlow reactivo | 5 | Pariona Chacca, Angel Jose | Done |
-| US27 / US30 | Cliente móvil: Centro de Notificaciones | S3-16 | Pantalla y componentes de notificaciones | `NotificationsScreen` con tarjetas diferenciadas (alerta de sensor, reseña positiva 5 estrellas, reseña crítica 2 estrellas con acción rápida de respuesta) y filtros por chips | 6 | Pariona Chacca, Angel Jose | Done |
-| US28 | Cliente móvil: Preferencias de Notificaciones | S3-17 | Pantalla de configuración de preferencias | `NotificationPreferencesScreen` con toggles por categoría y canal de entrega (In-App, Email, SMS) con persistencia reactiva | 5 | Pariona Chacca, Angel Jose | Done |
-| US27 a US30 | Cliente móvil: Navegación y pruebas | S3-18 | Integración Toolbar, grafo tipado y suite test | `BadgedBox` en `TerraTechToolbar` con contador dinámico de no leídas, grafo tipado en `TerraTechNavHost` y suite `NotificationsTest` (5 casos aprobados) | 6 | Pariona Chacca, Angel Jose | Done |
+| US33 | Consulta de comentarios y calificaciones | S3-01 | Resolución de identidades de autores mediante IAM | Extensión de `IIamContextFacade` para resolución desacoplada de nombres de autor por lote (`FetchFullNamesByUserIds`). | 4 | Barba Estrada, Bryan Eduardo | Done |
+| US34 | Consulta de la reputación de productos | S3-02 | Definición del modelo de reputación de productos | Creación de `ProductRatingSummary` y queries `GetCommentsByProductIdQuery` y `GetProductRatingSummaryQuery`. | 4 | Barba Estrada, Bryan Eduardo | Done |
+| US33 | Consulta de comentarios y calificaciones | S3-03 | Persistencia de comentarios de productos | Implementación de `FindByProductIdAsync` en `CommentRepository` para recuperar comentarios asociados a un producto. | 6 | Barba Estrada, Bryan Eduardo | Done |
+| US34 | Consulta de la reputación de productos | S3-03 | Agregación de calificaciones de productos | Implementación de `GetRatingSummaryByProductIdAsync` en `CommentRepository` para obtener el resumen de calificaciones. | 6 | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US33 | Consulta de comentarios y calificaciones | S3-04 | Procesamiento de consultas de comentarios | Implementación de handlers en `CommentService` para recuperar comentarios y validar la existencia del producto. | 6 | Barba Estrada, Bryan Eduardo | Done |
+| US34 | Consulta de la reputación de productos | S3-04 | Validación de calificaciones y generación de reputación | Implementación de handlers en `CommentService` para validar el rango de estrellas de 1 a 5 y procesar consultas de reputación. | 6 | Bendezú Navarro, Rúbens Fitzgerald| In-Process |
+| US33 | Consulta de comentarios y calificaciones | S3-05 | Endpoint REST de consulta de comentarios | Implementación de `GET /products/{id}/comments` y sus DTOs en `CommentsController`. | 5 | Barba Estrada, Bryan Eduardo | Done |
+| US34 | Consulta de la reputación de productos | S3-05 | Endpoint REST de consulta de reputación | Implementación de `GET /products/{id}/ratings-summary` y sus DTOs en `CommentsController`. | 5 | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| TS11 | Gestión de la comunidad y reseñas | S3-06 | Pruebas de integración del módulo de comunidad | Creación de la suite `ProductReviewsAndReputationTests`, con 10 casos de prueba automatizados para verificar el comportamiento del módulo de reseñas y reputación. | 6 | Barba Estrada, Bryan Eduardo | Done |
+| US33 | Consulta de comentarios y calificaciones | S3-07 | Consumo remoto de comentarios | Implementación de cliente API, modelos DTO y repositorio para consultar los comentarios mediante los endpoints correspondientes. | 6 | Barba Estrada, Bryan Eduardo | Done |
+| US34 | Consulta de la reputación de productos | S3-07 | Consumo remoto del resumen de reputación | Integración del cliente móvil con el endpoint de consulta de reputación y su correspondiente procesamiento mediante DTOs y repositorio. | 6 | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US33 | Consulta de comentarios y calificaciones | S3-08 | Gestión del estado de consulta de comentarios | Implementación de casos de uso de consulta y manejo de estados reactivos para visualizar comentarios. | 5 | Barba Estrada, Bryan Eduardo | Done |
+| US34 | Consulta de la reputación de productos | S3-08 | Gestión del estado de consulta de reputación | Implementación de casos de uso para consultar el resumen de reputación y administrar sus estados reactivos. | 5 | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US34 | Consulta de la reputación de productos | S3-09 | Visualización del resumen de calificaciones | Tarjeta de reputación con promedio general, total de reseñas y barras de distribución de estrellas. | 6 | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US36 | Consulta de reseñas de otros compradores | S3-09 | Filtrado y visualización de reseñas de compradores | Implementación de chips de filtro por cantidad de estrellas para facilitar la consulta de reseñas de otros compradores. | 6 | Barba Estrada, Bryan Eduardo | Done |
+| US35 | Publicación de reseñas de productos | S3-10 | Formulario de publicación y edición de reseñas | Diálogo interactivo con selector de 1 a 5 estrellas y validación del contenido textual entre 10 y 500 caracteres. | 5 | Bendezú Navarro, Rúbens Fitzgerald | In-Process |
+| US33 | Consulta de comentarios y calificaciones | S3-11 | Pruebas automatizadas de consulta de comentarios | Pruebas automatizadas de repositorio y validación del comportamiento de consulta de comentarios. | 5 | Barba Estrada, Bryan Eduardo | Done |
+| US34 | Consulta de la reputación de productos | S3-11 | Pruebas automatizadas de reputación | Pruebas de reglas de negocio y renderizado de componentes relacionados con la reputación de productos. | 5 | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US27 | Consulta de notificaciones de los sensores | S3-12 | Modelado de entidades de notificaciones de sensores | Definición de `NotificationItem`, `NotificationType` y la interfaz `NotificationRepository` para representar y gestionar notificaciones. | 4 | Pariona Chacca, Angel Jose | Done |
+| US28 | Configuración de preferencias de notificaciones | S3-12 | Modelado de preferencias de notificaciones | Definición de `NotificationPreferences` y la interfaz `NotificationPreferencesRepository` para gestionar las preferencias del usuario. | 4 | Pariona Chacca, Angel Jose | Done |
+| US30 | Notificaciones de nuevas reseñas | S3-12 | Modelado de información de reseñas notificables | Definición de `ReviewDetails` para representar la información de reseñas utilizada en las notificaciones comerciales. | 4 | Pariona Chacca, Angel Jose | Done |
+| US27 | Consulta de notificaciones de los sensores | S3-13 | Integración remota de notificaciones de sensores | Implementación de `NotificationApi` (Retrofit), DTOs de lectura y mapeo de severidad de alertas de sensores. | 6 | Pariona Chacca, Angel Jose | Done |
+| US30 | Notificaciones de nuevas reseñas | S3-13 | Integración remota de notificaciones de reseñas | Implementación de DTOs y transformación de información para representar la prioridad de las notificaciones de reseñas. | 6 | Pariona Chacca, Angel Jose | Done |
+| US28 | Configuración de preferencias de notificaciones | S3-14 | Persistencia local de preferencias de notificación | Implementación de `NotificationPreferencesStore` mediante Jetpack DataStore y repositorio reactivo de preferencias. | 4 | Pariona Chacca, Angel Jose | Done |
+| US27 | Consulta de notificaciones de los sensores | S3-15 | Gestión de acciones y estados de notificaciones | Implementación de `NotificationActions` y `NotificationsViewModel` con StateFlow reactivo para administrar el centro de notificaciones. | 5 | Pariona Chacca, Angel Jose | Done |
+| US28 | Configuración de preferencias de notificaciones | S3-15 | Gestión reactiva de preferencias de notificación | Implementación de `NotificationPreferencesViewModel` con StateFlow reactivo para administrar las preferencias del usuario. | 5 | Pariona Chacca, Angel Jose | Done |
+| US27 | Consulta de notificaciones de los sensores | S3-16 | Interfaz de consulta de alertas de sensores | Implementación de tarjetas de notificaciones para alertas de sensores con información de severidad y filtros por chips en `NotificationsScreen`. | 6 | Pariona Chacca, Angel Jose | Done |
+| US30 | Notificaciones de nuevas reseñas | S3-16 | Interfaz de notificaciones de nuevas reseñas | Implementación de tarjetas de reseñas positivas de 5 estrellas y críticas de 2 estrellas, incluyendo acción rápida de respuesta en `NotificationsScreen`. | 6 | Pariona Chacca, Angel Jose | Done |
+| US28 | Configuración de preferencias de notificaciones | S3-17 | Interfaz de configuración de preferencias | Implementación de `NotificationPreferencesScreen` con toggles por categoría y canales de entrega (In-App, Email y SMS), con persistencia reactiva. | 5 | Pariona Chacca, Angel Jose | Done |
+| US27 | Consulta de notificaciones de los sensores | S3-18 | Navegación y contador de notificaciones no leídas | Integración de `BadgedBox` en `TerraTechToolbar` con contador dinámico de notificaciones no leídas y grafo tipado en `TerraTechNavHost`. | 6 | Pariona Chacha, Angel Jose | Done |
+| US30 | Notificaciones de nuevas reseñas | S3-18 | Pruebas automatizadas del centro de notificaciones de reseñas | Suite `NotificationsTest` con 5 casos aprobados para verificar el comportamiento del centro de notificaciones. | 6 | Pariona Chacha, Angel Jose | Done |
+| US24 | Registro de insumos | S3-19 | Modelado de entidades de insumos | Definición de las entidades, modelos de dominio y objetos de valor necesarios para representar los insumos agrícolas y sus unidades de medida. | 4 | Delgado Perez, James Caleb | Done |
+| US24 | Registro de insumos | S3-20 | Implementación del registro de insumos | Desarrollo del caso de uso y la lógica de aplicación para registrar nuevos insumos, validar los datos obligatorios y almacenar su información. | 5 | Delgado Perez, James Caleb | Done |
+| US24 | Registro de insumos | S3-21 | Integración del servicio de registro de insumos | Implementación del cliente API, DTOs y repositorio para enviar la información del nuevo insumo al backend. | 4 | Delgado Perez, James Caleb | Done |
+| US24 | Registro de insumos | S3-22 | Interfaz de registro de insumos | Desarrollo del formulario de registro con campos de información, unidad de medida, validaciones y estados de respuesta. | 5 | Delgado Perez, James Caleb | Done |
+| US25 | Consulta y filtrado del inventario | S3-23 | Implementación de consultas del inventario | Desarrollo de la lógica de consulta para recuperar los insumos registrados y organizar la información del inventario. | 4 | Delgado Perez, James Caleb | Done |
+| US25 | Consulta y filtrado del inventario | S3-24 | Integración remota del inventario | Implementación del cliente API, DTOs y repositorio para recuperar los registros de insumos desde el backend. | 4 | Delgado Perez, James Caleb | Done |
+| US25 | Consulta y filtrado del inventario | S3-25 | Implementación de filtros del inventario | Desarrollo de criterios de filtrado por nombre, categoría, disponibilidad y otros atributos disponibles de los insumos. | 4 | Delgado Perez, James Caleb | Done |
+| US25 | Consulta y filtrado del inventario | S3-26 | Interfaz de consulta y filtrado | Desarrollo de la pantalla de inventario con listado de insumos, controles de búsqueda, filtros y estados de carga o ausencia de resultados. | 5 | Delgado Perez, James Caleb | Done |
+| US26 | Actualización del stock de insumos | S3-27 | Implementación de la lógica de actualización de stock | Desarrollo del caso de uso para modificar las cantidades disponibles de los insumos, contemplando validaciones y reglas de negocio. | 5 | Delgado Perez, James Caleb | Done |
+| US26 | Actualización del stock de insumos | S3-28 | Integración del servicio de actualización de stock | Implementación de la comunicación con el endpoint de actualización, DTOs y persistencia mediante el repositorio correspondiente. | 4 | Delgado Perez, James Caleb | Done |
+| US26 | Actualización del stock de insumos | S3-29 | Interfaz de actualización de stock | Desarrollo del formulario o diálogo para modificar cantidades, visualizar existencias y presentar resultados de la operación. | 5 | Delgado Perez, James Caleb | Done |
+| US26 | Actualización del stock de insumos | S3-30 | Validaciones y pruebas de actualización de stock | Implementación de pruebas para verificar las reglas de actualización, cantidades válidas y manejo de errores. | 4 | Delgado Perez, James Caleb | Done |
+| US39 | Consulta del catálogo de productos | S3-31 | Implementación de consultas del catálogo comercial | Desarrollo de la lógica de aplicación para recuperar y organizar los productos disponibles para consulta en el catálogo. | 4 | Retuerto Rodriguez, Jorge Manuel | Done |
+| US39 | Consulta del catálogo de productos | S3-32 | Integración remota del catálogo de productos | Implementación del cliente API, DTOs y repositorio para consumir los servicios del catálogo comercial. | 4 | Retuerto Rodriguez, Jorge Manuel | In-Process |
+| US39 | Consulta del catálogo de productos | S3-33 | Interfaz de visualización del catálogo | Desarrollo de la pantalla del catálogo con tarjetas de productos, información principal, disponibilidad e imágenes. | 6 | Retuerto Rodriguez, Jorge Manuel | Done |
+| US39 | Consulta del catálogo de productos | S3-34 | Búsqueda y filtrado de productos | Implementación de controles de búsqueda y filtros para facilitar la localización de productos en el catálogo. | 4 | Retuerto Rodriguez, Jorge Manuel | Done |
+| US40 | Consulta del detalle y la trazabilidad de un producto | S3-35 | Modelado de información de trazabilidad | Definición de modelos y DTOs para representar los datos de origen, campo de procedencia, cultivo, cosecha y demás información de trazabilidad disponible. | 4 | Retuerto Rodriguez, Jorge Manuel | Done |
+| US40 | Consulta del detalle y la trazabilidad de un producto | S3-36 | Implementación de consulta del detalle del producto | Desarrollo del caso de uso y repositorio para recuperar la información detallada de un producto seleccionado. | 4 | Retuerto Rodriguez, Jorge Manuel | Done |
+| US40 | Consulta del detalle y la trazabilidad de un producto | S3-37 | Integración del servicio de trazabilidad | Implementación del consumo del endpoint correspondiente y transformación de la información de trazabilidad recibida desde el backend. | 5 | Retuerto Rodriguez, Jorge Manuel | Done |
+| US40 | Consulta del detalle y la trazabilidad de un producto | S3-38 | Interfaz de detalle y trazabilidad | Desarrollo de la pantalla de detalle con información del producto, procedencia, campo de origen y datos de seguimiento disponibles. | 6 | Retuerto Rodriguez, Jorge Manuel | Done |
+| US40 | Consulta del detalle y la trazabilidad de un producto | S3-39 | Pruebas de consulta y trazabilidad | Implementación de pruebas para verificar la recuperación y visualización de los datos del producto y su trazabilidad. | 3 | Retuerto Rodriguez, Jorge Manuel | Done |
+
 
 ##### 4.2.3.4. Development Evidence for Sprint Review
 
-Evidencias de desarrollo y commits completados en el backend para la Épica 11 y en la aplicación móvil Android para la Épica 10:
+Evidencias de desarrollo del producto: Back End, Aplicación Multiplataforma y Aplicación Móvil.
 
 | Repository | Branch | Commit ID | Commit Message | Commit Message Body | Committed on (Date) |
 | :--- | :--- | :---: | :--- | :--- | :---: |
+| AppMovil-NovaTech/App-Android-Terratech | feature/epic09-inventory | [cff0b5f](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/02300f6d2f442c3917691bb2980685adf77df26f)| feat(inventory): register harvest with field and pricing| -| 07/11/2026|
+| AppMovil-NovaTech/terratech-flutter | feature/implements_commercial |[e68cc8c](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/e68cc8c78e3396b74086df159aa79cc8d3851c1f) | feat(commercial): implemented product catalog, filters and traceability.| -| 08/11/2026|
 | AppMovil-NovaTech/BackEnd-TerraTech | feature/epic11-product-reviews-ratings | [49709d8](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/49709d8) | feat(community): implement product comments and rating summary endpoints in rest controller | Implementación de endpoints REST, DTOs y ACL de IAM para resolución de autores | 08/11/2026 |
 | AppMovil-NovaTech/BackEnd-TerraTech | feature/epic11-product-reviews-ratings | [eeba7f1](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/eeba7f1) | test(community): add integration test suite for product reviews and reputation | Suite de 10 pruebas xUnit cubriendo orden descendente, filtros, validación y cálculos | 08/11/2026 |
 | AppMovil-NovaTech/BackEnd-TerraTech | feature/epic11-product-reviews-ratings | [444b336](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/444b336) | fix(tests): update legacy journey test fixtures for stock contract and migration count | Alineación de pruebas legadas de integración con los contratos vigentes de stock | 08/11/2026 |
@@ -7472,6 +7677,8 @@ Evidencias de desarrollo y commits completados en el backend para la Épica 11 y
 | AppMovil-NovaTech/App-Android-Terratech | feature/epic10-notifications | [a9c9657](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/a9c9657) | fix(iam): enable graceful offline session fallback when backend server is down | Manejo resiliente offline y fallback en repositorios de IAM y Profile | 09/11/2026 |
 | AppMovil-NovaTech/App-Android-Terratech | feature/epic10-notifications | [121a4b1](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/121a4b1) | fix(iam): make demo session fallback resilient to unverified credentials and local errors | Resiliencia universal para sesiones locales y entornos de prueba | 09/11/2026 |
 | AppMovil-NovaTech/App-Android-Terratech | develop | [143489b](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/143489b) | merge(notifications): integrate Epic 10 notification management (#5) | Fusión completa y verificada del PR #5 en la rama base develop | 09/11/2026 |
+| AppMovil-NovaTech/terratech-flutter | feature/epic11-product-reviews-ratings |[606a972](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/606a972bf9063be478f66bb3684ab2ed9609a866) | feat(community): integrate reviews section in product detail screen and app routes| -| 09/11/2026|
+| AppMovil-NovaTech/BackEnd-TerraTech | develop |[606a972](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/606a972bf9063be478f66bb3684ab2ed9609a866) | feat: support Supabase PostgreSQL with manual Cloud Run deployment| -| 10/11/2026|
 
 ##### 4.2.3.5. Testing Suite Evidence for Sprint Review
 
@@ -7501,13 +7708,17 @@ Capturas de ejecución y verificación funcional:
 
 | Recorrido | Historia relacionada | Dispositivo / versión | Backend utilizado | Resultado | Captura o marca temporal |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Consulta de reputación de producto con desglose de estrellas | US34 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Presentación de tarjeta de reputación con promedio, total de opiniones y barras de distribución | Pendiente: `assets/images/cap4/sprint3/product-rating-summary.png` |
-| Filtrado interactivo de comentarios por calificación de estrellas | US33 / US36 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Actualización dinámica de la lista según el chip de estrellas seleccionado | Pendiente: `assets/images/cap4/sprint3/reviews-filter-stars.png` |
-| Publicación de reseña con calificación y validación de longitud | US35 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Diálogo modal con selector táctil de estrellas y validación de 10 a 500 caracteres | Pendiente: `assets/images/cap4/sprint3/create-review-modal.png` |
+| Consulta de reputación de producto con desglose de estrellas | US34 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Presentación de tarjeta de reputación con promedio, total de opiniones y barras de distribución | `assets/images/cap4/sprint3/product-rating-summary.png` |
+| Filtrado interactivo de comentarios por calificación de estrellas | US33 / US36 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Actualización dinámica de la lista según el chip de estrellas seleccionado | `assets/images/cap4/sprint3/reviews-filter-stars.png` |
+| Publicación de reseña con calificación y validación de longitud | US35 | Emulador móvil / Cliente Flutter | Backend Debug / Cloud Run | Diálogo modal con selector táctil de estrellas y validación de 10 a 500 caracteres | `assets/images/cap4/sprint3/create-review-modal.png` |
 | Consulta de notificaciones de sensores y reseñas con badge dinámico | US27 / US30 | Emulador Android / Jetpack Compose | Captura archivada / datos de demostración | Centro de notificaciones con badge '3', chips de filtro, tarjeta de humedad crítica y reseñas con estrellas (5 estrellas con 'View review' y 2 estrellas con alerta y 'Reply') | `assets/images/cap4/sprint3/notifications-center.png` |
 | Configuración de preferencias de notificaciones y canales | US28 | Emulador Android / Jetpack Compose | DataStore local reactivo | Pantalla de configuración con switches de activación por tipo de alerta y canal de entrega (In-app, Email, SMS) | `assets/images/cap4/sprint3/notification-preferences.png` |
 
-Las siguientes capturas del emulador se incrustan para su lectura directa en el informe. Proceden de la evidencia Android archivada por el equipo en Sprint 3 y muestran datos de demostración de notificaciones. La captura del centro incluye el aviso de sesión «Sign in again»; su alcance es la presentación de las tarjetas y filtros. La prueba en teléfono físico queda pendiente en este cierre.
+Las siguientes capturas del emulador se incrustan para su lectura directa en el informe. Las vistas de reseñas en Flutter (`US33`–`US36`) provienen de la compilación integrada sobre `terratech-flutter`; las de notificaciones Android proceden de la evidencia archivada por el equipo en Sprint 3. La prueba en teléfono físico queda pendiente en este cierre.
+
+| Resumen y reputación (`US34`) | Filtro por estrellas (`US33`/`US36`) | Modal crear reseña (`US35`) |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint3/product-rating-summary.png" alt="Flutter — Resumen de calificación y opiniones de producto" width="240"> | <img src="assets/images/cap4/sprint3/reviews-filter-stars.png" alt="Flutter — Filtro de comentarios por estrellas" width="240"> | <img src="assets/images/cap4/sprint3/create-review-modal.png" alt="Flutter — Modal de publicación de reseña (10 a 500 caracteres)" width="240"> |
 
 | Centro de notificaciones | Preferencias de notificaciones |
 | --- | --- |
@@ -7548,11 +7759,233 @@ Registro de actividades colaborativas y gestión de integración en Sprint 3:
 
 | Producto | Evidencia de colaboración | Período | Aportes relacionados |
 | --- | --- | --- | --- |
-| Backend | Rama `feature/epic11-product-reviews-ratings` integrada en `develop` vía Pull Request #4 ([1048d3d](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/1048d3d)) | 08/11/2026 | Implementación de ACL en IAM, consultas de repositorio, endpoints REST de comentarios y resumen de reputación, y suite de 10 pruebas xUnit atribuibles a Barba Estrada, Bryan Eduardo (`bry4nbe`). |
-| Aplicación móvil | Rama de desarrollo móvil en `terratech-flutter` | 08/11/2026 | Modelado de datos, casos de uso, controladores de estado y componentes UI para visualización de reputación y publicación de reseñas. |
-| Informe | Rama `feature/sprint3-report-template` | 08/11/2026 | Estructuración completa de las nueve subsecciones del Sprint 3, alineación de historias de la Épica 11 y trazabilidad de pruebas atribuibles a Barba Estrada, Bryan Eduardo (`bry4nbe`). |
-| Aplicación móvil | Rama `feature/epic10-notifications` integrada en `develop` vía Pull Request #5 ([143489b](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/143489b)) | 09/11/2026 | Implementación completa de la Épica 10 (US27, US28 y US30) en Android con arquitectura DDD en 4 capas, Jetpack Compose, persistencia reactiva DataStore, badge de notificaciones en Toolbar, resiliencia offline y suite de 5 pruebas unitarias atribuibles a Pariona Chacca, Angel Jose (`Angelitoso-opp`). |
+| Backend | Se desarrollaron las siguientes ramas: `feature/epic11-product-reviews-ratings`, integrada en `develop` mediante Pull Request #4 | 08/11/2026 | Implementación de ACL en IAM, consultas de repositorio, endpoints REST de comentarios y resumen de reputación, y suite de 10 pruebas xUnit atribuibles. |
+| Backend | Rama `develop` | 10/11/2026 | Incorporación del soporte para Supabase PostgreSQL y configuración para el despliegue manual en Google Cloud Run. |
+| Aplicación móvil multiplataforma (Flutter) | Se desarrollaron las siguientes ramas en el repositorio `terratech-flutter`: `feature/epic11-product-reviews-ratings` y `feature/implements_commercial` | 08/11/2026 – 09/11/2026 | Implementación del catálogo de productos, filtros de consulta y funcionalidades de trazabilidad comercial. Integración de la sección de reseñas en la pantalla de detalle del producto y actualización de las rutas de navegación de la aplicación. |
+| Aplicación móvil Android | Se desarrollaron las siguientes ramas en el repositorio `App-Android-Terratech`: `feature/epic09-inventory` y `feature/epic10-notifications`, integrada en `develop` mediante Pull Request #5  | 07/11/2026 – 09/11/2026 | Implementación del registro de cosechas vinculadas a campos agrícolas y configuración de precios. Desarrollo de la Épica 10 (US27, US28 y US30) con arquitectura DDD en cuatro capas, Jetpack Compose, persistencia reactiva DataStore, badge de notificaciones en Toolbar, resiliencia offline y suite de cinco pruebas unitarias. |
+| Informe | Rama `feature/sprint3-report-template`, `feature/refactor-sprints`, `feature/sprint_04` | 10/11/2026 | Estructuración completa de las nueve subsecciones del Sprint 3, alineación de historias de la Épica 11 y trazabilidad de pruebas.|
 
+#### 4.2.4. Sprint 4
+
+##### 4.2.4.1. Sprint Planning 4
+
+El Sprint 4 corresponde al incremento de cierre evaluado para el hito **TB2** (9 historias seleccionadas y **34 Story Points** del Product Backlog 2.4.3).
+
+| Campo | Registro del Sprint 4 |
+| :--- | :--- |
+| **Sprint #** | Sprint 4 — TB2 |
+| **Date** | Semana previa al 29/11/2026 *(estructura inicial en repositorio desde 11/11/2026; sesión de planificación organizada por Calin; fecha y hora exactas pendientes de acta)* |
+| **Time** | Por confirmar en acta |
+| **Location** | Sesión remota vía Discord / Google Meet |
+| **Prepared By** | Retuerto Rodriguez, Jorge Manuel (`Calin1407`) |
+| **Attendees** | Barba Estrada, Bryan Eduardo (`bry4nbe`), Bendezú Navarro, Rúbens Fitzgerald (`Lucemz`), Delgado Perez, James Caleb (`JAmsy06`), Pariona Chacca, Angel Jose (`Angelitoso-opp`), Retuerto Rodriguez, Jorge Manuel (`Calin1407`) *(pendiente ratificación en acta)* |
+| **Sprint 3 Review Summary** | En el Sprint 3 se implementó la gestión de inventarios de insumos (US24–US26), comunidad y reputación de productos (Épica 11: US33–US36), el centro de notificaciones (Épica 10: US27, US28, US30) y el catálogo comercial con trazabilidad (US39 y US40) sobre 14 historias y 54 Story Points. Feedback del Product Owner: **Por confirmar**. |
+| **Sprint 3 Retrospective Summary** | Se mantuvo el flujo GitFlow con ramas por funcionalidad y validación automática en backend y móviles. Pendiente registrar los acuerdos de mejora confirmados por el equipo para el cierre de ciclo. |
+| **Sprint 4 Goal** | **Our focus is on** completing agricultural sensor monitoring, webhook recommendation ingestion, commercial interest/availability alerts, multi-indicator crop history tracking, and native review consultation in TerraTech (US19, US20, US21, US29, US31, US32, US37, US38, US41).<br>**We believe it delivers** timely operational visibility on soil/sensor status, automated external recommendations for farmers, and proactive product alerts for customers and suppliers.<br>**This will be confirmed when** the team verifies the acceptance criteria of the implemented user stories across automated suites, Swagger/OpenAPI contracts, and physical device demonstrations in the Sprint Review. |
+| **Métrica de cumplimiento** | Historias aceptadas sobre las 9 planificadas (34 SP), respaldadas por pruebas automatizadas en backend, Android y Flutter, contrato OpenAPI de 89 operaciones y demostración funcional. Resultado formal de Sprint Review: **Pendiente**. |
+| **Historias seleccionadas** | **Integración y monitoreo agrícola (10 SP):** US19 (Documentación interactiva de la API - 2 SP), US20 (Consulta de datos de un sensor - 3 SP) y US21 (Registro de recomendaciones mediante webhook - 5 SP). **Alertas y notificaciones comerciales (9 SP):** US29 (Alertas de interés sobre productos - 3 SP), US31 (Notificaciones de nuevos productos de interés - 3 SP) y US32 (Notificaciones de novedades y disponibilidad - 3 SP). **Analítica, reseñas en app nativa y seguimiento de cultivos (15 SP):** US37 (Consulta de comentarios y calificaciones de productos agrícolas - 5 SP), US38 (Consulta de zonas con mayor actividad - 5 SP) y US41 (Consulta de indicadores e historial de cultivos - 5 SP). |
+| **Sprint 4 Velocity** | 34 SP comprometidos (pendiente confirmar capacidad exacta acordada en planning). |
+| **Sum of Story Points** | **34 SP** = 2 + 3 + 5 + 3 + 3 + 3 + 5 + 5 + 5. |
+| **Historical Sprint Velocity** | Sprint 1: 60 SP (52 SP + 8 SP HU-OFF01); Sprint 2: 52 SP; Sprint 3: 54 SP; Sprint 4: 34 SP. |
+| **Average Velocity** | **50.0 SP** promedio sobre los cuatro sprints del Product Backlog (200 SP totales). |
+
+##### 4.2.4.2. Aspect Leaders and Collaborators
+
+La matriz LACX del Sprint 4 consolida los líderes y colaboradores acreditados por los commits y Pull Requests verificados en los cinco repositorios de `AppMovil-NovaTech`:
+
+| Team Member | GitHub Username | Aplicación móvil nativa (Android) | Multiplataforma (Flutter) y Landing | Backend e integración API | Pruebas, despliegue y evidencias |
+| :--- | :--- | :---: | :---: | :---: | :---: |
+| Barba Estrada, Bryan Eduardo | bry4nbe | L *(`fix/android-audit`, `fix/android-i18n`, a11y `48dp`)* | L *(rediseño Landing, EN default, ACM/IEEE–CIP, `ownerUserId` Flutter)* | C *(US35 10–500 chars, `ownerUserId`, OpenAPI 89 ops)* | L *(auditoría integral y consolidación TB2)* |
+| Bendezú Navarro, Rúbens Fitzgerald | Lucemz | C *(US20, US21 Room v5 offline, fix login)* | C *(rediseño Material 3 Flutter)* | L *(US20, US21 webhook `SHA-256`, Cloud Run/Supabase)* | L *(validación Sprint 4, Cloud Run/Supabase)* |
+| Delgado Perez, James Caleb | JAmsy06 | C *(cierre Epic 09 Inventario)* | L *(US29, US31 categorías, US32 favoritos/bandeja)* | C *(US29 background job, US31, US32 + migraciones duales)* | C *(pruebas US29/31/32 y revisión editorial)* |
+| Pariona Chacca, Angel Jose | Angelitoso-opp | C *(fix perfil `404`, cierre Epic 10)* | L *(IAM Flutter completo + Terms gate + ID flutter; PDF/video Landing)* | C *(integración `epic10` a `main`, conteo migraciones)* | C *(tests IAM/BLoC/widgets y evidencias Epic 10)* |
+| Retuerto Rodriguez, Jorge Manuel | Calin1407 | L *(US37 reseñas, registro MAC, US41 `IndicatorHistoryChart`)* | C *(base inicial Flutter, `DioClient`, `EnvConfig`, catálogo US39/40)* | C *(reconciliación IAM y auto-provisión de sensores)* | L *(organización Planning 4 y plantilla base `4.2.4`)* |
+
+*Convención: L = Líder de aspecto, C = Colaborador.*
+
+##### 4.2.4.3. Sprint Backlog 4
+
+**Tablero Trello del Sprint 4:** Pendiente de adjuntar URL pública y captura actualizada.
+
+| User Story ID | Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
+| :--- | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
+| US19 | Documentación interactiva de la API | S4-01 | Configuración Swagger/OpenAPI en producción | Publicar Swagger UI y JSON OpenAPI en Dev/Prod con esquemas JWT Bearer y `X-Api-Key`. | Por confirmar | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US19 | Documentación interactiva de la API | S4-02 | Regeneración de snapshot OpenAPI | Sincronizar `docs/backend-openapi.snapshot.json` con las 89 operaciones reales del backend. | Por confirmar | Equipo / PR #6 y #7 | Done |
+| US20 | Consulta de datos de un sensor | S4-03 | Enriquecimiento REST de última lectura | Exponer `fieldId`, `sensorCode`, `batteryLevelPercent`, `elapsedMinutes`, `isStale` y 404 diferenciado. | 4 | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US20 | Consulta de datos de un sensor | S4-04 | Interfaz y formateo en Android | Implementar `ElapsedTimeFormatter`, badge de batería y manejo de `DEVICE_NOT_FOUND` vs `NO_READINGS`. | 5 | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US20 | Consulta de datos de un sensor | S4-05 | Pruebas xUnit y JUnit de US20 | Ejecutar `SensorReadingUs20Tests` y `Us20SensorReadingsTest`. | 3 | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US21 | Registro de recomendaciones mediante webhook | S4-06 | Endpoint webhook con `X-Api-Key` y consultas | Implementar `RecommendationWebhooksController`, `WebhookApiKeyFilter` y migraciones MySQL/PostgreSQL. | 5 | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US21 | Registro de recomendaciones mediante webhook | S4-07 | Persistencia Room v5 y pruebas de US21 | Sincronizar recomendaciones en Room v5 con fallback offline y validar `WebhookRecommendationsTests` / `Us21WebhookRecommendationsTest`. | 5 | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US29 | Alertas de interés sobre productos | S4-08 | Métricas de interés y job de inactividad | Implementar umbral, contador mensual, `ProductInactivityBackgroundService` y endpoints en `ProductsController`. | Por confirmar | Delgado Perez, James Caleb | Done |
+| US29 | Alertas de interés sobre productos | S4-09 | Pantalla de interés en Flutter y corrección P0 | Integrar `ProductInterestScreen` y corregir texto sobre revisión periódica cada 24h en backend. | Por confirmar | Delgado Perez, James Caleb | Done |
+| US31 | Notificaciones de nuevos productos de interés | S4-10 | Suscripción por categorías en backend y Flutter | Implementar `ProductPreferencesController` y `ProductPreferencesScreen` con disparo al publicar producto. | Por confirmar | Delgado Perez, James Caleb | Done |
+| US31 | Notificaciones de nuevos productos de interés | S4-11 | Filtro por región y apertura de ficha desde aviso | Añadir preferencia por región y navegación a `ProductDetailScreen` desde `ProductNotificationsScreen`. | Por confirmar | Por asignar | In-Process |
+| US32 | Notificaciones de novedades y disponibilidad | S4-12 | Favoritos y avisos por precio/stock | Implementar `ProductFavoritesController`, triggers de precio/disponibilidad y bandeja en Flutter. | Por confirmar | Delgado Perez, James Caleb | Done |
+| US37 | Consulta de comentarios y calificaciones de productos agrícolas | S4-13 | Módulo de reseñas y resumen en Android | Integrar `ProductReviewApi`, `ProductReviewsScreen`, `ProductReviewsViewModel` y 21 pruebas unitarias. | Por confirmar | Retuerto Rodriguez, Jorge Manuel | Done |
+| US37 | Consulta de comentarios y calificaciones de productos agrícolas | S4-14 | Validación 10–500 chars y dueño en API/Flutter | Validar longitud de reseñas en `Comment.cs` (PR #6) y exponer `ownerUserId`/`ownerProfileId` (PR #7) para Flutter. | Por confirmar | Equipo / PR #6 y #7 | Done |
+| US38 | Consulta de zonas con mayor actividad | S4-15 | Analítica territorial y exportación CSV | Implementar consulta regional de actividad, mapa/tabla ordenable y exportación CSV con fecha. | Por confirmar | Por asignar | To-do |
+| US41 | Consulta de indicadores e historial de cultivos | S4-16 | Gráficos multi-indicador y aislamiento | Implementar `IndicatorHistoryChart` (humedad, temp, N-P-K), tarjeta `latest_reading` en `HistoryScreen.kt` y registro MAC. | Por confirmar | Retuerto Rodriguez, Jorge Manuel | Done |
+| US41 | Consulta de indicadores e historial de cultivos | S4-17 | Correcciones P0 de monitoreo y zonas fértiles | Corregir fallback de perfil 404 (`d1c6d2b`), coloreado de zonas (`SensorsScreen.kt`) y `NavigationGraphTest`. | Por confirmar | Equipo / PR #8, #9 y #10 | Done |
+
+##### 4.2.4.4. Development Evidence for Sprint Review
+
+Registro consolidado de commits y Pull Requests integrados en `main` y `develop` al corte del **29/11/2026** (tras la consolidación de ramas y limpieza de 43 ramas feature ya integradas; detalle previo de US20/US21 en [docs/sprint4-us20-us21-validation.json](docs/sprint4-us20-us21-validation.json)):
+
+| Repositorio | Rama / PR | Commit de referencia | Alcance implementado | Autor |
+| :--- | :--- | :--- | :--- | :--- |
+| `BackEnd-TerraTech` | `main` (`a0cd5e1`) | [`9e598c8`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/9e598c8), [`734d213`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/734d213) | US20 (`LatestReadingResource` con batería, `elapsedMinutes`, `isStale >= 30`, 404 diferenciado) y US21 (`RecommendationWebhooksController`, `WebhookApiKeyFilter` con `X-Api-Key`, migraciones duales MySQL/PostgreSQL). | `Lucemz` |
+| `BackEnd-TerraTech` | `main` (`cd749db`) | `d9a4ee1`–`ac60457`, [`47f9d92`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/47f9d92), [`cd749db`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/cd749db) | US29 (métricas de interés y `ProductInactivityBackgroundService`), US32 (`ProductFavoritesController`), US31 (`ProductPreferencesController` por categoría) y migraciones duales MySQL/PostgreSQL. | `James Caleb` / `Angel` |
+| `BackEnd-TerraTech` | PR #6, #7, #8 (`main` `c3b73ed`) | [`6683d41`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/6683d41), [`b97a6ea`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/b97a6ea), [`431f1f4`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/431f1f4), [`c3b73ed`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/c3b73ed) | Validación 10–500 caracteres en `Comment.cs` (US35), exposición de `ownerUserId`/`ownerProfileId` en `ProductResource`, regeneración de `docs/backend-openapi.snapshot.json` (**89 operaciones**) y sincronización `develop`/`main` (`9856492` / `2703563`). | Equipo (`c3b73ed`) |
+| `App-Android-Terratech` | `main` (`57a5a20`) | [`57a5a20`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/57a5a20) | US37: módulo de consulta de reseñas y resumen de calificaciones en `inventory/` (`ProductReviewsScreen`, `ProductReviewApi`, `ProductReviewsViewModel`). | `Calin` |
+| `App-Android-Terratech` | `main` (`4f985e8`) | [`e3e7fff`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/e3e7fff), [`beefa5e`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/beefa5e), [`b817822`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/b817822) | Cliente US20 (`ElapsedTimeFormatter`, badge de batería, 404 diferenciado) y cliente US21 (sync de recomendaciones webhook en Room v5 con fallback offline). | `Lucemz` |
+| `App-Android-Terratech` | `main` (`94b1088`) | [`e05ef22`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/e05ef22), [`5c4b223`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/5c4b223) | Registro de dispositivo IoT con validación MAC (`MacAddress`) y US41: tarjeta `latest_reading` y gráfico multi-indicador (`IndicatorHistoryChart`: humedad, temperatura, N, P, K) en `HistoryScreen.kt`. | `Calin` |
+| `App-Android-Terratech` | PR #8–#15 (`main` `98ee3f2`) | [`d1c6d2b`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/d1c6d2b), [`13a5a25`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/13a5a25), [`60fa232`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/60fa232), [`f1c8291`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/f1c8291), [`98ee3f2`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/98ee3f2) | Eliminación de perfil demo ante HTTP `404`; corrección de zonas fértiles; `fix/android-audit` PR #11 (`FieldInsightsViewModel`, cancelación de corrutinas, retiro de `org.apache.http.legacy`); y `fix/android-i18n` PR #14 (`FlowRow` `48dp` en chips de `HistoryScreen.kt` y localización ES/EN completa en `values-es/strings.xml`), todo integrado en `main` (`98ee3f2`). | Equipo (`98ee3f2`) |
+| `terratech-flutter` | `develop` / `main` (`38b7996`) | [`54c51b6`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/54c51b6), [`1c0a6ee`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/1c0a6ee), [`77fcc3e`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/77fcc3e), [`88ae5a0`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/88ae5a0), [`ac16e8f`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/ac16e8f) | Rediseño Material 3 (`Lucemz`), US29/US32/US31 categorías (`James Caleb`), módulo completo IAM + Terms gate (`Angel`), y PR #5/#6 (`6623811`, `9d57fe2`, `bda51b1`: `com.novatech.terratech.flutter`, permiso `INTERNET`, texto US29 24h y `ownerUserId` real). | `Lucemz` / `James Caleb` / `Angel` |
+| `LandingPage-TerraTech` | `main` (`993c88b`) | [`746df0e`](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech/commit/746df0e), [`8353748`](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech/commit/8353748), [`34bf3eb`](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech/commit/34bf3eb) | Actualización de video *About-the-Product* (`fQqUtdN2Ubk`), inglés por defecto (`en_US`), alineación de Términos y Condiciones con PDFs ES/EN y secciones 9 (ACM/IEEE) y 10 (CIP). | Equipo (`993c88b`) |
+
+**Feature de Aprendizaje Autónomo (TB2 — Integración resiliente con Open-Meteo, Webhooks autenticados SHA-256 y Room v5):**
+
+Como cierre técnico de aprendizaje autónomo más allá de los recorridos básicos de CRUD, el equipo consolidó en `BackEnd-TerraTech` (`main` `c3b73ed`) y `App-Android-Terratech` (`main` `98ee3f2`) dos capacidades de integración y resiliencia de campo:
+
+1. **Integración resiliente con Open-Meteo (`OpenMeteoWeatherClient` y `WeatherForecastService`):** registrada vía `AddHttpClient<IWeatherForecastClient, OpenMeteoWeatherClient>()` en `Program.cs`, almacena cada pronóstico por parcela en `IMemoryCache` (`weather_forecast_{fieldId}`) con TTL de **3 horas** (`TimeSpan.FromHours(3)`), aplica una regla combinada de suspensión de riego (`SuspensionRecommended = true`, ahorro estimado `500` litros) cuando `(PrecipitationProbability24h >= 80 || ExpectedPrecipitationMm >= 10)` y `(latestMoisturePercent is null || latestMoisturePercent <= 35)`, y degrada errores de red o timeouts desde `FieldWeatherController` hacia respuestas RFC 7807 `502 Bad Gateway` (`WEATHER_SERVICE_UNAVAILABLE` / `WEATHER_SERVICE_TIMEOUT`) verificadas en `WeatherTests.cs`.
+2. **Webhooks externos autenticados por `X-Api-Key` (`SHA-256` en tiempo constante) y respaldo offline Room v5:** `RecommendationWebhooksController` (`POST /api/v1/recommendations/webhook`) delega la autenticación al filtro `WebhookApiKeyFilter`, el cual calcula `SHA256.HashData` de la llave configurada y de la cabecera recibida comparándolas mediante `CryptographicOperations.FixedTimeEquals` (protección contra ataques de temporización, devolviendo `401 INVALID_API_KEY` si falla) y persistiendo recomendaciones en MySQL/PostgreSQL que el cliente Android sincroniza en `Room v5` para consulta sin conexión.
+
+##### 4.2.4.5. Testing Suite Evidence for Sprint Review
+
+Resultados verificados de las suites automatizadas sobre los cortes integrados al **29/11/2026** (siguiendo prácticas de validación sistemática de flujos GUI y autenticación móvil como recomiendan [Amalfitano et al., 2025](#bibliografía)):
+
+| Repositorio | Suite / Herramienta | Entorno verificado | Resultado observado |
+| :--- | :--- | :--- | :--- |
+| `BackEnd-TerraTech` (`c3b73ed`) | `dotnet build` & `dotnet test TerraTech.IntegrationTests` | .NET 10, MySQL 8 + PostgreSQL 18 | `dotnet build`: 0 errores, 0 advertencias. `dotnet test`: **128/128 pruebas aprobadas** (incluye `SensorReadingUs20Tests`, `WebhookRecommendationsTests`, `ProductReviewsAndReputationTests` con límites 9/10/500/501, y `JourneyTests` con `ownerUserId`). |
+| `App-Android-Terratech` (`98ee3f2`) | `./gradlew testDebugUnitTest assembleDebug --no-daemon`, `lintDebug` & `connectedDebugAndroidTest` | Gradle Android + Emuladores `Pixel_7` / `Pixel_8_2` | **`131/131` pruebas unitarias ejecutadas y aprobadas** (`0` fallos, `0` omitidas en `98ee3f2`, registradas en [docs/tb2-final-validation.json](docs/tb2-final-validation.json)), más **13 archivos** instrumentados (`37` métodos `@Test`, incluye `ComposeScreensTest.historyIndicatorChipsKeepAUsableTouchWidth` para el fix `FlowRow` ≥ `48dp` de [`60fa232`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/60fa232)). Ejecuciones instrumentadas verificadas en cortes previos: `28/28` en `2ec857b` (`lintDebug` 0 errores) y `31/31` en `fix/android-audit` (`cacb685`). APK Debug compilado y validado. |
+| `terratech-flutter` (`38b7996`) | `flutter analyze --no-pub`, `flutter test --no-pub` y `flutter build apk --release --dart-define=API_BASE_URL=https://terratech-api.lucemz.com/` | Flutter 3.47.9 / SDK 3.50.1 / Dart 3.13+ | `flutter analyze`: 0 errores, 0 advertencias; `flutter test`: **48/48 pruebas aprobadas** en **11 archivos** (`33 test()` + `15 testWidgets()`, incluye `ProductModel.ownerUserId`, `productOwnerUserId`, IAM y comunidad); APKs Debug y Release compilados. |
+| `LandingPage-TerraTech` (`993c88b`) | Validación funcional en navegador local HTTP | Navegador desktop (`1440×900`) | Inglés (`en`) por defecto, selector ES/EN, modal `#terms-modal` (ACM/IEEE y CIP), PDFs ES/EN y WhatsApp operativos con 0 errores. |
+
+**Trazabilidad de commits de pruebas (Sprint 4):**
+
+| Repositorio | Rama | Commit ID | Commit Message | Committed on (Date) |
+| :--- | :--- | :--- | :--- | :--- |
+| `BackEnd-TerraTech` | `main` | [`87fe95a`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/87fe95a) | `test(monitoring): add US20 and US21 integration tests` | 2026-11-23 |
+| `BackEnd-TerraTech` | `main` | [`47f9d92`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/47f9d92) | `test(migrations): update migration counts for US29, US32, and US31` | 2026-11-24 |
+| `BackEnd-TerraTech` | `main` | [`6683d41`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/6683d41) | `feat(us35): enforce 10-500 character review content in backend` *(actualiza tests 9/10/500/501)* | 2026-11-29 |
+| `App-Android-Terratech` | `main` | [`13708dd`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/13708dd) | `test(inventory): cover product reviews ViewModel states` | 2026-11-22 |
+| `App-Android-Terratech` | `main` | [`b817822`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/b817822) | `test(monitoring): add unit tests for US20 sensor readings and US21 webhook sync` | 2026-11-23 |
+| `terratech-flutter` | `main` | [`23fdb2a`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/23fdb2a) | `test(iam): add unit, bloc, and widget tests for IAM and terms gate` | 2026-11-24 |
+| `terratech-flutter` | `main` | [`6623811`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/6623811) | `fix(p0): use backend product owner for reviews and fix US29 inactivity text` *(añade tests de `ownerUserId`)* | 2026-11-29 |
+
+*Pendientes de pruebas:* pruebas de aceptación de US31 (región/navegación desde aviso) y US38 (cuando se implemente), y archivos `.feature` / Steps en caso de presentar BDD automatizado.
+
+##### 4.2.4.6. Execution Evidence for Sprint Review
+
+Las validaciones técnicas automatizadas del Sprint 4 quedaron registradas en [docs/sprint4-us20-us21-validation.json](docs/sprint4-us20-us21-validation.json) y [docs/tb2-final-validation.json](docs/tb2-final-validation.json). Asimismo, se ejecutaron ambos clientes móviles (`App-Android-Terratech` `98ee3f2` y `terratech-flutter` `38b7996`) contra `https://terratech-api.lucemz.com/` sobre los emuladores **Pixel_7 (API 37)** y **Pixel_8_2**, documentando tanto las pantallas de acceso/registro como los recorridos autenticados principales:
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint4/android-login.png" alt="Android Nativo — Inicio de sesión (98ee3f2)" width="260">
+  <img src="assets/images/cap4/sprint4/android-register.png" alt="Android Nativo — Registro de cuenta (98ee3f2)" width="260">
+</p>
+
+<p align="center"><em>Figura 4.2.4a. Ejecución en emulador Pixel_7 de la aplicación nativa Android (98ee3f2): inicio de sesión y creación de cuenta.</em></p>
+
+| Inicio Android (`Home`) | Parcelas (`Fields`) | Detalle de parcela |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint4/android-home.png" alt="Android Nativo — Pantalla Home autenticada" width="240"> | <img src="assets/images/cap4/sprint4/android-fields.png" alt="Android Nativo — Listado de parcelas" width="240"> | <img src="assets/images/cap4/sprint4/android-field-detail.png" alt="Android Nativo — Detalle de parcela" width="240"> |
+
+| Sensor y lectura US20 | Registro sensor / seguimiento | Recomendaciones US21 |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint4/android-sensor-us20.png" alt="Android Nativo — Vista de sensor y umbral (US20)" width="240"> | <img src="assets/images/cap4/sprint4/android-after-sensor-reg.png" alt="Android Nativo — Estado posterior a registro de sensor" width="240"> | <img src="assets/images/cap4/sprint4/android-recommendations.png" alt="Android Nativo — Recomendaciones de riego y webhook (US21)" width="240"> |
+
+| Inventario y analítica | Notificaciones | Perfil del agricultor |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint4/android-inventory-analytics.png" alt="Android Nativo — Inventario de cosechas y analítica" width="240"> | <img src="assets/images/cap4/sprint4/android-notifications.png" alt="Android Nativo — Centro de notificaciones" width="240"> | <img src="assets/images/cap4/sprint4/android-profile.png" alt="Android Nativo — Perfil de usuario" width="240"> |
+
+<p align="center"><em>Figura 4.2.4b. Recorridos autenticados de App-Android-Terratech (98ee3f2) en emulador Pixel_8_2 contra producción.</em></p>
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint4/flutter-welcome.png" alt="Flutter — Pantalla de bienvenida Material 3 (38b7996)" width="220">
+  <img src="assets/images/cap4/sprint4/flutter-signin.png" alt="Flutter — Inicio de sesión (38b7996)" width="220">
+  <img src="assets/images/cap4/sprint4/flutter-signup-terms.png" alt="Flutter — Registro con compuerta obligatoria de Términos (38b7996)" width="220">
+  <img src="assets/images/cap4/sprint4/flutter-terms-modal.png" alt="Flutter — Pantalla de Términos y Condiciones (38b7996)" width="220">
+</p>
+
+| Home Flutter | Catálogo comercial | Detalle de producto |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint4/flutter-home.png" alt="Flutter — Pantalla Home autenticada" width="240"> | <img src="assets/images/cap4/sprint4/flutter-catalog.png" alt="Flutter — Catálogo con filtros por categoría y región" width="240"> | <img src="assets/images/cap4/sprint4/flutter-product-detail.png" alt="Flutter — Ficha de detalle comercial" width="240"> |
+
+| Trazabilidad QR | Preferencias US31 | Notificaciones US32 |
+| --- | --- | --- |
+| <img src="assets/images/cap4/sprint4/flutter-traceability.png" alt="Flutter — Consulta de trazabilidad comercial" width="240"> | <img src="assets/images/cap4/sprint4/flutter-preferences-us31.png" alt="Flutter — Preferencias por categoría (US31)" width="240"> | <img src="assets/images/cap4/sprint4/flutter-notifications-us32.png" alt="Flutter — Bandeja de notificaciones de disponibilidad y precio (US32)" width="240"> |
+
+<p align="center"><em>Figura 4.2.4c. Flujo completo de terratech-flutter (38b7996): bienvenida, autenticación con compuerta legal y pantallas autenticadas en emulador.</em></p>
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/video-product-navigation-frame.png" alt="Cuadro representativo de navegación del producto TB2 en emulador" width="760">
+</p>
+
+<p align="center"><em>Figura 4.2.4d. Vista consolidada de navegación móvil de TerraTech en emulador para validación TB2.</em></p>
+
+| Flujo / Historia | Estado de evidencia | Pendiente por adjuntar |
+| :--- | :--- | :--- |
+| US20 y US21 (Android nativo — lectura reciente/desactualizada y recomendación webhook) | Verificado vía `SensorReadingUs20Tests`, `Us20SensorReadingsTest`, `WebhookRecommendationsTests`, `Us21WebhookRecommendationsTest`, smoke test Cloud Run y capturas autenticadas en emulador (`android-sensor-us20.png`, `android-recommendations.png`). | Validación en **teléfono físico** tras publicación en Firebase App Distribution. |
+| US37 y US41 (Android nativo — reseñas en inventario e historial multi-indicador N-P-K) | Verificado en suites unitarias/instrumentadas de Android (`131/131` en `98ee3f2`, incluye fix `48dp` `FlowRow` en `60fa232`) y vistas de inventario/detalle en emulador. | Validación en **teléfono físico** y captura específica de `ProductReviewsScreen` en físico. |
+| US29, US31, US32 e IAM (Flutter — bienvenida, auth + terms gate, catálogo, trazabilidad, preferencias y notificaciones) | Verificado con `flutter test` (`48/48` en `38b7996`) y 10 capturas en emulador (`flutter-welcome.png` a `flutter-notifications-us32.png`). | Validación en **teléfono físico** y cierre de filtro regional en US31. |
+| Video de ejecución del Sprint 4 | **Pendiente.** *(Cuadro preliminar de navegación adjunto; faltan grabaciones definitivas en dispositivo físico).* | Enlace en OneDrive del video en teléfono físico con ambos clientes y los registros de demostración solicitados. |
+
+##### 4.2.4.7. Services Documentation Evidence for Sprint Review
+
+Contratos de servicios publicados en OpenAPI (`/swagger/v1/swagger.json`) y sincronizados en `docs/backend-openapi.snapshot.json` (**89 operaciones**, commit [`431f1f4`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/431f1f4)):
+
+| Historia | Método y Ruta (`/api/v1`) | Autenticación / Parámetros | Respuestas clave y payload |
+| :--- | :--- | :--- | :--- |
+| US19 | `GET /swagger/v1/swagger.json` & `/swagger/index.html` | Público (habilitado en Dev y Prod) | `200 OK` con 89 operaciones documentadas y esquemas Bearer JWT / `X-Api-Key`. |
+| US20 | `GET /devices/{id}/readings/latest` | `Bearer JWT` (propietario del `Field`) | `200 OK` (`LatestReadingResource`: `reading`, `fieldId`, `sensorCode`, `batteryLevelPercent`, `elapsedMinutes`, `isStale`); `404 DEVICE_NOT_FOUND` o `NO_READINGS`. |
+| US21 | `POST /recommendations/webhook` | Header `X-Api-Key` (`SHA-256`) + JSON (`fieldId`, `zone`, `action`, `durationMinutes`, `priority`, `reason`, `deviceId`) | `201 Created` + header `Location: /api/v1/recommendations/webhooks/{id}`; `400` sin `Zone`; `401 INVALID_API_KEY`. |
+| US21 | `GET /recommendations/webhooks` & `/webhooks/{id}` | `Bearer JWT` (`?fieldId=&deviceId=`) | `200 OK` con recomendaciones del propietario; `404` si pertenece a otro usuario. |
+| US29 | `POST /products/{id}/consultations`, `PUT /products/{id}/interest-threshold`, `GET /products/{id}/interest`, `POST /products/{id}/check-inactivity` | Público en `consultations`; `Bearer JWT` (propietario) en configuración/consulta | `204` al registrar consulta o evaluar inactividad (también ejecutada cada 24h por `ProductInactivityBackgroundService`); `200` con umbral y `monthlyConsultations`. |
+| US31 | `GET /product-preferences/categories`, `GET/POST /product-preferences`, `DELETE /product-preferences?category=` | `Bearer JWT` (cliente) | `200` / `204`. Dispara notificaciones al publicar producto por coincidencia de categoría *(pendiente soporte de región)*. |
+| US32 | `GET/POST/DELETE /products/{productId}/favorite`, `PUT /products/{id}/price`, `PUT /inventories/{id}` | `Bearer JWT` | `200` / `204`. Dispara avisos a seguidores por cambio de precio o cruce de stock `0 <-> >0`. |
+| US37 | `GET /products/{productId}/comments?rating=`, `GET /products/{productId}/ratings-summary`, `GET /products` | Público / `Bearer JWT` (`ownerUserId`, `ownerProfileId` añadidos en PR #7) | `200 OK` con lista de comentarios, resumen promedio/desglose y dueño de producto; `400` / `404`. |
+| US41 | `GET /devices/{id}/readings?days=7\|30`, `GET /devices/{deviceId}/readings/{readingId}` | `Bearer JWT` (aislamiento por propietario) | `200 OK` con lecturas históricas multi-indicador (humedad, temperatura, N, P, K). |
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint4/swagger-overview.png" alt="Swagger UI en producción — Vista general (https://terratech-api.lucemz.com/swagger/index.html)" style="width: 100%; max-width: 850px; height: auto;">
+</p>
+
+<p align="center"><em>Figura 4.2.4c. Interfaz Swagger UI en producción (`https://terratech-api.lucemz.com/swagger/index.html`, NovaTech.TerraTech.Platform v1 OAS 3.0).</em></p>
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint4/swagger-endpoints-latest.png" alt="Contrato OpenAPI US20 — GET /api/v1/devices/{id}/readings/latest" style="width: 100%; max-width: 850px; height: auto;">
+</p>
+
+<p align="center"><em>Figura 4.2.4d. Contrato OpenAPI expandido de US20 (`GET /api/v1/devices/{id}/readings/latest`) con esquema LatestReadingResource.</em></p>
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint4/swagger-endpoints.png" alt="Contrato OpenAPI US21 — POST /api/v1/recommendations/webhook" style="width: 100%; max-width: 850px; height: auto;">
+</p>
+
+<p align="center"><em>Figura 4.2.4e. Contrato OpenAPI expandido de US21 (`POST /api/v1/recommendations/webhook`) documentando cabecera `X-Api-Key` y respuesta `201 Created` sin exposición de secretos.</em></p>
+
+##### 4.2.4.8. Software Deployment Evidence for Sprint Review
+
+| Producto | URL / entorno | Commit o revisión | Estado verificado | Pendiente de cierre |
+| :--- | :--- | :--- | :--- | :--- |
+| Landing Page | `https://appmovil-novatech.github.io/LandingPage-TerraTech/` | `main` [`993c88b`](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech/commit/993c88b) | Inglés por defecto, selector ES/EN, modal + PDFs (ES/EN) con Ética ACM/IEEE y CIP, video `fQqUtdN2Ubk`; capturas adjuntas en `3.1.3` (`assets/images/cap4/sprint4/`). | Incrustar el video *About-The-Team* (`2vvbKw8-DK4`) en la Landing Page. |
+| Backend y OpenAPI | Google Cloud Run (`https://terratech-api.lucemz.com/`, proyecto `terratech-510620`, región `us-east1`) | Revisión activa **`backend-terratech-git-00027-4fn`** (`100 %` tráfico sobre `main` [`c3b73ed`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/c3b73ed)) | `61` rutas y `65` esquemas OpenAPI; 9 comprobaciones HTTP en vivo (`/health/live`, `/health/ready`, `swagger.json`, `/products`, `/fields`, `/devices`, `404 NO_READINGS`, `401 INVALID_API_KEY`) registradas en [docs/tb2-final-validation.json](docs/tb2-final-validation.json) y [docs/backend-openapi.snapshot.json](docs/backend-openapi.snapshot.json). | Mantener revisión productiva sin regresiones durante exposiciones finales. |
+| Base de datos | Supabase PostgreSQL (esquema `terratech`) | 5 migraciones PostgreSQL aplicadas (incluye US20/21, US29, US31, US32) | Esquema validado en producción con Cloud Run `00027-4fn` y en pruebas integradas (`MySQL` + `PostgreSQL`). | Captura de tablas/migraciones vigentes en consola Supabase. |
+| Android Nativo | `App-Android-Terratech` (`com.novatech.terratech`) | `main` [`98ee3f2`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/98ee3f2) | APK Debug compilado (`131/131` pruebas unitarias aprobadas) y verificado en emuladores `Pixel_7` / `Pixel_8_2` (`11` capturas totales). | Publicar en **Firebase App Distribution** y validar en teléfono físico. |
+| Flutter | `terratech-flutter` (`com.novatech.terratech.flutter`) | `main` [`38b7996`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/38b7996) | APKs Debug y Release compilados (`--dart-define=API_BASE_URL=https://terratech-api.lucemz.com/`), `flutter analyze` 0 incidencias, `48/48` pruebas y `10` capturas en emulador. | Configurar firma release definitiva y publicar en **Firebase App Distribution**. |
+| Firebase App Distribution | Distribución móvil para validación con usuarios | **Pendiente** | No configurado aún en Gradle ni CI. | Captura de builds distribuidas (versión/fecha) y prueba de instalación en dispositivo físico. |
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint4/cloud-run-deployment-tb2.png" alt="Evidencia de despliegue en Google Cloud Run — Revisión backend-terratech-git-00027-4fn (c3b73ed)" style="width: 100%; max-width: 850px; height: auto;">
+</p>
+
+<p align="center"><em>Figura 4.2.4f. Evidencia de despliegue productivo TB2 en Google Cloud Run: revisión backend-terratech-git-00027-4fn (100 % del tráfico sobre c3b73ed) y conexión con Supabase PostgreSQL.</em></p>
+
+##### 4.2.4.9. Team Collaboration Insights during Sprint
+
+- Se consolidaron y alinearon las ramas `develop` y `main` en `BackEnd-TerraTech` (`9856492` -> `c3b73ed`), `App-Android-Terratech` (`2ec857b` -> `98ee3f2`), `terratech-flutter` (`38b7996`) y `LandingPage-TerraTech` (`993c88b`), eliminando ramas remotas ya integradas para conservar activas únicamente `main` y `develop` (`main` en `LandingPage-TerraTech`).
+- La calidad del incremento quedó respaldada por verificadores estáticos (`check-modularity.py`, `check-kotlin-style.py`, `flutter analyze`, `lintDebug`) y suites ejecutadas en los repositorios.
+- Las gráficas de **GitHub Insights / Contributors** y el desglose individual de participación al cierre TB2 quedaron adjuntos en la sección [Collaboration Insights TB2](#collaboration-insights-tb2).
 
 ### 4.3. Validation Interviews
 
@@ -7736,13 +8169,11 @@ El recorrido continúa con la asociación de un dispositivo válido a una parcel
 
 El cierre de la sesión comprende la consulta del histórico de humedad de los últimos 7 días, el cambio de la vista a 30 días y el acceso al detalle de una lectura. También incluye la consulta de parcelas, sensores y mediciones previamente descargadas sin conexión a internet y la identificación de su antigüedad. Los comentarios del participante constituyen un insumo para valorar si la información y los recorridos son comprensibles para una persona menos familiarizada con el monitoreo agrícola.
 
-
-
 #### 4.3.3. Evaluaciones según heurísticas
 
-La evaluación de la experiencia de usuario de TerraTech toma como referencia los diez principios heurísticos de Jakob Nielsen y el formato del Anexo E del enunciado. Considera usabilidad, diseño inclusivo y arquitectura de información en los recorridos definidos para la Landing Page y la aplicación móvil Android.
+La evaluación de la experiencia de usuario de TerraTech toma como referencia los diez principios heurísticos de Jakob Nielsen y el formato del Anexo E del enunciado (usabilidad, diseño inclusivo y arquitectura de información) en los recorridos de la Landing Page y las aplicaciones móviles Android y Flutter.
 
-Las heurísticas consideradas son las siguientes:
+Las heurísticas de usabilidad consideradas son las siguientes:
 
 1. Visibilidad del estado del sistema.
 2. Relación entre el sistema y el mundo real.
@@ -7755,11 +8186,55 @@ Las heurísticas consideradas son las siguientes:
 9. Ayuda para reconocer, diagnosticar y recuperarse de errores.
 10. Ayuda y documentación.
 
-Para cada entrevista se debe registrar si las tareas se completan sin ayuda, con ayuda o si no pueden completarse. Cada hallazgo debe relacionarse con el flujo evaluado, la evidencia de la sesión y la heurística o principio correspondiente. La evaluación debe incluir una tabla de problemas con severidad, descripción, captura y recomendación, siguiendo el formato del Anexo E.
+**UX Heuristics & Principles Evaluation (Anexo E)**
 
-La evaluación también considera si los participantes identifican la fecha de actualización de los datos, comprenden los avisos de información desactualizada y reconocen la antigüedad de las mediciones disponibles sin conexión. Los resultados constituyen la base para priorizar mejoras en la navegación, los mensajes y la presentación de la información dentro del alcance de TB1.
+- **CARRERA:** Ingeniería de Software
+- **CURSO:** 1ACC0238 Aplicaciones para Dispositivos Móviles
+- **NRC:** 13975
+- **PROFESORES:** Quevedo Velasco, David Gerardo
+- **AUDITOR:** Equipo NovaTech
+- **CLIENTE(S):** Participantes de validación de los tres segmentos objetivo *(completar con nombres de las sesiones finales TB2)*
 
+**SITE o APP A EVALUAR:** Landing Page TerraTech, App Nativa Android (`App-Android-Terratech`) y App Multiplataforma (`terratech-flutter`).
 
+**TAREAS A EVALUAR:**
+
+El alcance de esta evaluación incluye la revisión de usabilidad, diseño inclusivo y arquitectura de información de las siguientes tareas:
+
+1. Exploración de la Landing Page, cambio de idioma (EN/ES) y consulta de Términos y Condiciones.
+2. Registro, inicio de sesión, recuperación de contraseña y actualización del perfil.
+3. Creación de parcela, registro de sensor (MAC) y consulta de indicadores actuales e histórico multi-indicador.
+4. Consulta sin conexión de parcelas, sensores, lecturas, clima y recomendaciones.
+5. Consulta de catálogo comercial, trazabilidad QR, reseñas, preferencias y alertas.
+
+No están incluidas en esta versión de la evaluación las siguientes tareas:
+
+1. Compra en línea o pasarela de pagos con carrito de compras.
+2. Administración de zonas comerciales agregadas pendientes de US38.
+
+**ESCALA DE SEVERIDAD:**
+
+| Nivel | Descripción |
+| :---: | :--- |
+| 1 | Problema superficial: puede ser fácilmente superado por el usuario y ocurre con muy poca frecuencia. |
+| 2 | Problema menor: ocurre con algo más de frecuencia o dificulta levemente la tarea; prioridad baja para el siguiente lanzamiento. |
+| 3 | Problema mayor: ocurre frecuentemente o el usuario no logra resolverlo con facilidad; prioridad alta de corrección. |
+| 4 | Problema muy grave: impacto crítico que impide continuar con el uso; corrección imperativa antes del lanzamiento. |
+
+**TABLA RESUMEN:**
+
+| # | Problema | Escala de severidad | Heurística / Principio violado |
+| :---: | :--- | :---: | :--- |
+| 1 | Elemento interactivo en la pantalla de historial (`HistoryScreen`) con ancho de `22dp` por debajo del área táctil mínima recomendada (`48dp`). **Estado:** Corregido en [`60fa232`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/60fa232) mediante `FlowRow` (verificado por `ComposeScreensTest.historyIndicatorChipsKeepAUsableTouchWidth`). | 2 | Inclusive Design: áreas táctiles accesibles y ergonómicas. |
+| 2 | *(Pendiente de consolidar hallazgos adicionales tras las sesiones finales de validación TB2 con usuarios en dispositivo físico).* | — | Usability / Information Architecture / Inclusive Design. |
+
+**DESCRIPCIÓN DE PROBLEMAS:**
+
+- **PROBLEMA #1:** Área táctil reducida (`22dp`) en `HistoryScreen` *(Resuelto)*
+  - **Severidad:** 2
+  - **Heurística / Principio violado:** Inclusive Design — Proporcionar objetivos táctiles accesibles (mínimo `48dp`).
+  - **Problema:** Durante las pruebas de accesibilidad automatizadas iniciales sobre la aplicación Android en emulador `Pixel_7` (API 37), los cinco chips indicadores de `HistoryScreen` permanecían en una sola fila (`Row`), reduciendo el último chip a ~`22–25dp` de ancho.
+  - **Recomendación y resolución verificada:** Se sustituyó la fila única por `FlowRow` en `HistoryScreen.kt` (commit [`60fa232`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/60fa232), integrado en `main` `98ee3f2`), garantizando áreas táctiles de al menos `48dp` verificadas por `ComposeScreensTest.historyIndicatorChipsKeepAUsableTouchWidth`.
 
 # Conclusiones
 
@@ -7777,7 +8252,7 @@ La evaluación también considera si los participantes identifican la fecha de a
   intuitivas para la toma de decisiones oportunas de riego y
   fertilización.
 
-- El proyecto aplicó la metodología Lean UX formulando hipótesis
+- El proyecto aplicó el enfoque Lean UX formulando hipótesis
   verificables centradas en la reducción de uso innecesario de agua,
   ahorro en costos de fertilizantes y un incremento potencial de la
   rentabilidad del agricultor. Estas hipótesis se sustentaron con un
@@ -7816,12 +8291,104 @@ La evaluación también considera si los participantes identifican la fecha de a
 4. **Revisar las siguientes iteraciones con evidencia:** priorizar únicamente capacidades acordadas del backlog y métricas medibles; mantener fuera del TB1 IA y recomendaciones, y reevaluar las hipótesis cuyo alcance requiera esas capacidades. La consulta offline de lectura ya implementada se distingue de una futura sincronización de escrituras.
 5. **Completar el reporte de entrega:** actualizar acciones individuales pendientes del Student Outcome, capturas y enlaces públicos; exportar y revisar el PDF desde el README actual. Los pendientes concretos están en el [checklist de Sprint 1](docs/TB1_SPRINT1_EVIDENCE_CHECKLIST.md).
 
+### AV2 - Conclusiones y recomendaciones
+
+- En el **Sprint 2** se trabajó en la integración de servicios externos y analítica agronómica, incorporando funcionalidades de consulta meteorológica, recomendaciones de riego y análisis multitemporal satelital. Asimismo, se implementaron mecanismos de persistencia local mediante Room en Android.
+- En el **Sprint 3** se desarrollaron las funcionalidades correspondientes a la gestión de reputación comercial y reseñas de productos (Épica 11) en backend y cliente móvil Flutter, así como el centro de notificaciones de alertas de sensores IoT y reseñas (Épica 10: US27, US28 y US30) en Android nativo con Jetpack Compose y arquitectura DDD.
+- **Resiliencia y Arquitectura Offline-First**: La implementación exitosa de patrones locales (como Room v4 en Android) y el manejo de persistencia local demuestran que es indispensable diseñar para escenarios de conectividad limitada o nula en zonas agrícolas rurales, garantizando que el agricultor pueda consultar información previamente descargada sin depender de una red permanente.
+- **Despliegue e integración:** el backend quedó operativo en Cloud Run con PostgreSQL en Supabase. Las rutas de salud y Swagger respondieron HTTP 200 y la consulta privada sin token respondió HTTP 401. La APK Debug utilizó el dominio público y completó el inicio de sesión y la consulta del clima de una parcela con una cuenta de prueba. Se aprobaron 91 pruebas unitarias, 28 instrumentadas y el recorrido público adicional. [Registro de validación](docs/release-v2.1.0-validation.json).
+- **Alcance de los resultados:** el pronóstico mostró datos de Open-Meteo. La comparación de vegetación utilizó el catálogo demostrativo y la URL de la escena devolvió HTTP 404. La evidencia acredita consultas en emulador. La medición de ahorro de agua, la adopción y el rendimiento en campo requieren pruebas con usuarios y datos reales.
+- **Siguiente validación:** comprobar ambas APKs desde Firebase App Distribution en teléfono físico, completar las entrevistas TB2 (3–5 por segmento), adjuntar capturas de `sprint4/` y completar la exportación final del informe.
+
+### TB2 - Conclusiones y recomendaciones finales
+
+1. **Consolidación integral del ecosistema multi-repositorio:** Al cierre TB2, TerraTech integra cinco repositorios alineados en `AppMovil-NovaTech`: `BackEnd-TerraTech` (`c3b73ed`, .NET 10 + EF Core dual MySQL/PostgreSQL desplegado en Cloud Run y Supabase con 89 operaciones OpenAPI), `App-Android-Terratech` (`98ee3f2`, Kotlin + Jetpack Compose + Room v5 + DataStore), `terratech-flutter` (`38b7996`, Flutter/Dart + `flutter_bloc` + `flutter_secure_storage`), `LandingPage-TerraTech` (`993c88b`, web estática bilingüe EN/ES con video `fQqUtdN2Ubk` y ética ACM/IEEE–CIP) y `terratech-project-report`.
+2. **Transparencia de alcance en el incremento final:** Sobre las 9 historias planificadas en Sprint 4 (34 SP), el núcleo de monitoreo IoT, ingesta webhook autenticada, alertas de interés/favoritos/preferencias por categoría, reseñas en app nativa e historial multi-indicador se encuentra implementado y cubierto por pruebas automatizadas. Permanecen explícitamente declarados como pendientes el filtro por región y navegación directa desde aviso en US31 (`In-Process`) y la historia US38 de zonas de actividad y exportación CSV (`To-do`), evitando atribuciones funcionales no respaldadas en código.
+3. **Aprendizaje autónomo y fundamentación científica aplicada:** La adopción de caché en memoria (TTL de 3 horas) con degradación controlada HTTP `502` frente a Open-Meteo, la validación de webhooks con hash `SHA-256` en tiempo constante (`CryptographicOperations.FixedTimeEquals`) y sincronización offline Room v5, la auditoría de accesibilidad táctil mínima (`48dp` mediante `FlowRow` en `HistoryScreen.kt`) y el rediseño responsivo se sustentan en evidencia empírica reciente sobre agricultura de precisión, calibración de sensores capacitivos, mantenibilidad en Kotlin, arquitectura Flutter y pruebas basadas en GUI ([Vinod Chandra et al., 2024](#bibliografía); [Abdelmoneim et al., 2025](#bibliografía); [Coppola et al., 2025](#bibliografía); [Alanazi & Alfayez, 2024](#bibliografía); [Amalfitano et al., 2025](#bibliografía)).
+4. **Recomendaciones para la puesta en campo y entrega formal:** (a) distribuir los artefactos firmados de Android y Flutter mediante **Firebase App Distribution** para validación en teléfonos físicos con agricultores, proveedores y compradores reales (completando la sección 4.3.2/Anexo E y las grabaciones en OneDrive/Stream/YouTube); (b) ejecutar futuras pruebas piloto con sensores IoT físicos calibrados respecto a línea base de riego y fertilización ([Abdelmoneim et al., 2025](#bibliografía)); y (c) completar US38 y el filtro regional de US31 tras validar las prioridades comerciales con usuarios finales.
+
+## Video App Validation
+
+En esta sección se documenta la evaluación de las aplicaciones móviles con usuarios reales mediante **Firebase App Distribution** en dispositivos físicos, relacionando los recorridos probados con el formato de evaluación heurística del Anexo E (`4.3.3`).
+
+- **Estado:** Pendiente de configurar y publicar las builds finales en Firebase App Distribution y grabar el video consolidado en OneDrive.
+- **Captura del video:** *Pendiente.*
+- **Enlace al video (OneDrive):** *Pendiente.*
+
+## Video About-the-Product
+
+Video promocional (duración de 1 a 2 minutos) orientado a visitantes de la Landing Page y usuarios de las aplicaciones, presentando el modelo de negocio, las funcionalidades principales y testimonios de validación de los segmentos objetivo.
+
+- **Enlace oficial en YouTube (incrustado en Landing Page):** [https://www.youtube.com/watch?v=fQqUtdN2Ubk](https://www.youtube.com/watch?v=fQqUtdN2Ubk)
+- **Enlace al video en OneDrive:** *Pendiente.*
+- **Duración (`mm:ss`):** *Pendiente.*
+- **Captura del video:**
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/video-about-the-product-frame.png" alt="Cuadro representativo del video About-the-Product TB2" width="760">
+</p>
+
+## Video About-The-Team
+
+Video que resume el proceso de trabajo colaborativo del equipo **NovaTech** (escenas de sesiones de trabajo con voz en off y testimonios ante cámara de los cinco integrantes sobre actividades, logro del *Student Outcome 7* y desarrollo de competencias).
+
+- **Enlace en Microsoft Stream / OneDrive:** *Pendiente.*
+- **Enlace en YouTube (para incrustar en Landing Page):** [https://www.youtube.com/watch?v=2vvbKw8-DK4](https://www.youtube.com/watch?v=2vvbKw8-DK4)
+- **Captura del video:** *Pendiente.*
+
+| Sección del video | Inicio (`hh:mm:ss`) | Descripción |
+| :--- | :---: | :--- |
+| Retrospectiva y proceso del equipo | Pendiente | Resumen colaborativo del ciclo de vida y trabajo en GitFlow. |
+| Testimonio — Barba Estrada, Bryan Eduardo | Pendiente | Actividades realizadas, logro de outcomes y competencias. |
+| Testimonio — Bendezú Navarro, Rúbens Fitzgerald | Pendiente | Actividades realizadas, logro de outcomes y competencias. |
+| Testimonio — Delgado Perez, James Caleb | Pendiente | Actividades realizadas, logro de outcomes y competencias. |
+| Testimonio — Pariona Chacca, Angel Jose | Pendiente | Actividades realizadas, logro de outcomes y competencias. |
+| Testimonio — Retuerto Rodriguez, Jorge Manuel | Pendiente | Actividades realizadas, logro de outcomes y competencias. |
+
+# Ética y responsabilidad
+
+[Volver al contenido principal](#contenido)
+
+TerraTech formaliza la transparencia y responsabilidad profesional del equipo mediante Términos y Condiciones de servicio accesibles desde el pie de página de la Landing Page (en inglés y español, junto con el modal interactivo) y durante el registro de cuenta en la aplicación móvil. El documento legal incorpora explícitamente los principios de los códigos de ética de ingeniería de software de **ACM/IEEE** (sección 9) y del **Colegio de Ingenieros del Perú — CIP** (sección 10):
+
+- **Interés público, veracidad y transparencia de datos:** las lecturas de demostración se identifican como simuladas (`SIMULATED`), sin atribuir mediciones certificadas de hardware donde no existen, y las pruebas y limitaciones del sistema se documentan de forma verificable.
+- **Privacidad y protección de datos personales:** aislamiento estricto por propietario (`OwnershipConfiguration`), autenticación JWT Bearer, cifrado en tránsito (`HTTPS`/TLS) y uso de `X-Api-Key` con comparación en tiempo constante (`SHA-256`) para webhooks.
+- **Responsabilidad profesional y trazabilidad colaborativa:** gestión de cambios bajo GitFlow, Conventional Commits, Pull Requests revisados y verificación automatizada en los cinco repositorios públicos de la organización `AppMovil-NovaTech`.
+
+# Glosario
+
+[Volver al contenido principal](#contenido)
+
+- **ACL (Anti-Corruption Layer):** patrón de DDD que traduce modelos entre Bounded Contexts desacoplados evitando acoplamiento directo (p. ej., resolución de perfiles e identidades entre `Iam` y `CommunityManagement`).
+- **API RESTful:** interfaz de programación web basada en recursos HTTP, verbos estándar (`GET`, `POST`, `PUT`, `DELETE`) y representación JSON bajo `/api/v1`.
+- **BLoC (Business Logic Component):** patrón reactivo de gestión de estado en Flutter basado en eventos y estados inmutables.
+- **Bounded Context:** límite explícito de DDD dentro del cual un modelo de dominio y su lenguaje ubicuo tienen significado consistente.
+- **C4 Model:** enfoque jerárquico de diagramación de arquitectura de software compuesto por niveles de Contexto, Contenedores, Componentes y Código/Despliegue.
+- **DDD (Domain-Driven Design):** enfoque de diseño de software centrado en el dominio del problema, dividido en nivel estratégico (EventStorming, Context Mapping) y táctico (Aggregates, Entities, Value Objects, Repositories).
+- **EF Core (Entity Framework Core):** mapeador objeto-relacional (ORM) de .NET empleado en `BackEnd-TerraTech` para gestionar migraciones y consultas en MySQL y PostgreSQL.
+- **GitFlow:** flujo de trabajo de ramificación en Git basado en ramas `main`, `develop`, `feature/*`, `release/*` y `hotfix/*`.
+- **i18n / a11y:** abreviaturas de *Internationalization* (soporte multilingüe, `en_US` por defecto y `es_419`) y *Accessibility* (atributos semánticos, ARIA, contraste y áreas táctiles mínimas de `48dp`).
+- **JWT (JSON Web Token):** estándar compacto para autenticación stateless mediante cabecera `Authorization: Bearer <token>`.
+- **NDVI (Normalized Difference Vegetation Index):** índice espectral utilizado para estimar el vigor y densidad de la vegetación a partir de imágenes multitemporales.
+- **OpenAPI / Swagger:** especificación estándar y herramienta interactiva para documentar y probar contratos REST (`/swagger/v1/swagger.json`).
+- **Room:** biblioteca oficial de persistencia local sobre SQLite en Android empleada para el soporte sin conexión (`HU-OFF01`).
+- **Webhook:** mecanismo de integración por devolución de llamada HTTP (`POST /api/v1/recommendations/webhook`) autenticado mediante `X-Api-Key` para recibir recomendaciones externas.
+
 # Bibliografía
 
 [Volver al contenido principal](#contenido)
 
-Las referencias se presentan en formato APA 7 y se organizan según su
-relación con el proyecto.
+## Artículos científicos (Q1/Q2, 2024–2025)
+
+Abdelmoneim, A. A., Al Kalaany, C. M., Khadra, R., Derardja, B., & Dragonetti, G. (2025). Calibration of low-cost capacitive soil moisture sensors for irrigation management applications. *Sensors*, *25*(2), 343. https://doi.org/10.3390/s25020343
+
+Alanazi, A., & Alfayez, R. (2024). What is discussed about Flutter on Stack Overflow (SO) question-and-answer (Q&A) website: An empirical study. *Journal of Systems and Software*, *215*, 112089. https://doi.org/10.1016/j.jss.2024.112089
+
+Amalfitano, D., Júnior, M., Fasolino, A. R., & Delamaro, M. (2025). A GUI-based metamorphic testing technique for detecting authentication vulnerabilities in Android mobile apps. *Journal of Systems and Software*, *224*, 112364. https://doi.org/10.1016/j.jss.2025.112364
+
+Coppola, R., Fulcini, T., Ardito, L., & Torchiano, M. (2025). Kotlin assimilating the Android ecosystem: An appraisal of diffusion and impact on maintainability. *Journal of Systems and Software*, *222*, 112346. https://doi.org/10.1016/j.jss.2025.112346
+
+Vinod Chandra, S. S., Anand, H. S., & Albaaji, G. F. (2024). Precision farming for sustainability: An agricultural intelligence model. *Computers and Electronics in Agriculture*, *226*, 109386. https://doi.org/10.1016/j.compag.2024.109386
 
 ## Dominio de negocio
 
@@ -7850,17 +8417,46 @@ https://www.fao.org/peru/noticias/detail/per%C3%BA-promueve-el-di%C3%A1logo-sobr
 Gothelf, J. (2016, 15 de diciembre). *The Lean UX canvas*.
 https://jeffgothelf.com/blog/leanuxcanvas/
 
+Gothelf, J., & Seiden, J. (2019). *Lean UX. O'Reilly Media*. https://learning.oreilly.com/videos/lean-ux/9781492051626/
+
+Hartson, R., & Pyla, P. S. (s. f.). *The UX Book. O'Reilly Media*. https://learning.oreilly.com/library/view/the-ux-book/9780123852410/
+
+Project Management Institute. (s. f.). *A Guide to the Project Management Body of Knowledge (PMBOK® Guide) – Seventh Edition and The Standard for Project Management. Project Management Institute*. https://learning.oreilly.com/library/view/a-guide-to/9781628256642/
+
+## Lenguajes, frameworks y herramientas
+
+Android Developers. (s. f.). *Jetpack Compose documentation*. Google. https://developer.android.com/compose
+
+Android Developers. (s. f.). *Save data in a local database using Room*. Google. https://developer.android.com/training/data-storage/room
+
+Google Cloud. (s. f.). *Cloud Run documentation*. https://cloud.google.com/run/docs
+
+Google Firebase. (s. f.). *Firebase App Distribution*. https://firebase.google.com/docs/app-distribution
+
+Google Flutter. (s. f.). *Flutter documentation*. https://docs.flutter.dev/
+
+Microsoft. (s. f.). *ASP.NET Core documentation (.NET 10)*. Microsoft Learn. https://learn.microsoft.com/aspnet/core/
+
+Open-Meteo. (s. f.). *Free weather API documentation*. https://open-meteo.com/en/docs
+
+SmartBear Software. (s. f.). *OpenAPI Specification & Swagger*. https://swagger.io/specification/
+
+Supabase. (s. f.). *Supabase Postgres documentation*. https://supabase.com/docs/guides/database/overview
+
 # Anexos
 
 [Volver al contenido principal](#contenido)
-Link del Figma: https://www.figma.com/design/tEitQn36cpZFYQTRyniiRg/terra-tech?node-id=0-1&m=dev
 
+## Anexo A: Enlaces a artefactos de diseño y gestión
 
-## Evidencias técnicas del Sprint 1
+- **Prototipo en Figma:** [https://www.figma.com/design/tEitQn36cpZFYQTRyniiRg/terra-tech?node-id=0-1&m=dev](https://www.figma.com/design/tEitQn36cpZFYQTRyniiRg/terra-tech?node-id=0-1&m=dev)
+- **Tablero en Trello:** [https://trello.com/invite/b/6acbd1c061bea70e03cb9156/ATTIf5c2d3c9054434a65c8aa9b38338025b6EAD3D25/appmovile-agrotech](https://trello.com/invite/b/6acbd1c061bea70e03cb9156/ATTIf5c2d3c9054434a65c8aa9b38338025b6EAD3D25/appmovile-agrotech)
+- **Video About-the-Product (YouTube):** [https://www.youtube.com/watch?v=fQqUtdN2Ubk](https://www.youtube.com/watch?v=fQqUtdN2Ubk)
+- **Video About-The-Team (YouTube):** [https://www.youtube.com/watch?v=2vvbKw8-DK4](https://www.youtube.com/watch?v=2vvbKw8-DK4)
 
-- [Checklist de capturas y datos de cierre](docs/TB1_SPRINT1_EVIDENCE_CHECKLIST.md).
-- [Reflexiones individuales preservadas del Student Outcome](docs/STUDENT_OUTCOME_REFLEXIONES_HISTORICAS.md).
-- [Resultados de pruebas y despliegue](assets/evidence/sprint1/).
-- [Capturas de ejecución y servicio Cloud Run](assets/images/cap4/sprint1/).
+## Anexo B: Videos de Exposiciones
 
-El README es la fuente actualizada. `informe.pdf` conserva una exportación previa y debe regenerarse tras incorporar las evidencias pendientes; no representa esta versión TB1.
+- **Exposición AV1:** *Pendiente de adjuntar enlace privado.*
+- **Exposición TB1:** *Pendiente de adjuntar enlace privado (archivo local de recorrido en emulador `artifacts/TerraTech-TB1-emulator.mp4`).*
+- **Exposición AV2:** *Pendiente de adjuntar enlace privado.*
+- **Exposición TB2:** *Pendiente de adjuntar enlace privado (`upc-pre-202620-1acc0238-13975-novatech-expo-tb2.mp4`).*
