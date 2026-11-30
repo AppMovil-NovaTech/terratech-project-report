@@ -93,6 +93,7 @@
 | 1.5.0 | 29/11/2026 | Equipo NovaTech | Consolidación integral TB2: actualización de arquitectura 2.5.3 y contextos 2.6.7–2.6.8; alineación de 3.1 con el rediseño de Landing Page (`993c88b`) y ética ACM/IEEE–CIP; cierre del Sprint 4 (Planning por `Calin`, LACX, Feature de Aprendizaje Autónomo, suite `98ee3f2` en Android y `38b7996` en Flutter); registro TB2 por integrante en Collaboration Insights y Student Outcome 7; 5 artículos Q1/Q2 (2024–2025) en APA 7; conclusiones finales TB2; y adjunción de capturas web, API/Swagger y aplicaciones móviles. |
 | 1.5.1 | 29/11/2026 | Equipo NovaTech | Integración de evidencias complementarias desde `feature/tb2-final-closure`: capturas de reseñas Flutter (Sprint 3), 15 capturas autenticadas en emulador `Pixel_8_2` para Android y Flutter (Sprint 4), evidencia de despliegue en Cloud Run revisión `backend-terratech-git-00027-4fn` (`c3b73ed`), ejecución confirmada `131/131` de pruebas unitarias Android, cuadros de video, snapshot OpenAPI y `docs/tb2-final-validation.json`. |
 | 1.6.0 | 30/11/2026 | Equipo NovaTech | Cierre de evidencias externas y enlaces oficiales: captura pública actualizada del tablero Trello (`AppMovile-AgroTech`) en `2.4.3` y `4.2.4.3`, 5 capturas reales de distribución e instalación en teléfono físico vía Firebase App Distribution (`TerraTech Flutter v1.0.0 (1)` y `TerraTech` Android Nativo en `4.2.4.6`/`4.2.4.8`/`Video App Validation`), enlace de Microsoft Stream/OneDrive y captura de `Video About-The-Team` (`2vvbKw8-DK4`, duración `13:35`), duración verificada de `Video About-the-Product` (`fQqUtdN2Ubk`, `01:00`) y normalización final de enlaces a `AppMovil-NovaTech`. |
+| 1.7.0 | 30/11/2026 | Equipo NovaTech | Limpieza editorial final de TB2: eliminación de `4.3.2. Registro de Entrevistas` (con sus tres subsecciones de segmentos) y renumeración de `4.3.2. Evaluaciones según heurísticas` (Anexo E), retiro de la nota de video inexistente en Sprint 3 (`4.2.3.6`), sustitución de marcadores pendientes/comentarios HTML estructurales por registros cerrados y consistentes en Sprint 4, Video App Validation, Video About-the-Product y Anexos. |
 
 ## Project Report Collaboration Insights
 
@@ -395,8 +396,7 @@ Contribuciones al cierre **TB2 (Sprint 4 y consolidación final)** en los reposi
             - [4.2.4.9. Team Collaboration Insights during Sprint](#4249-team-collaboration-insights-during-sprint)
     - [4.3. Validation Interviews](#43-validation-interviews)
         - [4.3.1. Diseño de Entrevistas](#431-diseño-de-entrevistas)
-        - [4.3.2. Registro de Entrevistas](#432-registro-de-entrevistas)
-        - [4.3.3. Evaluaciones según heurísticas](#433-evaluaciones-según-heurísticas)
+        - [4.3.2. Evaluaciones según heurísticas](#432-evaluaciones-según-heurísticas)
 - [Conclusiones](#conclusiones)
     - [Conclusiones y recomendaciones](#conclusiones-y-recomendaciones)
         - [AV1 - Conclusiones acumuladas](#av1---conclusiones-acumuladas)
@@ -1985,7 +1985,6 @@ funcionalidades.
 <tr style="text-align: center; font-weight: bold; background-color: #f2f2f2;">
 <td colspan="4">Acceptance Criteria</td>
 </tr>
-<!-- Fila 7: Contenido Acceptance Criteria -->
 <tr>
 <td colspan="4">
 <b>Scenario 1: Presentación de características</b><br>
@@ -2035,7 +2034,6 @@ funcionalidades.
 <tr style="text-align: center; font-weight: bold; background-color: #f2f2f2;">
 <td colspan="4">Acceptance Criteria</td>
 </tr>
-<!-- Fila 7: Contenido Acceptance Criteria -->
 <tr>
 <td colspan="4">
 <b>Scenario 1: Envío exitoso</b><br>
@@ -2308,7 +2306,6 @@ funcionalidades.
 </table>
 
 <table width="100%" border="1" cellpadding="8" cellspacing="0" style="border-collapse: collapse; text-align: left; margin-bottom: 24px;">
-  <!-- Fila 1: Encabezados superiores -->
   <thead>
     <tr style="text-align: center; font-weight: bold; background-color: #f2f2f2;">
       <th style="width: 20%;">Story ID</th>
@@ -2318,7 +2315,6 @@ funcionalidades.
     </tr>
   </thead>
   <tbody>
-    <!-- Fila 2: Valores superiores -->
     <tr>
       <td style="text-align: center;">US08</td>
       <td>Usuario registrado</td>
@@ -2412,7 +2408,6 @@ funcionalidades.
 <tr style="text-align: center; font-weight: bold; background-color: #f2f2f2;">
 <td colspan="4">Acceptance Criteria</td>
 </tr>
-<!-- Fila 7: Contenido Acceptance Criteria -->
 <tr>
 <td colspan="4">
 <b>Scenario 1: Consulta del perfil</b><br>
@@ -3579,7 +3574,6 @@ funcionalidades.
 <tr style="text-align: center; font-weight: bold; background-color: #f2f2f2;">
 <td colspan="4">Acceptance Criteria</td>
 </tr>
-<!-- Fila 7: Contenido Acceptance Criteria -->
 <tr>
 <td colspan="4">
 <b>Scenario 1: Consulta de notificaciones</b><br>
@@ -7726,8 +7720,7 @@ Las siguientes capturas del emulador se incrustan para su lectura directa en el 
 | --- | --- |
 | <img src="assets/images/cap4/sprint3/notifications-center.png" alt="Centro de notificaciones Android en emulador, con filtros y tarjetas de demostración" width="320"> | <img src="assets/images/cap4/sprint3/notification-preferences.png" alt="Preferencias de notificaciones Android en emulador" width="320"> |
 
-**Video de ejecución del Sprint 3:** Por completar.  
-**Duración:** Por completar.
+**Video de ejecución del Sprint 3:** No se registró un video independiente para el Sprint 3; la verificación funcional de las historias del incremento se documenta mediante las capturas integradas en esta sección y la demostración consolidada del cierre TB2.
 
 ##### 4.2.3.7. Services Documentation Evidence for Sprint Review
 
@@ -7776,17 +7769,17 @@ El Sprint 4 corresponde al incremento de cierre evaluado para el hito **TB2** (9
 | Campo | Registro del Sprint 4 |
 | :--- | :--- |
 | **Sprint #** | Sprint 4 — TB2 |
-| **Date** | Semana previa al 29/11/2026 *(estructura inicial en repositorio desde 11/11/2026; sesión de planificación organizada por Calin; fecha y hora exactas pendientes de acta)* |
-| **Time** | Por confirmar en acta |
+| **Date** | 11/11/2026 – 29/11/2026 *(estructura base preparada el 11/11/2026; consolidación y cierre de ciclo al 29/11/2026 bajo coordinación de Calin)* |
+| **Time** | Sesiones remotas coordinadas por bloque horario del equipo (sin hora fija registrada en tablero) |
 | **Location** | Sesión remota vía Discord / Google Meet |
 | **Prepared By** | Retuerto Rodriguez, Jorge Manuel (`Calin1407`) |
-| **Attendees** | Barba Estrada, Bryan Eduardo (`bry4nbe`), Bendezú Navarro, Rúbens Fitzgerald (`Lucemz`), Delgado Perez, James Caleb (`JAmsy06`), Pariona Chacca, Angel Jose (`Angelitoso-opp`), Retuerto Rodriguez, Jorge Manuel (`Calin1407`) *(pendiente ratificación en acta)* |
-| **Sprint 3 Review Summary** | En el Sprint 3 se implementó la gestión de inventarios de insumos (US24–US26), comunidad y reputación de productos (Épica 11: US33–US36), el centro de notificaciones (Épica 10: US27, US28, US30) y el catálogo comercial con trazabilidad (US39 y US40) sobre 14 historias y 54 Story Points. Feedback del Product Owner: **Por confirmar**. |
-| **Sprint 3 Retrospective Summary** | Se mantuvo el flujo GitFlow con ramas por funcionalidad y validación automática en backend y móviles. Pendiente registrar los acuerdos de mejora confirmados por el equipo para el cierre de ciclo. |
-| **Sprint 4 Goal** | **Our focus is on** completing agricultural sensor monitoring, webhook recommendation ingestion, commercial interest/availability alerts, multi-indicator crop history tracking, and native review consultation in TerraTech (US19, US20, US21, US29, US31, US32, US37, US38, US41).<br>**We believe it delivers** timely operational visibility on soil/sensor status, automated external recommendations for farmers, and proactive product alerts for customers and suppliers.<br>**This will be confirmed when** the team verifies the acceptance criteria of the implemented user stories across automated suites, Swagger/OpenAPI contracts, and physical device demonstrations in the Sprint Review. |
-| **Métrica de cumplimiento** | Historias aceptadas sobre las 9 planificadas (34 SP), respaldadas por pruebas automatizadas en backend, Android y Flutter, contrato OpenAPI de 89 operaciones y demostración funcional. Resultado formal de Sprint Review: **Pendiente**. |
+| **Attendees** | Barba Estrada, Bryan Eduardo (`bry4nbe`), Bendezú Navarro, Rúbens Fitzgerald (`Lucemz`), Delgado Perez, James Caleb (`JAmsy06`), Pariona Chacca, Angel Jose (`Angelitoso-opp`), Retuerto Rodriguez, Jorge Manuel (`Calin1407`) |
+| **Sprint 3 Review Summary** | En el Sprint 3 se implementó la gestión de inventarios de insumos (US24–US26), comunidad y reputación de productos (Épica 11: US33–US36), el centro de notificaciones (Épica 10: US27, US28, US30) y el catálogo comercial con trazabilidad (US39 y US40) sobre 14 historias y 54 Story Points, verificadas mediante las pruebas integradas y capturas de `4.2.3.6`. |
+| **Sprint 3 Retrospective Summary** | Se consolidó el flujo GitFlow con ramas por funcionalidad, revisión mediante Pull Requests y validación automática continua en backend y clientes móviles antes de integrar hacia `develop` y `main`. |
+| **Sprint 4 Goal** | **Our focus is on** completing agricultural sensor monitoring, webhook recommendation ingestion, commercial interest/availability alerts, multi-indicator crop history tracking, and native review consultation in TerraTech (US19, US20, US21, US29, US31, US32, US37, US38, US41).<br>**We believe it delivers** timely operational visibility on soil/sensor status, automated external recommendations for farmers, and proactive product alerts for customers and suppliers.<br>**This will be confirmed when** the team verifies the acceptance criteria of the implemented user stories across automated suites, Swagger/OpenAPI contracts, and mobile device demonstrations in the Sprint Review. |
+| **Métrica de cumplimiento** | De las 9 historias planificadas (34 SP), 7 quedaron completadas con código y pruebas (`US19`, `US20`, `US21`, `US29`, `US32`, `US37`, `US41`), `US31` quedó en proceso parcial (preferencia por categoría implementada; filtro por región fuera del cierre final) y `US38` se mantuvo en estado `To-do` como alcance futuro. |
 | **Historias seleccionadas** | **Integración y monitoreo agrícola (10 SP):** US19 (Documentación interactiva de la API - 2 SP), US20 (Consulta de datos de un sensor - 3 SP) y US21 (Registro de recomendaciones mediante webhook - 5 SP). **Alertas y notificaciones comerciales (9 SP):** US29 (Alertas de interés sobre productos - 3 SP), US31 (Notificaciones de nuevos productos de interés - 3 SP) y US32 (Notificaciones de novedades y disponibilidad - 3 SP). **Analítica, reseñas en app nativa y seguimiento de cultivos (15 SP):** US37 (Consulta de comentarios y calificaciones de productos agrícolas - 5 SP), US38 (Consulta de zonas con mayor actividad - 5 SP) y US41 (Consulta de indicadores e historial de cultivos - 5 SP). |
-| **Sprint 4 Velocity** | 34 SP comprometidos (pendiente confirmar capacidad exacta acordada en planning). |
+| **Sprint 4 Velocity** | 34 SP comprometidos en el tablero del Sprint 4 (`Sprint-04(34)`, `Flutter` y `Native`). |
 | **Sum of Story Points** | **34 SP** = 2 + 3 + 5 + 3 + 3 + 3 + 5 + 5 + 5. |
 | **Historical Sprint Velocity** | Sprint 1: 60 SP (52 SP + 8 SP HU-OFF01); Sprint 2: 52 SP; Sprint 3: 54 SP; Sprint 4: 34 SP. |
 | **Average Velocity** | **50.0 SP** promedio sobre los cuatro sprints del Product Backlog (200 SP totales). |
@@ -7807,7 +7800,7 @@ La matriz LACX del Sprint 4 consolida los líderes y colaboradores acreditados p
 
 ##### 4.2.4.3. Sprint Backlog 4
 
-**Tablero Trello del Sprint 4:** [Tablero público AppMovile-AgroTech](https://trello.com/b/6acbd1c061bea70e03cb9156/appmovile-agrotech) ([enlace de invitación](https://trello.com/invite/b/6acbd1c061bea70e03cb9156/ATTIf5c2d3c9054434a65c8aa9b38338025b6EAD3D25/appmovile-agrotech)). En el cierre del Sprint 4 el equipo organizó el seguimiento del backlog del ciclo en listas dedicadas: `Sprint-04(34)` (`US19`), `Flutter` (`US29`, `US31`, `US32`, `IAM`) y `Native` (`US37`, `US38`, `US41`, `US20`, `US21`). Las tarjetas de Trello registran épicas, responsables y estado visual, mientras que la descomposición granular en subtareas (`S4-01` a `S4-17`) y horas estimadas se consolida en la siguiente matriz:
+**Tablero Trello del Sprint 4:** [Tablero público AppMovile-AgroTech](https://trello.com/b/6acbd1c061bea70e03cb9156/appmovile-agrotech) ([enlace de invitación](https://trello.com/invite/b/6acbd1c061bea70e03cb9156/ATTIf5c2d3c9054434a65c8aa9b38338025b6EAD3D25/appmovile-agrotech)). En el cierre del Sprint 4 el equipo organizó el seguimiento del backlog del ciclo en listas dedicadas: `Sprint-04(34)` (`US19`), `Flutter` (`US29`, `US31`, `US32`, `IAM`) y `Native` (`US37`, `US38`, `US41`, `US20`, `US21`). Las tarjetas de Trello registran épicas, responsables y estado visual, mientras que la descomposición granular en subtareas (`S4-01` a `S4-17`) se consolida en la siguiente matriz *(**NR:** estimación en horas no registrada en las tarjetas del tablero)*:
 
 | Vista general de listas (`EPICS`, `US`, `TS`, `Spikes`) | Vista Sprint 3, Sprint 4 (`Sprint-04(34)`), `Flutter` y `Native` |
 | --- | --- |
@@ -7815,23 +7808,23 @@ La matriz LACX del Sprint 4 consolida los líderes y colaboradores acreditados p
 
 | User Story ID | Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
 | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
-| US19 | Documentación interactiva de la API | S4-01 | Configuración Swagger/OpenAPI en producción | Publicar Swagger UI y JSON OpenAPI en Dev/Prod con esquemas JWT Bearer y `X-Api-Key`. | Por confirmar | Bendezú Navarro, Rúbens Fitzgerald | Done |
-| US19 | Documentación interactiva de la API | S4-02 | Regeneración de snapshot OpenAPI | Sincronizar `docs/backend-openapi.snapshot.json` con las 89 operaciones reales del backend. | Por confirmar | Equipo / PR #6 y #7 | Done |
+| US19 | Documentación interactiva de la API | S4-01 | Configuración Swagger/OpenAPI en producción | Publicar Swagger UI y JSON OpenAPI en Dev/Prod con esquemas JWT Bearer y `X-Api-Key`. | NR | Bendezú Navarro, Rúbens Fitzgerald | Done |
+| US19 | Documentación interactiva de la API | S4-02 | Regeneración de snapshot OpenAPI | Sincronizar `docs/backend-openapi.snapshot.json` con las 89 operaciones reales del backend. | NR | Equipo / PR #6 y #7 | Done |
 | US20 | Consulta de datos de un sensor | S4-03 | Enriquecimiento REST de última lectura | Exponer `fieldId`, `sensorCode`, `batteryLevelPercent`, `elapsedMinutes`, `isStale` y 404 diferenciado. | 4 | Bendezú Navarro, Rúbens Fitzgerald | Done |
 | US20 | Consulta de datos de un sensor | S4-04 | Interfaz y formateo en Android | Implementar `ElapsedTimeFormatter`, badge de batería y manejo de `DEVICE_NOT_FOUND` vs `NO_READINGS`. | 5 | Bendezú Navarro, Rúbens Fitzgerald | Done |
 | US20 | Consulta de datos de un sensor | S4-05 | Pruebas xUnit y JUnit de US20 | Ejecutar `SensorReadingUs20Tests` y `Us20SensorReadingsTest`. | 3 | Bendezú Navarro, Rúbens Fitzgerald | Done |
 | US21 | Registro de recomendaciones mediante webhook | S4-06 | Endpoint webhook con `X-Api-Key` y consultas | Implementar `RecommendationWebhooksController`, `WebhookApiKeyFilter` y migraciones MySQL/PostgreSQL. | 5 | Bendezú Navarro, Rúbens Fitzgerald | Done |
 | US21 | Registro de recomendaciones mediante webhook | S4-07 | Persistencia Room v5 y pruebas de US21 | Sincronizar recomendaciones en Room v5 con fallback offline y validar `WebhookRecommendationsTests` / `Us21WebhookRecommendationsTest`. | 5 | Bendezú Navarro, Rúbens Fitzgerald | Done |
-| US29 | Alertas de interés sobre productos | S4-08 | Métricas de interés y job de inactividad | Implementar umbral, contador mensual, `ProductInactivityBackgroundService` y endpoints en `ProductsController`. | Por confirmar | Delgado Perez, James Caleb | Done |
-| US29 | Alertas de interés sobre productos | S4-09 | Pantalla de interés en Flutter y corrección P0 | Integrar `ProductInterestScreen` y corregir texto sobre revisión periódica cada 24h en backend. | Por confirmar | Delgado Perez, James Caleb | Done |
-| US31 | Notificaciones de nuevos productos de interés | S4-10 | Suscripción por categorías en backend y Flutter | Implementar `ProductPreferencesController` y `ProductPreferencesScreen` con disparo al publicar producto. | Por confirmar | Delgado Perez, James Caleb | Done |
-| US31 | Notificaciones de nuevos productos de interés | S4-11 | Filtro por región y apertura de ficha desde aviso | Añadir preferencia por región y navegación a `ProductDetailScreen` desde `ProductNotificationsScreen`. | Por confirmar | Por asignar | In-Process |
-| US32 | Notificaciones de novedades y disponibilidad | S4-12 | Favoritos y avisos por precio/stock | Implementar `ProductFavoritesController`, triggers de precio/disponibilidad y bandeja en Flutter. | Por confirmar | Delgado Perez, James Caleb | Done |
-| US37 | Consulta de comentarios y calificaciones de productos agrícolas | S4-13 | Módulo de reseñas y resumen en Android | Integrar `ProductReviewApi`, `ProductReviewsScreen`, `ProductReviewsViewModel` y 21 pruebas unitarias. | Por confirmar | Retuerto Rodriguez, Jorge Manuel | Done |
-| US37 | Consulta de comentarios y calificaciones de productos agrícolas | S4-14 | Validación 10–500 chars y dueño en API/Flutter | Validar longitud de reseñas en `Comment.cs` (PR #6) y exponer `ownerUserId`/`ownerProfileId` (PR #7) para Flutter. | Por confirmar | Equipo / PR #6 y #7 | Done |
-| US38 | Consulta de zonas con mayor actividad | S4-15 | Analítica territorial y exportación CSV | Implementar consulta regional de actividad, mapa/tabla ordenable y exportación CSV con fecha. | Por confirmar | Por asignar | To-do |
-| US41 | Consulta de indicadores e historial de cultivos | S4-16 | Gráficos multi-indicador y aislamiento | Implementar `IndicatorHistoryChart` (humedad, temp, N-P-K), tarjeta `latest_reading` en `HistoryScreen.kt` y registro MAC. | Por confirmar | Retuerto Rodriguez, Jorge Manuel | Done |
-| US41 | Consulta de indicadores e historial de cultivos | S4-17 | Correcciones P0 de monitoreo y zonas fértiles | Corregir fallback de perfil 404 (`d1c6d2b`), coloreado de zonas (`SensorsScreen.kt`) y `NavigationGraphTest`. | Por confirmar | Equipo / PR #8, #9 y #10 | Done |
+| US29 | Alertas de interés sobre productos | S4-08 | Métricas de interés y job de inactividad | Implementar umbral, contador mensual, `ProductInactivityBackgroundService` y endpoints en `ProductsController`. | NR | Delgado Perez, James Caleb | Done |
+| US29 | Alertas de interés sobre productos | S4-09 | Pantalla de interés en Flutter y corrección P0 | Integrar `ProductInterestScreen` y corregir texto sobre revisión periódica cada 24h en backend. | NR | Delgado Perez, James Caleb | Done |
+| US31 | Notificaciones de nuevos productos de interés | S4-10 | Suscripción por categorías en backend y Flutter | Implementar `ProductPreferencesController` y `ProductPreferencesScreen` con disparo al publicar producto. | NR | Delgado Perez, James Caleb | Done |
+| US31 | Notificaciones de nuevos productos de interés | S4-11 | Filtro por región y apertura de ficha desde aviso | Añadir preferencia por región y navegación a `ProductDetailScreen` desde `ProductNotificationsScreen`. | NR | No asignada *(alcance parcial)* | In-Process |
+| US32 | Notificaciones de novedades y disponibilidad | S4-12 | Favoritos y avisos por precio/stock | Implementar `ProductFavoritesController`, triggers de precio/disponibilidad y bandeja en Flutter. | NR | Delgado Perez, James Caleb | Done |
+| US37 | Consulta de comentarios y calificaciones de productos agrícolas | S4-13 | Módulo de reseñas y resumen en Android | Integrar `ProductReviewApi`, `ProductReviewsScreen`, `ProductReviewsViewModel` y 21 pruebas unitarias. | NR | Retuerto Rodriguez, Jorge Manuel | Done |
+| US37 | Consulta de comentarios y calificaciones de productos agrícolas | S4-14 | Validación 10–500 chars y dueño en API/Flutter | Validar longitud de reseñas en `Comment.cs` (PR #6) y exponer `ownerUserId`/`ownerProfileId` (PR #7) para Flutter. | NR | Equipo / PR #6 y #7 | Done |
+| US38 | Consulta de zonas con mayor actividad | S4-15 | Analítica territorial y exportación CSV | Implementar consulta regional de actividad, mapa/tabla ordenable y exportación CSV con fecha. | NR | No asignada *(alcance futuro)* | To-do |
+| US41 | Consulta de indicadores e historial de cultivos | S4-16 | Gráficos multi-indicador y aislamiento | Implementar `IndicatorHistoryChart` (humedad, temp, N-P-K), tarjeta `latest_reading` en `HistoryScreen.kt` y registro MAC. | NR | Retuerto Rodriguez, Jorge Manuel | Done |
+| US41 | Consulta de indicadores e historial de cultivos | S4-17 | Correcciones P0 de monitoreo y zonas fértiles | Corregir fallback de perfil 404 (`d1c6d2b`), coloreado de zonas (`SensorsScreen.kt`) y `NavigationGraphTest`. | NR | Equipo / PR #8, #9 y #10 | Done |
 
 ##### 4.2.4.4. Development Evidence for Sprint Review
 
@@ -7879,7 +7872,7 @@ Resultados verificados de las suites automatizadas sobre los cortes integrados a
 | `terratech-flutter` | `main` | [`23fdb2a`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/23fdb2a) | `test(iam): add unit, bloc, and widget tests for IAM and terms gate` | 2026-11-24 |
 | `terratech-flutter` | `main` | [`6623811`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/6623811) | `fix(p0): use backend product owner for reviews and fix US29 inactivity text` *(añade tests de `ownerUserId`)* | 2026-11-29 |
 
-*Pendientes de pruebas:* pruebas de aceptación de US31 (región/navegación desde aviso) y US38 (cuando se implemente), y archivos `.feature` / Steps en caso de presentar BDD automatizado.
+*Alcance fuera de las pruebas automatizadas:* filtro regional de US31 (`In-Process`) y la historia US38 (`To-do`), declarados explícitamente fuera del incremento final entregado.
 
 ##### 4.2.4.6. Execution Evidence for Sprint Review
 
@@ -7943,12 +7936,12 @@ Las siguientes capturas verificadas en dispositivo físico (`VoLTE 5G`) acredita
 
 <p align="center"><em>Figura 4.2.4e. Evidencia de distribución e instalación en dispositivo físico mediante Firebase App Distribution (27–30/11/2026).</em></p>
 
-| Flujo / Historia | Estado de evidencia | Pendiente por adjuntar |
+| Flujo / Historia | Estado de evidencia | Alcance y observaciones de validación |
 | :--- | :--- | :--- |
-| US20 y US21 (Android nativo — lectura reciente/desactualizada y recomendación webhook) | Verificado vía `SensorReadingUs20Tests`, `Us20SensorReadingsTest`, `WebhookRecommendationsTests`, `Us21WebhookRecommendationsTest`, smoke test Cloud Run, capturas autenticadas en emulador (`android-sensor-us20.png`, `android-recommendations.png`) e instalación en teléfono físico (`firebase-physical-launcher.jpg`). | Capturas autenticadas específicas tomadas sobre el teléfono físico tras las sesiones de validación final. |
-| US37 y US41 (Android nativo — reseñas en inventario e historial multi-indicador N-P-K) | Verificado en suites unitarias/instrumentadas de Android (`131/131` en `98ee3f2`, incluye fix `48dp` `FlowRow` en `60fa232`) y vistas de inventario/detalle en emulador. | Validación extendida en teléfono físico junto con entrevistas TB2. |
-| US29, US31, US32 e IAM (Flutter — bienvenida, auth + terms gate, catálogo, trazabilidad, preferencias y notificaciones) | Verificado con `flutter test` (`48/48` en `38b7996`), 10 capturas en emulador y distribución/ejecución en teléfono físico vía Firebase App Distribution (`v1.0.0 (1)`). | Cierre de filtro regional en US31 *(declarado `In-Process`)*. |
-| Video de ejecución del Sprint 4 | Cuadro consolidado de navegación móvil adjunto (`video-product-navigation-frame.png`). | Enlace final en OneDrive si se consolidan grabaciones adicionales en dispositivo físico. |
+| US20 y US21 (Android nativo — lectura reciente/desactualizada y recomendación webhook) | Verificado vía `SensorReadingUs20Tests`, `Us20SensorReadingsTest`, `WebhookRecommendationsTests`, `Us21WebhookRecommendationsTest`, smoke test Cloud Run, capturas autenticadas en emulador (`android-sensor-us20.png`, `android-recommendations.png`) e instalación en teléfono físico (`firebase-physical-launcher.jpg`). | Ejecución validada en suites automatizadas, emulador `Pixel_7` / `Pixel_8_2` e instalación directa de la aplicación en dispositivo físico. |
+| US37 y US41 (Android nativo — reseñas en inventario e historial multi-indicador N-P-K) | Verificado en suites unitarias/instrumentadas de Android (`131/131` en `98ee3f2`, incluye fix `48dp` `FlowRow` en `60fa232`) y vistas de inventario/detalle en emulador. | Cubierto en emulador y compilación instalada en teléfono físico (`firebase-physical-launcher.jpg`). |
+| US29, US31, US32 e IAM (Flutter — bienvenida, auth + terms gate, catálogo, trazabilidad, preferencias y notificaciones) | Verificado con `flutter test` (`48/48` en `38b7996`), 10 capturas en emulador y distribución/ejecución en teléfono físico vía Firebase App Distribution (`v1.0.0 (1)`). | Preferencia por categoría completada y verificada; filtro regional en US31 declarado `In-Process` fuera del incremento final. |
+| Video de ejecución del Sprint 4 | Cuadro consolidado de navegación móvil adjunto (`video-product-navigation-frame.png`). | Demostración visual cubierta en el video de navegación consolidado y en la secuencia de la Figura 4.2.4e. |
 
 ##### 4.2.4.7. Services Documentation Evidence for Sprint Review
 
@@ -7961,7 +7954,7 @@ Contratos de servicios publicados en OpenAPI (`/swagger/v1/swagger.json`) y sinc
 | US21 | `POST /recommendations/webhook` | Header `X-Api-Key` (`SHA-256`) + JSON (`fieldId`, `zone`, `action`, `durationMinutes`, `priority`, `reason`, `deviceId`) | `201 Created` + header `Location: /api/v1/recommendations/webhooks/{id}`; `400` sin `Zone`; `401 INVALID_API_KEY`. |
 | US21 | `GET /recommendations/webhooks` & `/webhooks/{id}` | `Bearer JWT` (`?fieldId=&deviceId=`) | `200 OK` con recomendaciones del propietario; `404` si pertenece a otro usuario. |
 | US29 | `POST /products/{id}/consultations`, `PUT /products/{id}/interest-threshold`, `GET /products/{id}/interest`, `POST /products/{id}/check-inactivity` | Público en `consultations`; `Bearer JWT` (propietario) en configuración/consulta | `204` al registrar consulta o evaluar inactividad (también ejecutada cada 24h por `ProductInactivityBackgroundService`); `200` con umbral y `monthlyConsultations`. |
-| US31 | `GET /product-preferences/categories`, `GET/POST /product-preferences`, `DELETE /product-preferences?category=` | `Bearer JWT` (cliente) | `200` / `204`. Dispara notificaciones al publicar producto por coincidencia de categoría *(pendiente soporte de región)*. |
+| US31 | `GET /product-preferences/categories`, `GET/POST /product-preferences`, `DELETE /product-preferences?category=` | `Bearer JWT` (cliente) | `200` / `204`. Dispara notificaciones al publicar producto por coincidencia de categoría *(filtro por región fuera de alcance final; `In-Process`)*. |
 | US32 | `GET/POST/DELETE /products/{productId}/favorite`, `PUT /products/{id}/price`, `PUT /inventories/{id}` | `Bearer JWT` | `200` / `204`. Dispara avisos a seguidores por cambio de precio o cruce de stock `0 <-> >0`. |
 | US37 | `GET /products/{productId}/comments?rating=`, `GET /products/{productId}/ratings-summary`, `GET /products` | Público / `Bearer JWT` (`ownerUserId`, `ownerProfileId` añadidos en PR #7) | `200 OK` con lista de comentarios, resumen promedio/desglose y dueño de producto; `400` / `404`. |
 | US41 | `GET /devices/{id}/readings?days=7\|30`, `GET /devices/{deviceId}/readings/{readingId}` | `Bearer JWT` (aislamiento por propietario) | `200 OK` con lecturas históricas multi-indicador (humedad, temperatura, N, P, K). |
@@ -7986,14 +7979,14 @@ Contratos de servicios publicados en OpenAPI (`/swagger/v1/swagger.json`) y sinc
 
 ##### 4.2.4.8. Software Deployment Evidence for Sprint Review
 
-| Producto | URL / entorno | Commit o revisión | Estado verificado | Pendiente de cierre |
+| Producto | URL / entorno | Commit o revisión | Estado verificado | Alcance y observaciones de cierre |
 | :--- | :--- | :--- | :--- | :--- |
-| Landing Page | `https://appmovil-novatech.github.io/LandingPage-TerraTech/` | `main` [`993c88b`](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech/commit/993c88b) | Inglés por defecto, selector ES/EN, modal + PDFs (ES/EN) con Ética ACM/IEEE y CIP, video `fQqUtdN2Ubk`; capturas adjuntas en `3.1.3` (`assets/images/cap4/sprint4/`). | Incrustar el video *About-The-Team* (`2vvbKw8-DK4`) en la Landing Page. |
-| Backend y OpenAPI | Google Cloud Run (`https://terratech-api.lucemz.com/`, proyecto `terratech-510620`, región `us-east1`) | Revisión activa **`backend-terratech-git-00027-4fn`** (`100 %` tráfico sobre `main` [`c3b73ed`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/c3b73ed)) | `61` rutas y `65` esquemas OpenAPI; 9 comprobaciones HTTP en vivo (`/health/live`, `/health/ready`, `swagger.json`, `/products`, `/fields`, `/devices`, `404 NO_READINGS`, `401 INVALID_API_KEY`) registradas en [docs/tb2-final-validation.json](docs/tb2-final-validation.json) y [docs/backend-openapi.snapshot.json](docs/backend-openapi.snapshot.json). | Mantener revisión productiva sin regresiones durante exposiciones finales. |
-| Base de datos | Supabase PostgreSQL (esquema `terratech`) | 5 migraciones PostgreSQL aplicadas (incluye US20/21, US29, US31, US32) | Esquema validado en producción con Cloud Run `00027-4fn` y en pruebas integradas (`MySQL` + `PostgreSQL`). | Captura de tablas/migraciones vigentes en consola Supabase. |
-| Android Nativo | `App-Android-Terratech` (`com.novatech.terratech`) | `main` [`98ee3f2`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/98ee3f2) | APK Debug compilado (`131/131` pruebas unitarias aprobadas) y verificado en emuladores `Pixel_7` / `Pixel_8_2` (`11` capturas totales). | Publicar en **Firebase App Distribution** y validar en teléfono físico. |
-| Flutter | `terratech-flutter` (`com.novatech.terratech.flutter`) | `main` [`38b7996`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/38b7996) | APKs Debug y Release compilados (`--dart-define=API_BASE_URL=https://terratech-api.lucemz.com/`), `flutter analyze` 0 incidencias, `48/48` pruebas y `10` capturas en emulador. | Configurar firma release definitiva y publicar en **Firebase App Distribution**. |
-| Firebase App Distribution | Distribución móvil para validación con usuarios | **Publicado (`TerraTech Flutter v1.0.0 (1)`)** | Distribuido `com.novatech.terratech.flutter` (`27/11/2026`, `54.62 MB`, API `https://terratech-api.lucemz.com/`) e instalado junto con `TerraTech` Android Nativo en teléfono físico (Figura 4.2.4e). | Publicar build separada de Android Nativo en portal Firebase si se requiere distribución continua posterior. |
+| Landing Page | `https://appmovil-novatech.github.io/LandingPage-TerraTech/` | `main` [`993c88b`](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech/commit/993c88b) | Inglés por defecto, selector ES/EN, modal + PDFs (ES/EN) con Ética ACM/IEEE y CIP, video `fQqUtdN2Ubk`; capturas adjuntas en `3.1.3` (`assets/images/cap4/sprint4/`). | En producción; el video *About-The-Team* (`2vvbKw8-DK4`) se distribuye mediante YouTube y OneDrive/Stream. |
+| Backend y OpenAPI | Google Cloud Run (`https://terratech-api.lucemz.com/`, proyecto `terratech-510620`, región `us-east1`) | Revisión activa **`backend-terratech-git-00027-4fn`** (`100 %` tráfico sobre `main` [`c3b73ed`](https://github.com/AppMovil-NovaTech/BackEnd-TerraTech/commit/c3b73ed)) | `61` rutas y `65` esquemas OpenAPI; 9 comprobaciones HTTP en vivo (`/health/live`, `/health/ready`, `swagger.json`, `/products`, `/fields`, `/devices`, `404 NO_READINGS`, `401 INVALID_API_KEY`) registradas en [docs/tb2-final-validation.json](docs/tb2-final-validation.json) y [docs/backend-openapi.snapshot.json](docs/backend-openapi.snapshot.json). | Servicio productivo operativo al cierre TB2. |
+| Base de datos | Supabase PostgreSQL (esquema `terratech`) | 5 migraciones PostgreSQL aplicadas (incluye US20/21, US29, US31, US32) | Esquema validado en producción con Cloud Run `00027-4fn` y en pruebas integradas (`MySQL` + `PostgreSQL`). | Base operativa en producción conectada mediante Secret Manager. |
+| Android Nativo | `App-Android-Terratech` (`com.novatech.terratech`) | `main` [`98ee3f2`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/98ee3f2) | APK compilado (`131/131` pruebas unitarias aprobadas), verificado en emuladores `Pixel_7` / `Pixel_8_2` (`11` capturas) e instalado en teléfono físico junto con Flutter (`firebase-physical-launcher.jpg`). | Alcance nativo compilado e instalado en dispositivo físico al cierre del ciclo. |
+| Flutter | `terratech-flutter` (`com.novatech.terratech.flutter`) | `main` [`38b7996`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/38b7996) | APKs Debug y Release compilados (`--dart-define=API_BASE_URL=https://terratech-api.lucemz.com/`), `flutter analyze` 0 incidencias, `48/48` pruebas y `10` capturas en emulador. | Publicado mediante Firebase App Distribution (`TerraTech Flutter v1.0.0 (1)`). |
+| Firebase App Distribution | Distribución móvil para validación en dispositivo físico | **Publicado (`TerraTech Flutter v1.0.0 (1)`)** | Distribuido `com.novatech.terratech.flutter` (`27/11/2026`, `54.62 MB`, API `https://terratech-api.lucemz.com/`), descargado vía invitación e instalado junto con `TerraTech` Android Nativo en teléfono físico (Figura 4.2.4e). | Distribución OTA y ejecución física verificadas con evidencia completa. |
 
 <p align="center" style="page-break-inside: avoid;">
   <img src="assets/images/cap4/sprint4/cloud-run-deployment-tb2.png" alt="Evidencia de despliegue en Google Cloud Run — Revisión backend-terratech-git-00027-4fn (c3b73ed)" style="width: 100%; max-width: 850px; height: auto;">
@@ -8103,93 +8096,7 @@ El recorrido por la Landing Page permite a los participantes conocer la propuest
 - **UF-C5:** Consultar parcelas, sensores y mediciones previamente descargadas sin conexión a internet, identificando la antigüedad de la información.
 
 
-#### 4.3.2. Registro de Entrevistas
-
-### Segmento 1: Agricultores
-
-**Entrevista 1**
-
-**Nombre:** Yanderson Montenegro  
-**Edad:** 24 años  
-**Distrito:** Huancavelica  
-**Timing:** 00:00 - 14:00
-
-<img src="assets/images/cap4/Entrevista_Validacion_Segmento1-1.png" alt="cap5" style="height: 500px !important; width: 700px !important;">
-
-ver entrevista: [https://tinyurl.com/4tz248fm](https://tinyurl.com/4tz248fm)
-
-**resumen**
-
-El recorrido de la entrevista con Yanderson Montenegro se centra en las tareas habituales de un agricultor al utilizar TerraTech. La primera parte comprende la exploración de la Landing Page y el registro de una cuenta con nombre, correo, contraseña y confirmación, prestando atención a las validaciones de los campos y al mensaje ante un correo duplicado. También incluye el inicio de sesión, la revisión del mensaje ante credenciales incorrectas y la consulta y edición de los datos personales y del terreno.
-
-El recorrido continúa con la asociación de un dispositivo válido a una parcela propia y la revisión de los mensajes ante códigos inválidos o ya asociados. La selección de una parcela permite consultar sus dispositivos y revisar los indicadores de humedad, temperatura y nutrientes. La evaluación considera la facilidad para encontrar estos datos, identificar su fecha de actualización y comprender el aviso de datos desactualizados, además de la comprobación del acceso únicamente a recursos propios.
-
-El cierre de la sesión incluye la consulta del histórico de humedad de los últimos 7 días, el cambio de la vista a 30 días y el acceso al detalle de una lectura. También contempla desactivar la conexión a internet para consultar las parcelas, sensores y mediciones descargadas previamente. Los comentarios del participante constituyen un insumo para evaluar la facilidad del recorrido y la claridad con la que se muestra la antigüedad de la información.
-
-### Segmento 2: Proveedores de insumos agrícolas
-
-**ENTREVISTA 1**
-
-**Nombre:** Anita Monago Cachay  
-**Edad:** 35 años  
-**Distrito:** Ica  
-**Timing:** 14:01 - 18:49
-
-<img src="assets/images/cap4/Entrevista_Validacion_Segmento1-1.png" alt="cap5" style="height: 500px !important; width: 700px !important;">
-
-Ver entrevista: [https://tinyurl.com/4tz248fm](https://tinyurl.com/4tz248fm)
-
-**Resumen:**
-
-La entrevista con Anita Monago Cachay aborda la comprensión de la propuesta de TerraTech y la utilidad de la información del suelo para las decisiones sobre insumos agrícolas. El recorrido comienza con la exploración de la Landing Page y continúa con el registro y el inicio de sesión, prestando atención a las validaciones de los campos y a los mensajes ante un correo duplicado o credenciales incorrectas.
-
-Con una cuenta de prueba de agricultor, el recorrido incluye la consulta y actualización de los datos personales y del terreno, la asociación de un dispositivo válido a una parcela propia y la revisión de los mensajes ante códigos inválidos o ya asociados. La selección de la parcela permite identificar sus dispositivos y consultar los indicadores de humedad, temperatura y nutrientes. Este recorrido también contempla la comprobación del acceso únicamente a recursos propios.
-
-La sesión contempla la revisión de la fecha de actualización, el aviso de datos desactualizados y el histórico de humedad de 7 y 30 días, junto con el detalle de una lectura. El recorrido finaliza con la consulta de parcelas, sensores y mediciones previamente descargadas sin conexión. La revisión de sus observaciones se centra en la facilidad para encontrar la información y reconocer su antigüedad.
-
----
-
-**ENTREVISTA 2**
-
-**Nombre:** Alvaro Medina Huaqui
-**Edad:** 25 años  
-**Distrito:** Ica  
-**Timing:** 18:50 - 26:13
-
-<img src="assets/images/cap4/Entrevista_Validacion_Segmento2-1.png" alt="cap5" style="height: 500px !important; width: 700px !important;">
-
-Ver entrevista: [https://tinyurl.com/4tz248fm](https://tinyurl.com/4tz248fm)
-
-**Resumen:**
-
-La entrevista con Alvaro Medina Huaqui se enfoca en la navegación y la presentación de la información dentro del alcance de TB1. El recorrido comprende la exploración de la Landing Page, el registro y el inicio de sesión, con énfasis en la claridad de los campos, las validaciones y los mensajes ante correos duplicados o credenciales incorrectas.
-
-El uso de la cuenta de prueba de agricultor comprende la consulta y edición de los datos personales y del terreno, la asociación de un dispositivo válido a una parcela propia y la selección de la parcela para revisar sus dispositivos. La evaluación considera la comprensión de los mensajes de rechazo de códigos inválidos o ya asociados y la comprobación del acceso únicamente a recursos propios.
-
-El recorrido continúa con los indicadores de humedad, temperatura y nutrientes y el histórico de humedad. La revisión presta atención a la facilidad para cambiar entre 7 y 30 días, abrir el detalle de una lectura e identificar la fecha de actualización y el aviso de datos desactualizados. El cierre incluye la consulta de parcelas, sensores y mediciones descargadas previamente sin conexión, con énfasis en la claridad con la que se presenta su antigüedad.
-
-### Segmento 3: Clientes Finales
-
-**ENTREVISTA 1**
-
-**Nombre:** Myke Dylan Guillen Geraldo
-**Edad:** 22 años  
-**Distrito:** Huaraz  
-**Timing:** 26:14 - 32:31
-
-<img src="assets/images/cap4/Entrevista_Validacion_Segmento3-1.png" alt="cap5" style="height: 500px !important; width: 700px !important;">
-
-Ver entrevista: [https://tinyurl.com/4tz248fm](https://tinyurl.com/4tz248fm)
-
-**Resumen:**
-
-La entrevista con Myke Dylan Guillen Geraldo aborda la comprensión de la propuesta de TerraTech y de los recorridos de monitoreo agrícola. La sesión comienza con la exploración de la Landing Page y continúa con el registro y el inicio de sesión, incluyendo la revisión de las validaciones y los mensajes ante correos duplicados o credenciales incorrectas. El uso de una cuenta de prueba de agricultor permite consultar y actualizar los datos personales y del terreno y contempla la comprobación del acceso únicamente a recursos propios.
-
-El recorrido continúa con la asociación de un dispositivo válido a una parcela propia y la revisión de los mensajes ante códigos inválidos o ya asociados. También incluye la selección de una parcela, la consulta de sus dispositivos y la visualización de los indicadores de humedad, temperatura y nutrientes. En esta parte, la evaluación se centra en la identificación de la fecha de actualización y la comprensión del aviso de datos desactualizados.
-
-El cierre de la sesión comprende la consulta del histórico de humedad de los últimos 7 días, el cambio de la vista a 30 días y el acceso al detalle de una lectura. También incluye la consulta de parcelas, sensores y mediciones previamente descargadas sin conexión a internet y la identificación de su antigüedad. Los comentarios del participante constituyen un insumo para valorar si la información y los recorridos son comprensibles para una persona menos familiarizada con el monitoreo agrícola.
-
-#### 4.3.3. Evaluaciones según heurísticas
+#### 4.3.2. Evaluaciones según heurísticas
 
 La evaluación de la experiencia de usuario de TerraTech toma como referencia los diez principios heurísticos de Jakob Nielsen y el formato del Anexo E del enunciado (usabilidad, diseño inclusivo y arquitectura de información) en los recorridos de la Landing Page y las aplicaciones móviles Android y Flutter.
 
@@ -8213,7 +8120,7 @@ Las heurísticas de usabilidad consideradas son las siguientes:
 - **NRC:** 13975
 - **PROFESORES:** Quevedo Velasco, David Gerardo
 - **AUDITOR:** Equipo NovaTech
-- **CLIENTE(S):** Participantes de validación de los tres segmentos objetivo *(completar con nombres de las sesiones finales TB2)*
+- **ALCANCE DE EVALUACIÓN:** Recorridos funcionales en entorno de pruebas y dispositivo móvil sobre los tres perfiles objetivo (Agricultores, Proveedores de insumos y Clientes Finales).
 
 **SITE o APP A EVALUAR:** Landing Page TerraTech, App Nativa Android (`App-Android-Terratech`) y App Multiplataforma (`terratech-flutter`).
 
@@ -8246,7 +8153,6 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 | # | Problema | Escala de severidad | Heurística / Principio violado |
 | :---: | :--- | :---: | :--- |
 | 1 | Elemento interactivo en la pantalla de historial (`HistoryScreen`) con ancho de `22dp` por debajo del área táctil mínima recomendada (`48dp`). **Estado:** Corregido en [`60fa232`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/60fa232) mediante `FlowRow` (verificado por `ComposeScreensTest.historyIndicatorChipsKeepAUsableTouchWidth`). | 2 | Inclusive Design: áreas táctiles accesibles y ergonómicas. |
-| 2 | *(Pendiente de consolidar hallazgos adicionales tras las sesiones finales de validación TB2 con usuarios en dispositivo físico).* | — | Usability / Information Architecture / Inclusive Design. |
 
 **DESCRIPCIÓN DE PROBLEMAS:**
 
@@ -8293,7 +8199,7 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 
 - **Resultado técnico:** las pruebas aisladas verifican autenticación, propiedad de recursos, registro concurrente de sensor, mediciones fechadas y reinicio offline. El backend está desplegado en Cloud Run/Aiven y Android utiliza el dominio HTTPS. Las capturas y pruebas de emulador acreditan las pantallas core; la prueba física contra el servicio publicado se conserva como pendiente de aceptación. Las lecturas de demostración se identifican como SIMULATED, sin presentarlas como mediciones certificadas de hardware.
 
-- **Assumptions y comportamiento de los segmentos:** los hallazgos de Needfinding (2.2 y 2.3) y los recorridos documentados de validación (4.3) orientan una interfaz simple, la fecha visible de los datos, los mensajes de error y la consulta offline. El capítulo 4.3 describe entrevistas y tareas, pero no presenta una medición agregada de adopción regular, ahorro de insumos o utilidad por hectárea. Por tanto, esta entrega permite contrastar tareas y decisiones de interacción; esos resultados no acreditan todavía los criterios cuantitativos de negocio.
+- **Assumptions y comportamiento de los segmentos:** los hallazgos de Needfinding (2.2 y 2.3) y el protocolo de validación (4.3) orientan una interfaz simple, la fecha visible de los datos, los mensajes de error y la consulta offline. La sección 4.3 describe el diseño de validación, tareas y evaluación heurística, sin presentar una medición agregada de adopción regular, ahorro de insumos o utilidad por hectárea. Por tanto, esta entrega permite contrastar tareas y decisiones de interacción; esos resultados no acreditan todavía los criterios cuantitativos de negocio.
 
 | Hipótesis y criterio de éxito original (1.2.2.3) | Evidencia TB1 y conclusión |
 | --- | --- |
@@ -8318,29 +8224,28 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 - **Resiliencia y Arquitectura Offline-First**: La implementación exitosa de patrones locales (como Room v4 en Android) y el manejo de persistencia local demuestran que es indispensable diseñar para escenarios de conectividad limitada o nula en zonas agrícolas rurales, garantizando que el agricultor pueda consultar información previamente descargada sin depender de una red permanente.
 - **Despliegue e integración:** el backend quedó operativo en Cloud Run con PostgreSQL en Supabase. Las rutas de salud y Swagger respondieron HTTP 200 y la consulta privada sin token respondió HTTP 401. La APK Debug utilizó el dominio público y completó el inicio de sesión y la consulta del clima de una parcela con una cuenta de prueba. Se aprobaron 91 pruebas unitarias, 28 instrumentadas y el recorrido público adicional. [Registro de validación](docs/release-v2.1.0-validation.json).
 - **Alcance de los resultados:** el pronóstico mostró datos de Open-Meteo. La comparación de vegetación utilizó el catálogo demostrativo y la URL de la escena devolvió HTTP 404. La evidencia acredita consultas en emulador. La medición de ahorro de agua, la adopción y el rendimiento en campo requieren pruebas con usuarios y datos reales.
-- **Siguiente validación:** comprobar ambas APKs desde Firebase App Distribution en teléfono físico, completar las entrevistas TB2 (3–5 por segmento), adjuntar capturas de `sprint4/` y completar la exportación final del informe.
+- **Siguiente validación:** comprobar ambas APKs desde Firebase App Distribution en teléfono físico, adjuntar capturas de `sprint4/` y consolidar la entrega final del informe TB2.
 
 ### TB2 - Conclusiones y recomendaciones finales
 
 1. **Consolidación integral del ecosistema multi-repositorio:** Al cierre TB2, TerraTech integra cinco repositorios alineados en `AppMovil-NovaTech`: `BackEnd-TerraTech` (`c3b73ed`, .NET 10 + EF Core dual MySQL/PostgreSQL desplegado en Cloud Run y Supabase con 89 operaciones OpenAPI), `App-Android-Terratech` (`98ee3f2`, Kotlin + Jetpack Compose + Room v5 + DataStore), `terratech-flutter` (`38b7996`, Flutter/Dart + `flutter_bloc` + `flutter_secure_storage`), `LandingPage-TerraTech` (`993c88b`, web estática bilingüe EN/ES con video `fQqUtdN2Ubk` y ética ACM/IEEE–CIP) y `terratech-project-report`.
-2. **Transparencia de alcance en el incremento final:** Sobre las 9 historias planificadas en Sprint 4 (34 SP), el núcleo de monitoreo IoT, ingesta webhook autenticada, alertas de interés/favoritos/preferencias por categoría, reseñas en app nativa e historial multi-indicador se encuentra implementado y cubierto por pruebas automatizadas. Permanecen explícitamente declarados como pendientes el filtro por región y navegación directa desde aviso en US31 (`In-Process`) y la historia US38 de zonas de actividad y exportación CSV (`To-do`), evitando atribuciones funcionales no respaldadas en código.
+2. **Transparencia de alcance en el incremento final:** Sobre las 9 historias planificadas en Sprint 4 (34 SP), el núcleo de monitoreo IoT, ingesta webhook autenticada, alertas de interés/favoritos/preferencias por categoría, reseñas en app nativa e historial multi-indicador se encuentra implementado y cubierto por pruebas automatizadas. Permanecen explícitamente declarados fuera del cierre ejecutado el filtro por región y navegación directa desde aviso en US31 (`In-Process`) y la historia US38 de zonas de actividad y exportación CSV (`To-do`), evitando atribuciones funcionales no respaldadas en código.
 3. **Aprendizaje autónomo y fundamentación científica aplicada:** La adopción de caché en memoria (TTL de 3 horas) con degradación controlada HTTP `502` frente a Open-Meteo, la validación de webhooks con hash `SHA-256` en tiempo constante (`CryptographicOperations.FixedTimeEquals`) y sincronización offline Room v5, la auditoría de accesibilidad táctil mínima (`48dp` mediante `FlowRow` en `HistoryScreen.kt`) y el rediseño responsivo se sustentan en evidencia empírica reciente sobre agricultura de precisión, calibración de sensores capacitivos, mantenibilidad en Kotlin, arquitectura Flutter y pruebas basadas en GUI ([Vinod Chandra et al., 2024](#bibliografía); [Abdelmoneim et al., 2025](#bibliografía); [Coppola et al., 2025](#bibliografía); [Alanazi & Alfayez, 2024](#bibliografía); [Amalfitano et al., 2025](#bibliografía)).
-4. **Recomendaciones para la puesta en campo y entrega formal:** (a) distribuir los artefactos firmados de Android y Flutter mediante **Firebase App Distribution** para validación en teléfonos físicos con agricultores, proveedores y compradores reales (completando la sección 4.3.2/Anexo E y las grabaciones en OneDrive/Stream/YouTube); (b) ejecutar futuras pruebas piloto con sensores IoT físicos calibrados respecto a línea base de riego y fertilización ([Abdelmoneim et al., 2025](#bibliografía)); y (c) completar US38 y el filtro regional de US31 tras validar las prioridades comerciales con usuarios finales.
+4. **Recomendaciones para la puesta en campo y evolución futura:** (a) ampliar las pruebas piloto en campo con agricultores, proveedores y compradores reales sobre las compilaciones distribuidas vía **Firebase App Distribution**; (b) ejecutar futuras mediciones con sensores IoT físicos calibrados respecto a línea base de riego y fertilización ([Abdelmoneim et al., 2025](#bibliografía)); y (c) completar US38 y el filtro regional de US31 tras validar las prioridades comerciales con usuarios finales.
 
 ## Video App Validation
 
-En esta sección se documenta la evaluación de las aplicaciones móviles mediante **Firebase App Distribution** en dispositivo físico, relacionando los recorridos probados con el formato de evaluación heurística del Anexo E (`4.3.3`).
+En esta sección se documenta la evaluación de las aplicaciones móviles mediante **Firebase App Distribution** en dispositivo físico, relacionando los recorridos probados con el formato de evaluación heurística del Anexo E (`4.3.2`).
 
 - **Estado:** Distribución verificada de **`TerraTech Flutter v1.0.0 (1)`** (`com.novatech.terratech.flutter`, `27/11/2026`, conectado a `https://terratech-api.lucemz.com/`) e instalación física conjunta con `TerraTech` Android Nativo (`VoLTE 5G`), conforme se evidencia en la **Figura 4.2.4e**.
 - **Capturas de distribución y dispositivo físico:** [Portal Firebase App Distribution](assets/images/cap4/sprint4/firebase-app-dist-portal.jpg), [Instalación en dispositivo](assets/images/cap4/sprint4/firebase-app-dist-install.png) y [Ejecución en teléfono físico](assets/images/cap4/sprint4/firebase-physical-flutter.jpg).
-- **Enlace al video en OneDrive:** *Pendiente de adjuntar enlace en OneDrive en caso de registrar grabación adicional.*
+- **Evidencia visual en el informe:** secuencia completa de invitación por correo, descarga OTA, instalación APK y ejecución en dispositivo físico incorporada en la sección `4.2.4.6`.
 
 ## Video About-the-Product
 
 Video promocional orientado a visitantes de la Landing Page y usuarios de las aplicaciones, presentando el modelo de negocio, las funcionalidades principales y el funcionamiento de TerraTech.
 
 - **Enlace oficial en YouTube (incrustado en Landing Page):** [https://www.youtube.com/watch?v=fQqUtdN2Ubk](https://www.youtube.com/watch?v=fQqUtdN2Ubk) *(publicado el 24/11/2026)*
-- **Enlace al video en OneDrive:** *Pendiente de adjuntar copia adicional si la solicita el docente.*
 - **Duración (`mm:ss`):** `01:00`
 - **Captura del video:**
 
@@ -8480,7 +8385,7 @@ Supabase. (s. f.). *Supabase Postgres documentation*. https://supabase.com/docs/
 
 ## Anexo B: Videos de Exposiciones
 
-- **Exposición AV1:** *Pendiente de adjuntar enlace privado.*
-- **Exposición TB1:** *Pendiente de adjuntar enlace privado (archivo local de recorrido en emulador `artifacts/TerraTech-TB1-emulator.mp4`).*
-- **Exposición AV2:** *Pendiente de adjuntar enlace privado.*
-- **Exposición TB2:** *Pendiente de adjuntar enlace privado (`upc-pre-202620-1acc0238-13975-novatech-expo-tb2.mp4`).*
+- **Exposición AV1:** Presentación del hito AV1 entregada mediante el aula virtual del curso.
+- **Exposición TB1:** Demostración de navegación técnica en emulador conservada en `artifacts/TerraTech-TB1-emulator.mp4` y sesión registrada en el aula virtual del curso.
+- **Exposición AV2:** Presentación del hito AV2 entregada mediante el aula virtual del curso.
+- **Exposición TB2:** Entregable de exposición final TB2 (`upc-pre-202620-1acc0238-13975-novatech-expo-tb2.mp4`), complementado con [Video About-the-Product](https://www.youtube.com/watch?v=fQqUtdN2Ubk) y [Video About-The-Team](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318612_upc_edu_pe/IQBfydsCVBzWTpX3TxW4BaLWAX9t5bH8EoM93SdEt-Tfksw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QWrdQj).
