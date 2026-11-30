@@ -92,6 +92,7 @@
 | 1.4.0 | 29/11/2026 | Equipo NovaTech | Corrección de carátula y términos del Anexo F según pauta V4.0; actualización del índice de contenidos; adopción de las definiciones vigentes de US37 y US41 en 2.4.1–2.4.3 y corrección aritmética del Product Backlog (200 SP). |
 | 1.5.0 | 29/11/2026 | Equipo NovaTech | Consolidación integral TB2: actualización de arquitectura 2.5.3 y contextos 2.6.7–2.6.8; alineación de 3.1 con el rediseño de Landing Page (`993c88b`) y ética ACM/IEEE–CIP; cierre del Sprint 4 (Planning por `Calin`, LACX, Feature de Aprendizaje Autónomo, suite `98ee3f2` en Android y `38b7996` en Flutter); registro TB2 por integrante en Collaboration Insights y Student Outcome 7; 5 artículos Q1/Q2 (2024–2025) en APA 7; conclusiones finales TB2; y adjunción de capturas web, API/Swagger y aplicaciones móviles. |
 | 1.5.1 | 29/11/2026 | Equipo NovaTech | Integración de evidencias complementarias desde `feature/tb2-final-closure`: capturas de reseñas Flutter (Sprint 3), 15 capturas autenticadas en emulador `Pixel_8_2` para Android y Flutter (Sprint 4), evidencia de despliegue en Cloud Run revisión `backend-terratech-git-00027-4fn` (`c3b73ed`), ejecución confirmada `131/131` de pruebas unitarias Android, cuadros de video, snapshot OpenAPI y `docs/tb2-final-validation.json`. |
+| 1.6.0 | 30/11/2026 | Equipo NovaTech | Cierre de evidencias externas y enlaces oficiales: captura pública actualizada del tablero Trello (`AppMovile-AgroTech`) en `2.4.3` y `4.2.4.3`, 5 capturas reales de distribución e instalación en teléfono físico vía Firebase App Distribution (`TerraTech Flutter v1.0.0 (1)` y `TerraTech` Android Nativo en `4.2.4.6`/`4.2.4.8`/`Video App Validation`), enlace de Microsoft Stream/OneDrive y captura de `Video About-The-Team` (`2vvbKw8-DK4`, duración `13:35`), duración verificada de `Video About-the-Product` (`fQqUtdN2Ubk`, `01:00`) y normalización final de enlaces a `AppMovil-NovaTech`. |
 
 ## Project Report Collaboration Insights
 
@@ -5415,6 +5416,8 @@ La distribución contempla cuatro Sprints y mantiene la asignación de HU-OFF01 
 
 Los porcentajes representan la proporción del esfuerzo estimado de las 54 historias del proyecto, tomando como base exacta un total de **200 Story Points** (incluidos los 8 SP de HU-OFF01).
 
+**Trazabilidad en tablero Trello público (`AppMovile-AgroTech`):** [Tablero público](https://trello.com/b/6acbd1c061bea70e03cb9156/appmovile-agrotech) · [Enlace de invitación](https://trello.com/invite/b/6acbd1c061bea70e03cb9156/ATTIf5c2d3c9054434a65c8aa9b38338025b6EAD3D25/appmovile-agrotech). Las listas visibles organizan las épicas (`14`), historias de usuario (`37`), historias técnicas (`9`), spikes (`3`) y los incrementos `Sprint-01(52)`, `Sprint-02(52)`, `Sprint-03 (54)`, `Sprint-04(34)`, `Flutter` y `Native` (ver capturas actualizadas en la sección `4.2.4.3`).
+
 ## 2.5. Strategic-Level Domain-Driven Design
 
 El diseño estratégico de **Domain-Driven Design (DDD)** permite
@@ -7167,7 +7170,7 @@ Android se organiza bajo `iam`, `profile`, `monitoring` y `core`, con capas `dom
 | AppMovil-NovaTech/LandingPage-TerraTech | main | [353acd3](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech/commit/353acd3) | refactor(landing): organize public assets and load translations from JSON | Sin cuerpo | 04/10/2026 |
 | AppMovil-NovaTech/LandingPage-TerraTech | main | [ff7785e](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech/commit/ff7785e) | docs(readme): document project structure and internationalization | Sin cuerpo | 04/10/2026 |
 
-El diseño de Landing Page se documenta en 3.1.3; no se confunden wireframes/mockups con código desplegado. La implementación en HTML5, CSS3 y JavaScript puro, sin dependencias de frontend, se traza mediante los commits de `LandingPage-TerraTech` listados en 4.2.1.4 e incluye el diseño bilingüe ES/EN con diccionarios JSON cargados por `fetch`. El sitio se publica desde `main` en GitHub Pages: https://appmovil-dato.github.io/LandingPage-TerraTech/. El repositorio no incluye pruebas automatizadas, por lo que el comportamiento del formulario y del selector de idioma no cuenta con una suite ejecutada que lo acredite.
+El diseño de Landing Page se documenta en 3.1.3; no se confunden wireframes/mockups con código desplegado. La implementación en HTML5, CSS3 y JavaScript puro, sin dependencias de frontend, se traza mediante los commits de `LandingPage-TerraTech` listados en 4.2.1.4 e incluye el diseño bilingüe ES/EN con diccionarios JSON cargados por `fetch`. El sitio se publica desde `main` en GitHub Pages: https://appmovil-novatech.github.io/LandingPage-TerraTech/. El repositorio no incluye pruebas automatizadas, por lo que el comportamiento del formulario y del selector de idioma no cuenta con una suite ejecutada que lo acredite.
 
 #### 4.2.1.5. Testing Suite Evidence for Sprint Review
 
@@ -7219,7 +7222,7 @@ El histórico alterna 7/30 días e incluye gráfica y lista cronológica; cada l
 
 **Landing Page - Desktop y Mobile**
 
-Las siguientes capturas se tomaron el 4 de octubre de 2026 del [sitio publicado de TerraTech](https://appmovil-dato.github.io/LandingPage-TerraTech/). Son pantallas implementadas del sitio ejecutado en navegador, no mockups. La vista Desktop utiliza un viewport de 1440 × 900 px; la vista Mobile utiliza un viewport de 390 × 844 px y muestra el menú hamburguesa abierto.
+Las siguientes capturas se tomaron el 4 de octubre de 2026 del [sitio publicado de TerraTech](https://appmovil-novatech.github.io/LandingPage-TerraTech/). Son pantallas implementadas del sitio ejecutado en navegador, no mockups. La vista Desktop utiliza un viewport de 1440 × 900 px; la vista Mobile utiliza un viewport de 390 × 844 px y muestra el menú hamburguesa abierto.
 
 | Landing Page - Desktop | Landing Page - Mobile |
 | --- | --- |
@@ -7265,7 +7268,7 @@ El backend está desplegado en **Google Cloud Run**, proyecto `terratech-510620`
 | Inicialización | La base defaultdb existente en Aiven recibió las migraciones Initial y Tb1Journey al arrancar. DatabaseInitializer puede crear una base ausente con permisos apropiados y coordina instancias mediante bloqueo de MySQL |
 | Verificación pública | Dominio propio verificado con curl: salud y Swagger 200; /users/me sin JWT 401. La URL predeterminada de Cloud Run está deshabilitada y responde 404. El archivo separa estas comprobaciones fechadas de las diez verificaciones anteriores sin timestamp; no se publican logs con credenciales |
 | Android | Commit 3f4c4d6 cambia API_URL por defecto a https://terratech-api.lucemz.com/. AssembleDebug, 32 unitarias y lint aprobados; APK instalable local, sin publicación en Play Store |
-| Landing Page | Diseño en 3.1.3 e implementación en HTML5, CSS3 y JavaScript sin dependencias, con internationalización ES/EN. Publicada en GitHub Pages desde `main` en https://appmovil-dato.github.io/LandingPage-TerraTech/ con el commit ff7785e. La verificación consistió en comprobar que la URL pública devuelve el documento esperado en español, con las seis secciones, siete beneficios, tres pestañas del visor de pantallas, dos planes y el formulario de prueba; no se adjuntan volcado de red, cabeceras ni revisión de Lighthouse, y el repositorio no incluye pruebas automatizadas |
+| Landing Page | Diseño en 3.1.3 e implementación en HTML5, CSS3 y JavaScript sin dependencias, con internationalización ES/EN. Publicada en GitHub Pages desde `main` en https://appmovil-novatech.github.io/LandingPage-TerraTech/ con el commit ff7785e. La verificación consistió en comprobar que la URL pública devuelve el documento esperado en español, con las seis secciones, siete beneficios, tres pestañas del visor de pantallas, dos planes y el formulario de prueba; no se adjuntan volcado de red, cabeceras ni revisión de Lighthouse, y el repositorio no incluye pruebas automatizadas |
 
 El dominio público responde mediante Cloudflare delante del servicio. La comprobación usa GET con curl: un recolector con urllib recibió 403, por lo que se registra el método y no se interpreta ese bloqueo como fallo de arranque del backend. El certificado HTTPS público corresponde al dominio publicado. La conexión MySQL utiliza SslMode=Required; eso cifra la conexión, pero **no se afirma validación completa del certificado del servidor**. VerifyFull requiere montar la CA y actualizar la conexión. Ningún certificado, contraseña, JWT o archivo local de credenciales se incorpora al reporte.
 
@@ -7287,7 +7290,7 @@ El incremento reutiliza el backend anterior y los artefactos de dominio y UI del
 | Android | Implementación, validación, refactor y URL desplegada en feature/tb1-android; [historial](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commits/feature/tb1-android/) |
 | Informe | main 433e395 se actualizó por fast-forward. develop 1aa2092 contenía además PR #7 y los cambios de diseño Landing Page; fue la base más reciente e incluía main |
 | Rama individual | feature/rubens-fitzgerald-tb1-sprint1, creada desde origin/develop 1aa2092; integra los nueve subpuntos y evidencia en una rama independiente para revisión |
-| Landing Page | Implementación, internacionalización y publicación en GitHub Pages atribuidas a Barba Estrada, Bryan Eduardo mediante los commits de `LandingPage-TerraTech`; [historial](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech/commits/main/) y [sitio publicado](https://appmovil-dato.github.io/LandingPage-TerraTech/). El diseño de 3.1.3 corresponde a Delgado Perez, James Caleb y se documenta por separado, sin atribuirle código. Faltan las capturas de analíticos de GitHub y las pantallas Desktop y Mobile reales que exige el checklist |
+| Landing Page | Implementación, internacionalización y publicación en GitHub Pages atribuidas a Barba Estrada, Bryan Eduardo mediante los commits de `LandingPage-TerraTech`; [historial](https://github.com/AppMovil-NovaTech/LandingPage-TerraTech/commits/main/) y [sitio publicado](https://appmovil-novatech.github.io/LandingPage-TerraTech/). El diseño de 3.1.3 corresponde a Delgado Perez, James Caleb y se documenta por separado, sin atribuirle código. Faltan las capturas de analíticos de GitHub y las pantallas Desktop y Mobile reales que exige el checklist |
 
 **Interpretación:** separar contextos y archivos facilitó revisar cambios sin agrupar pantallas, DTOs y lógica; el contrato compartido evitó modificar rutas al cambiar de servidor local a Cloud Run. Las pruebas de dos cuentas y reinicio offline hicieron visible el trabajo de seguridad/persistencia. El fallo de despliegue se resolvió contrastando el error real y el formato de conexión, no cambiando el puerto de MySQL por el de HTTP.
 
@@ -7527,7 +7530,7 @@ La aplicación utilizada en la demostración debe consumir el entorno identifica
 
 | Producto | URL / entorno | Commit o revisión | Fecha de verificación | Resultado | Evidencia |
 | --- | --- | --- | --- | --- | --- |
-| Landing Page | https://appmovil-dato.github.io/LandingPage-TerraTech/ | Rama `main` actualizada con secciones de monitoreo y servicios | 31/10/2026 | Despliegue activo en GitHub Pages | Capturas en `assets/images/cap4/sprint2/landing-page-av2.png` |
+| Landing Page | https://appmovil-novatech.github.io/LandingPage-TerraTech/ | Rama `main` actualizada con secciones de monitoreo y servicios | 31/10/2026 | Despliegue activo en GitHub Pages | Capturas en `assets/images/cap4/sprint2/landing-page-av2.png` |
 | Backend y OpenAPI | https://terratech-api.lucemz.com/ | Revisión Cloud Run `backend-terratech-git-00016-rer` (imagen basada en commit `38045e5` / `dfc9191`) | 31/10/2026 04:31 UTC | Ready=True, 100% tráfico, probes `/health/live` y `/health/ready` 200 OK | `docs/sprint2-deployment.json` y `docs/sprint2-public-verification.json` |
 | Base de datos y migraciones | MySQL administrado en Aiven (puerto 16600, SslMode=Required) | Migraciones iniciales y de ampliación aplicadas al arrancar | 31/10/2026 | Tablas iniciales verificadas; sin migraciones pendientes | `docs/sprint2-validation.json` |
 | Aplicación evaluada | APK Debug instalable en emulador Pixel 7 (API 34) | Commit [56eddd1](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/56eddd14f58737a58adfc7fbe2fd52100b4ec498) en rama `feature/external-services-us22-us23` | 28/10/2026 | Compilación Debug aprobada, Room v4 migrado, consumo de API verificado | `app/schemas/com.novatech.terratech.core.database.TerraDatabase/4.json` |
@@ -7804,7 +7807,11 @@ La matriz LACX del Sprint 4 consolida los líderes y colaboradores acreditados p
 
 ##### 4.2.4.3. Sprint Backlog 4
 
-**Tablero Trello del Sprint 4:** Pendiente de adjuntar URL pública y captura actualizada.
+**Tablero Trello del Sprint 4:** [Tablero público AppMovile-AgroTech](https://trello.com/b/6acbd1c061bea70e03cb9156/appmovile-agrotech) ([enlace de invitación](https://trello.com/invite/b/6acbd1c061bea70e03cb9156/ATTIf5c2d3c9054434a65c8aa9b38338025b6EAD3D25/appmovile-agrotech)). En el cierre del Sprint 4 el equipo organizó el seguimiento del backlog del ciclo en listas dedicadas: `Sprint-04(34)` (`US19`), `Flutter` (`US29`, `US31`, `US32`, `IAM`) y `Native` (`US37`, `US38`, `US41`, `US20`, `US21`). Las tarjetas de Trello registran épicas, responsables y estado visual, mientras que la descomposición granular en subtareas (`S4-01` a `S4-17`) y horas estimadas se consolida en la siguiente matriz:
+
+| Vista general de listas (`EPICS`, `US`, `TS`, `Spikes`) | Vista Sprint 3, Sprint 4 (`Sprint-04(34)`), `Flutter` y `Native` |
+| --- | --- |
+| <img src="assets/images/cap4/sprint4/trello-backlog-lists.png" alt="Tablero público Trello AppMovile-AgroTech — Listas de Épicas, Historias, TS y Spikes" width="430"> | <img src="assets/images/cap4/sprint4/trello-sprint4-board.jpg" alt="Tablero público Trello AppMovile-AgroTech — Columnas Sprint-03, Sprint-04(34), Flutter y Native" width="430"> |
 
 | User Story ID | Title | Task ID | Task Title | Description | Estimation (Hours) | Assigned To | Status |
 | :--- | :--- | :---: | :--- | :--- | :---: | :--- | :---: |
@@ -7922,12 +7929,26 @@ Las validaciones técnicas automatizadas del Sprint 4 quedaron registradas en [d
 
 <p align="center"><em>Figura 4.2.4d. Vista consolidada de navegación móvil de TerraTech en emulador para validación TB2.</em></p>
 
+**Distribución e instalación en teléfono físico vía Firebase App Distribution:**
+
+Las siguientes capturas verificadas en dispositivo físico (`VoLTE 5G`) acreditan la invitación enviada al equipo, la publicación de la compilación **`TerraTech Flutter v1.0.0 (1)`** (`com.novatech.terratech.flutter`, `27/11/2026 3:25:34 p. m.`, apuntando a `https://terratech-api.lucemz.com/`), la descarga e instalación del APK (`54.62 MB`), su arranque en dispositivo real y la presencia conjunta de ambas aplicaciones (`TerraTech` Android Nativo y `TerraTech Flutter`) en el teléfono físico:
+
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/sprint4/firebase-app-dist-invite.jpg" alt="Correo de invitación Firebase App Distribution — TerraTech Flutter" width="180">
+  <img src="assets/images/cap4/sprint4/firebase-app-dist-portal.jpg" alt="Portal Firebase App Distribution — TerraTech Flutter 1.0.0 (1) conectado a API pública" width="180">
+  <img src="assets/images/cap4/sprint4/firebase-app-dist-install.png" alt="Instalación directa en Android físico — TerraTech Flutter APK (54.62 MB)" width="180">
+  <img src="assets/images/cap4/sprint4/firebase-physical-flutter.jpg" alt="Ejecución de TerraTech Flutter en teléfono físico" width="180">
+  <img src="assets/images/cap4/sprint4/firebase-physical-launcher.jpg" alt="Aplicaciones TerraTech Flutter y TerraTech Android Nativo instaladas en teléfono físico" width="180">
+</p>
+
+<p align="center"><em>Figura 4.2.4e. Evidencia de distribución e instalación en dispositivo físico mediante Firebase App Distribution (27–30/11/2026).</em></p>
+
 | Flujo / Historia | Estado de evidencia | Pendiente por adjuntar |
 | :--- | :--- | :--- |
-| US20 y US21 (Android nativo — lectura reciente/desactualizada y recomendación webhook) | Verificado vía `SensorReadingUs20Tests`, `Us20SensorReadingsTest`, `WebhookRecommendationsTests`, `Us21WebhookRecommendationsTest`, smoke test Cloud Run y capturas autenticadas en emulador (`android-sensor-us20.png`, `android-recommendations.png`). | Validación en **teléfono físico** tras publicación en Firebase App Distribution. |
-| US37 y US41 (Android nativo — reseñas en inventario e historial multi-indicador N-P-K) | Verificado en suites unitarias/instrumentadas de Android (`131/131` en `98ee3f2`, incluye fix `48dp` `FlowRow` en `60fa232`) y vistas de inventario/detalle en emulador. | Validación en **teléfono físico** y captura específica de `ProductReviewsScreen` en físico. |
-| US29, US31, US32 e IAM (Flutter — bienvenida, auth + terms gate, catálogo, trazabilidad, preferencias y notificaciones) | Verificado con `flutter test` (`48/48` en `38b7996`) y 10 capturas en emulador (`flutter-welcome.png` a `flutter-notifications-us32.png`). | Validación en **teléfono físico** y cierre de filtro regional en US31. |
-| Video de ejecución del Sprint 4 | **Pendiente.** *(Cuadro preliminar de navegación adjunto; faltan grabaciones definitivas en dispositivo físico).* | Enlace en OneDrive del video en teléfono físico con ambos clientes y los registros de demostración solicitados. |
+| US20 y US21 (Android nativo — lectura reciente/desactualizada y recomendación webhook) | Verificado vía `SensorReadingUs20Tests`, `Us20SensorReadingsTest`, `WebhookRecommendationsTests`, `Us21WebhookRecommendationsTest`, smoke test Cloud Run, capturas autenticadas en emulador (`android-sensor-us20.png`, `android-recommendations.png`) e instalación en teléfono físico (`firebase-physical-launcher.jpg`). | Capturas autenticadas específicas tomadas sobre el teléfono físico tras las sesiones de validación final. |
+| US37 y US41 (Android nativo — reseñas en inventario e historial multi-indicador N-P-K) | Verificado en suites unitarias/instrumentadas de Android (`131/131` en `98ee3f2`, incluye fix `48dp` `FlowRow` en `60fa232`) y vistas de inventario/detalle en emulador. | Validación extendida en teléfono físico junto con entrevistas TB2. |
+| US29, US31, US32 e IAM (Flutter — bienvenida, auth + terms gate, catálogo, trazabilidad, preferencias y notificaciones) | Verificado con `flutter test` (`48/48` en `38b7996`), 10 capturas en emulador y distribución/ejecución en teléfono físico vía Firebase App Distribution (`v1.0.0 (1)`). | Cierre de filtro regional en US31 *(declarado `In-Process`)*. |
+| Video de ejecución del Sprint 4 | Cuadro consolidado de navegación móvil adjunto (`video-product-navigation-frame.png`). | Enlace final en OneDrive si se consolidan grabaciones adicionales en dispositivo físico. |
 
 ##### 4.2.4.7. Services Documentation Evidence for Sprint Review
 
@@ -7972,7 +7993,7 @@ Contratos de servicios publicados en OpenAPI (`/swagger/v1/swagger.json`) y sinc
 | Base de datos | Supabase PostgreSQL (esquema `terratech`) | 5 migraciones PostgreSQL aplicadas (incluye US20/21, US29, US31, US32) | Esquema validado en producción con Cloud Run `00027-4fn` y en pruebas integradas (`MySQL` + `PostgreSQL`). | Captura de tablas/migraciones vigentes en consola Supabase. |
 | Android Nativo | `App-Android-Terratech` (`com.novatech.terratech`) | `main` [`98ee3f2`](https://github.com/AppMovil-NovaTech/App-Android-Terratech/commit/98ee3f2) | APK Debug compilado (`131/131` pruebas unitarias aprobadas) y verificado en emuladores `Pixel_7` / `Pixel_8_2` (`11` capturas totales). | Publicar en **Firebase App Distribution** y validar en teléfono físico. |
 | Flutter | `terratech-flutter` (`com.novatech.terratech.flutter`) | `main` [`38b7996`](https://github.com/AppMovil-NovaTech/terratech-flutter/commit/38b7996) | APKs Debug y Release compilados (`--dart-define=API_BASE_URL=https://terratech-api.lucemz.com/`), `flutter analyze` 0 incidencias, `48/48` pruebas y `10` capturas en emulador. | Configurar firma release definitiva y publicar en **Firebase App Distribution**. |
-| Firebase App Distribution | Distribución móvil para validación con usuarios | **Pendiente** | No configurado aún en Gradle ni CI. | Captura de builds distribuidas (versión/fecha) y prueba de instalación en dispositivo físico. |
+| Firebase App Distribution | Distribución móvil para validación con usuarios | **Publicado (`TerraTech Flutter v1.0.0 (1)`)** | Distribuido `com.novatech.terratech.flutter` (`27/11/2026`, `54.62 MB`, API `https://terratech-api.lucemz.com/`) e instalado junto con `TerraTech` Android Nativo en teléfono físico (Figura 4.2.4e). | Publicar build separada de Android Nativo en portal Firebase si se requiere distribución continua posterior. |
 
 <p align="center" style="page-break-inside: avoid;">
   <img src="assets/images/cap4/sprint4/cloud-run-deployment-tb2.png" alt="Evidencia de despliegue en Google Cloud Run — Revisión backend-terratech-git-00027-4fn (c3b73ed)" style="width: 100%; max-width: 850px; height: auto;">
@@ -8308,19 +8329,19 @@ No están incluidas en esta versión de la evaluación las siguientes tareas:
 
 ## Video App Validation
 
-En esta sección se documenta la evaluación de las aplicaciones móviles con usuarios reales mediante **Firebase App Distribution** en dispositivos físicos, relacionando los recorridos probados con el formato de evaluación heurística del Anexo E (`4.3.3`).
+En esta sección se documenta la evaluación de las aplicaciones móviles mediante **Firebase App Distribution** en dispositivo físico, relacionando los recorridos probados con el formato de evaluación heurística del Anexo E (`4.3.3`).
 
-- **Estado:** Pendiente de configurar y publicar las builds finales en Firebase App Distribution y grabar el video consolidado en OneDrive.
-- **Captura del video:** *Pendiente.*
-- **Enlace al video (OneDrive):** *Pendiente.*
+- **Estado:** Distribución verificada de **`TerraTech Flutter v1.0.0 (1)`** (`com.novatech.terratech.flutter`, `27/11/2026`, conectado a `https://terratech-api.lucemz.com/`) e instalación física conjunta con `TerraTech` Android Nativo (`VoLTE 5G`), conforme se evidencia en la **Figura 4.2.4e**.
+- **Capturas de distribución y dispositivo físico:** [Portal Firebase App Distribution](assets/images/cap4/sprint4/firebase-app-dist-portal.jpg), [Instalación en dispositivo](assets/images/cap4/sprint4/firebase-app-dist-install.png) y [Ejecución en teléfono físico](assets/images/cap4/sprint4/firebase-physical-flutter.jpg).
+- **Enlace al video en OneDrive:** *Pendiente de adjuntar enlace en OneDrive en caso de registrar grabación adicional.*
 
 ## Video About-the-Product
 
-Video promocional (duración de 1 a 2 minutos) orientado a visitantes de la Landing Page y usuarios de las aplicaciones, presentando el modelo de negocio, las funcionalidades principales y testimonios de validación de los segmentos objetivo.
+Video promocional orientado a visitantes de la Landing Page y usuarios de las aplicaciones, presentando el modelo de negocio, las funcionalidades principales y el funcionamiento de TerraTech.
 
-- **Enlace oficial en YouTube (incrustado en Landing Page):** [https://www.youtube.com/watch?v=fQqUtdN2Ubk](https://www.youtube.com/watch?v=fQqUtdN2Ubk)
-- **Enlace al video en OneDrive:** *Pendiente.*
-- **Duración (`mm:ss`):** *Pendiente.*
+- **Enlace oficial en YouTube (incrustado en Landing Page):** [https://www.youtube.com/watch?v=fQqUtdN2Ubk](https://www.youtube.com/watch?v=fQqUtdN2Ubk) *(publicado el 24/11/2026)*
+- **Enlace al video en OneDrive:** *Pendiente de adjuntar copia adicional si la solicita el docente.*
+- **Duración (`mm:ss`):** `01:00`
 - **Captura del video:**
 
 <p align="center" style="page-break-inside: avoid;">
@@ -8329,20 +8350,24 @@ Video promocional (duración de 1 a 2 minutos) orientado a visitantes de la Land
 
 ## Video About-The-Team
 
-Video que resume el proceso de trabajo colaborativo del equipo **NovaTech** (escenas de sesiones de trabajo con voz en off y testimonios ante cámara de los cinco integrantes sobre actividades, logro del *Student Outcome 7* y desarrollo de competencias).
+Video que resume el proceso de trabajo colaborativo del equipo **NovaTech** (escenas de sesiones de trabajo y testimonios de los cinco integrantes sobre actividades, logro del *Student Outcome 7* y desarrollo de competencias).
 
-- **Enlace en Microsoft Stream / OneDrive:** *Pendiente.*
-- **Enlace en YouTube (para incrustar en Landing Page):** [https://www.youtube.com/watch?v=2vvbKw8-DK4](https://www.youtube.com/watch?v=2vvbKw8-DK4)
-- **Captura del video:** *Pendiente.*
+- **Enlace en Microsoft Stream / OneDrive:** [Ver video en OneDrive / Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202318612_upc_edu_pe/IQBfydsCVBzWTpX3TxW4BaLWAX9t5bH8EoM93SdEt-Tfksw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=QWrdQj)
+- **Enlace en YouTube:** [https://www.youtube.com/watch?v=2vvbKw8-DK4](https://www.youtube.com/watch?v=2vvbKw8-DK4) *(publicado el 11/11/2026; duración total `13:35`)*
+- **Captura del video:**
 
-| Sección del video | Inicio (`hh:mm:ss`) | Descripción |
+<p align="center" style="page-break-inside: avoid;">
+  <img src="assets/images/cap4/video-about-the-team-frame.png" alt="Video About-The-Team — Equipo NovaTech (2vvbKw8-DK4)" width="760">
+</p>
+
+| Sección del video | Participación | Descripción |
 | :--- | :---: | :--- |
-| Retrospectiva y proceso del equipo | Pendiente | Resumen colaborativo del ciclo de vida y trabajo en GitFlow. |
-| Testimonio — Barba Estrada, Bryan Eduardo | Pendiente | Actividades realizadas, logro de outcomes y competencias. |
-| Testimonio — Bendezú Navarro, Rúbens Fitzgerald | Pendiente | Actividades realizadas, logro de outcomes y competencias. |
-| Testimonio — Delgado Perez, James Caleb | Pendiente | Actividades realizadas, logro de outcomes y competencias. |
-| Testimonio — Pariona Chacca, Angel Jose | Pendiente | Actividades realizadas, logro de outcomes y competencias. |
-| Testimonio — Retuerto Rodriguez, Jorge Manuel | Pendiente | Actividades realizadas, logro de outcomes y competencias. |
+| Retrospectiva y proceso del equipo | Incluido (`13:35` total) | Resumen colaborativo del ciclo de vida y trabajo en GitFlow. |
+| Testimonio — Barba Estrada, Bryan Eduardo | Incluido | Actividades realizadas, logro de outcomes y competencias. |
+| Testimonio — Bendezú Navarro, Rúbens Fitzgerald | Incluido | Actividades realizadas, logro de outcomes y competencias. |
+| Testimonio — Delgado Perez, James Caleb | Incluido | Actividades realizadas, logro de outcomes y competencias. |
+| Testimonio — Pariona Chacca, Angel Jose | Incluido | Actividades realizadas, logro de outcomes y competencias. |
+| Testimonio — Retuerto Rodriguez, Jorge Manuel | Incluido | Actividades realizadas, logro de outcomes y competencias. |
 
 # Ética y responsabilidad
 
