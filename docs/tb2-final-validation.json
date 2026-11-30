@@ -1,0 +1,113 @@
+{
+  "milestone": "TB2",
+  "verified_at_lima": "2026-11-29T21:35:00-05:00",
+  "repositories": {
+    "BackEnd-TerraTech": {
+      "branch": "main",
+      "head": "c3b73ed",
+      "local_dotnet_sdk": "9.0.308 (global.json requires 10.0.0)",
+      "ci_latest_main_tests": "110/110 passed (GitHub Actions run 42729587786, net10.0)",
+      "sprint4_integration_tests_recorded": "124/124 passed (Docker MySQL 8.4 + PostgreSQL 16)"
+    },
+    "App-Android-Terratech": {
+      "branch": "main",
+      "head": "98ee3f2",
+      "build_command": "./gradlew testDebugUnitTest assembleDebug --no-daemon",
+      "unit_tests": {
+        "total": 131,
+        "passed": 131,
+        "failed": 0,
+        "skipped": 0
+      },
+      "apk": "final/entrega-tb2/terratech-android-tb2.apk"
+    },
+    "terratech-flutter": {
+      "branch": "main",
+      "head": "38b7996",
+      "flutter_analyze": "0 errors, 0 warnings (37 info deprecation notices on SDK 3.50.1)",
+      "flutter_test": {
+        "total": 48,
+        "passed": 48,
+        "failed": 0
+      },
+      "build_command": "flutter build apk --release --android-skip-build-dependency-validation --dart-define=API_BASE_URL=https://terratech-api.lucemz.com/",
+      "apk": "final/entrega-tb2/terratech-flutter-tb2.apk"
+    },
+    "LandingPage-TerraTech": {
+      "branch": "main",
+      "head": "993c88b"
+    }
+  },
+  "production_deployment": {
+    "public_url": "https://terratech-api.lucemz.com",
+    "gcp_project": "terratech-510620",
+    "region": "us-east1",
+    "cloud_run_service": "backend-terratech-git",
+    "latest_ready_revision": "backend-terratech-git-00027-4fn",
+    "traffic": [
+      {
+        "revisionName": "backend-terratech-git-00016-rer",
+        "tag": "iam-sprint2"
+      },
+      {
+        "latestRevision": true,
+        "percent": 100,
+        "revisionName": "backend-terratech-git-00027-4fn"
+      }
+    ],
+    "database": "Supabase PostgreSQL (schema: terratech)",
+    "openapi_paths": 61,
+    "openapi_schemas": 65,
+    "live_http_checks": [
+      {
+        "endpoint": "GET /health/live",
+        "status": 200,
+        "body": "Healthy"
+      },
+      {
+        "endpoint": "GET /health/ready",
+        "status": 200,
+        "body": "Healthy"
+      },
+      {
+        "endpoint": "GET /swagger/v1/swagger.json",
+        "status": 200
+      },
+      {
+        "endpoint": "GET /api/v1/products",
+        "status": 200
+      },
+      {
+        "endpoint": "POST /api/v1/fields",
+        "status": 201
+      },
+      {
+        "endpoint": "POST /api/v1/devices",
+        "status": 201
+      },
+      {
+        "endpoint": "POST /api/v1/products",
+        "status": 201
+      },
+      {
+        "endpoint": "GET /api/v1/devices/7/readings/latest",
+        "status": 404,
+        "code": "NO_READINGS"
+      },
+      {
+        "endpoint": "POST /api/v1/recommendations/webhook (no key)",
+        "status": 401,
+        "code": "INVALID_API_KEY"
+      }
+    ]
+  },
+  "emulator_verification": {
+    "avd": "Pixel_8_2",
+    "android_native_screenshots": 10,
+    "flutter_screenshots": 10,
+    "raw_recordings": [
+      "final/entrega-tb2/raw_android_nav.mp4",
+      "final/entrega-tb2/raw_flutter_nav.mp4"
+    ]
+  }
+}
